@@ -3,11 +3,13 @@
 Usage : python -I outils/versets.py <dossier du projet>
 """
 import json, sys, urllib.request
+sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = sys.argv[1]
 TRAD = "french_hameedullah"
 # (sourate, premier verset, dernier verset)
-VOULUS = [(1, 1, 7), (112, 1, 4), (31, 16, 16), (14, 7, 7), (55, 1, 9), (96, 1, 5), (2, 2, 2), (39, 53, 53)]
+VOULUS = [(1, 1, 7), (112, 1, 4), (31, 16, 16), (14, 7, 7), (55, 1, 9), (96, 1, 5), (2, 2, 2), (39, 53, 53),
+          (98, 5, 5), (3, 18, 18), (5, 6, 6), (4, 103, 103), (2, 183, 185), (2, 261, 261), (22, 27, 27)]
 
 
 def get(url):

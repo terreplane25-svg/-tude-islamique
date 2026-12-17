@@ -174,5 +174,59 @@ var CORAN={
 "ar": "۞ قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
 "fr": "Dis : \"Ô Mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde d’Allah. Car Allah pardonne tous les péchés. Oui, c’est Lui le Pardonneur, le Très Miséricordieux.\"",
 "notes": ""
+},
+"98:5": {
+"n": 6135,
+"ar": "وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ",
+"fr": "Il ne leur a été commandé, cependant, que d’adorer Allah, Lui vouant un culte exclusif, d’accomplir la prière (As-Salât) et d’acquitter l’aumône (Az-Zakât). Et voilà la religion de droiture.",
+"notes": ""
+},
+"3:18": {
+"n": 311,
+"ar": "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا هُوَ وَٱلۡمَلَٰٓئِكَةُ وَأُوْلُواْ ٱلۡعِلۡمِ قَآئِمَۢا بِٱلۡقِسۡطِۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+"fr": "Allah atteste, et aussi les Anges et les doués de science, qu’il n’y a point de divinité à part Lui, le Mainteneur de la justice. Point de divinité à part Lui, le Puissant, le Sage !",
+"notes": ""
+},
+"5:6": {
+"n": 675,
+"ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا قُمۡتُمۡ إِلَى ٱلصَّلَوٰةِ فَٱغۡسِلُواْ وُجُوهَكُمۡ وَأَيۡدِيَكُمۡ إِلَى ٱلۡمَرَافِقِ وَٱمۡسَحُواْ بِرُءُوسِكُمۡ وَأَرۡجُلَكُمۡ إِلَى ٱلۡكَعۡبَيۡنِۚ وَإِن كُنتُمۡ جُنُبٗا فَٱطَّهَّرُواْۚ وَإِن كُنتُم مَّرۡضَىٰٓ أَوۡ عَلَىٰ سَفَرٍ أَوۡ جَآءَ أَحَدٞ مِّنكُم مِّنَ ٱلۡغَآئِطِ أَوۡ لَٰمَسۡتُمُ ٱلنِّسَآءَ فَلَمۡ تَجِدُواْ مَآءٗ فَتَيَمَّمُواْ صَعِيدٗا طَيِّبٗا فَٱمۡسَحُواْ بِوُجُوهِكُمۡ وَأَيۡدِيكُم مِّنۡهُۚ مَا يُرِيدُ ٱللَّهُ لِيَجۡعَلَ عَلَيۡكُم مِّنۡ حَرَجٖ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمۡ وَلِيُتِمَّ نِعۡمَتَهُۥ عَلَيۡكُمۡ لَعَلَّكُمۡ تَشۡكُرُونَ",
+"fr": "Ô les croyants ! Lorsque vous vous levez pour la prière (As-Salât), lavez vos visages et vos mains jusqu’aux coudes; passez les mains mouillées sur vos têtes; et lavez-vous les pieds jusqu’aux chevilles. Et si vous êtes en état d’impureté majeure (Junuban[1]), alors purifiez-vous (par un bain); mais si vous êtes malades, ou en voyage, ou si l’un de vous revient du lieu où il a fait ses besoins ou si vous avez touché aux femmes et que vous ne trouviez pas d’eau, alors recourez à la terre pure[2]: passez-en sur vos visages et vos mains. Allah ne veut pas vous imposer quelque gêne, mais Il veut vous purifier et parfaire sur vous Son bienfait. Peut-être serez-vous reconnaissants.",
+"notes": "[1] Junub: le bain rituel est obligatoire si on a eu des rapports sexuels ou s’il y a eu écoulement de sperme.<br />[2] Alors recourez à la terre pure...: Voir S. 4, v. 43, note 1."
+},
+"4:103": {
+"n": 596,
+"ar": "فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا",
+"fr": "Quand vous avez accompli la prière (As-Salât), invoquez le nom d’Allah, debout, assis ou couchés sur vos côtés. Puis lorsque vous êtes en sécurité, accomplissez laprière (As-Salât) [normalement], car la prière (As-Salât) demeure, pour les croyants, une prescription, à des temps déterminés.",
+"notes": ""
+},
+"2:183": {
+"n": 190,
+"ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ",
+"fr": "Ô les croyants! On vous a prescrit le jeûne (aṣ-Ṣiyām[1]) comme on l’a prescrit à ceux d’avant vous, ainsi atteindrez-vous la piété,",
+"notes": "[1] Aṣ-Ṣiyām (le jeûne): c’est pendant tout le mois de Ramadān (9e de l’année) qu’on jeûne.A cause du calendrier lunaire, les mois changent constamment de saisons. A partir du début de l’aube - environ une heure et demie avant le lever du soleil - jusqu’au coucher, on s’abstient de manger, boire, fumer et avoir des relations sexuelles. Du coucher du soleil à l’aube on mène une vie normale. De même que pour les prières, on a dû aménager, pour les régions polaires, les horaires de jeûne."
+},
+"2:184": {
+"n": 191,
+"ar": "أَيَّامٗا مَّعۡدُودَٰتٖۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدۡيَةٞ طَعَامُ مِسۡكِينٖۖ فَمَن تَطَوَّعَ خَيۡرٗا فَهُوَ خَيۡرٞ لَّهُۥۚ وَأَن تَصُومُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ",
+"fr": "pendant un nombre déterminé de jours. Quiconque d’entre vous est malade ou en voyage, devra jeûner alors un nombre égal d’autres jours. Mais pour ceux qui ne pourraient le supporter (qu’avec grande difficulté), il y a une compensation[1]: nourrir un pauvre. Et si quelqu’un fait plus de son propre gré, c’est pour lui; mais il est mieux pour vous de jeûner, si vous saviez !",
+"notes": "[1] Le paiement de la compensation s’applique exclusivement à ceux qui, à cause d’une grave maladie chronique ou de vieillesse, ne pourraient jamais remplacer les jours de jeûne manqués."
+},
+"2:185": {
+"n": 192,
+"ar": "شَهۡرُ رَمَضَانَ ٱلَّذِيٓ أُنزِلَ فِيهِ ٱلۡقُرۡءَانُ هُدٗى لِّلنَّاسِ وَبَيِّنَٰتٖ مِّنَ ٱلۡهُدَىٰ وَٱلۡفُرۡقَانِۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهۡرَ فَلۡيَصُمۡهُۖ وَمَن كَانَ مَرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلۡيُسۡرَ وَلَا يُرِيدُ بِكُمُ ٱلۡعُسۡرَ وَلِتُكۡمِلُواْ ٱلۡعِدَّةَ وَلِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡ وَلَعَلَّكُمۡ تَشۡكُرُونَ",
+"fr": "Le mois de Ramadān est celui au cours duquel le Coran a été descendu [révélé] comme guide pour les gens, et preuves claires de la bonne direction et du discernement. Donc quiconque d’entre vous est présent en ce mois, qu’il jeûne! Et quiconque est malade ou en voyage, alors qu’il jeûne un nombre égal d’autres jours. Allah veut pour vous la facilité, et Il ne veut pas la difficulté pour vous, afin que vous en complétiez le nombre et que vous proclamiez la grandeur d’Allah pour vous avoir guidés, et afin que vous soyez reconnaissants!",
+"notes": ""
+},
+"2:261": {
+"n": 268,
+"ar": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتۡ سَبۡعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٖ مِّاْئَةُ حَبَّةٖۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+"fr": "Ceux qui dépensent leurs biens dans le sentier d’Allah ressemblent à un grain d’où naissent sept épis, à cent grains l’épi. Et Allah multiplie la récompense à qui Il veut et la grâce d’Allah est immense, et Il est Omniscient.",
+"notes": ""
+},
+"22:27": {
+"n": 2622,
+"ar": "وَأَذِّن فِي ٱلنَّاسِ بِٱلۡحَجِّ يَأۡتُوكَ رِجَالٗا وَعَلَىٰ كُلِّ ضَامِرٖ يَأۡتِينَ مِن كُلِّ فَجٍّ عَمِيقٖ",
+"fr": "Et fais aux gens une annonce pour le pèlerinage (Al Hajj[1]). Ils viendront à toi, à pied, et aussi sur toute monture, venant de tout chemin éloigné,",
+"notes": "[1] Le Ḥajj: le pèlerinage à la Mecque."
 }
 };

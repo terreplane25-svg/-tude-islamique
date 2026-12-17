@@ -8,7 +8,10 @@ root, mode = sys.argv[1], sys.argv[2]
 if mode == "phrases":
     last = None
     for line in open(sys.argv[3], encoding="utf-8"):
-        d = json.loads(json.loads(line)["d"])
+        try:
+            d = json.loads(json.loads(line)["d"])
+        except ValueError:
+            continue
         if d.get("type") == "phrases":
             last = d["data"]
     open(os.path.join(root, "outils", "phrases.txt"), "w", encoding="utf-8", newline="\n").write(last + "\n")
