@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le jardin de la foi</title>
+<link rel="stylesheet" href="polices.css?v=1">
+<style>
+:root{--encre:#173042;--creme:#fffaf0;--safran:#ffc52e;--corail:#ff7a59;--vert:#2f9e62;--ciel:#8fdcf5}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#173042}
+body{font-family:Baloo,"Trebuchet MS",sans-serif;font-weight:500;color:var(--encre)}
+#scene{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:var(--ciel)}
+.ciel{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0;transition:opacity 1.2s}
+.aube{background:linear-gradient(#ffd7a8,#ffb3a0 60%,#ffe6c4)}
+.jour{background:linear-gradient(#6fd0f3,#c9f1ef 70%)}
+.soir{background:linear-gradient(#ffb765,#ff9d86 55%,#ffe0a6)}
+.c0 .aube,.c1 .jour,.c2 .soir{opacity:1}
+#decor{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#soleil{transition:transform 1.4s}
+.c0 #soleil{transform:translate(0,330px)}.c1 #soleil{transform:translate(0,0)}.c2 #soleil{transform:translate(0,250px)}
+#ecran{position:absolute;left:96px;top:54px;width:1728px;height:972px}
+h1{font-size:84px;line-height:1.05;font-weight:700}
+h2{font-size:54px;line-height:1.12;font-weight:700}
+p{font-size:42px;line-height:1.35}
+.b{font-family:inherit;font-weight:700;font-size:38px;line-height:1.2;color:var(--encre);background:var(--creme);border:0;border-bottom:8px solid #e2cfa4;border-radius:30px;padding:18px 34px;min-height:92px;cursor:pointer;outline:0;text-align:center}
+.f{background:var(--safran)!important;border-color:#d99400!important;box-shadow:0 0 0 7px var(--creme),0 0 0 15px var(--encre);transform:scale(1.05)}
+.bas{position:absolute;left:0;right:0;bottom:8px;text-align:center}
+.bas .b{margin:0 14px}
+.centre{text-align:center}
+.profils{display:flex;justify-content:center;margin-top:44px}
+.carte{width:420px;height:530px;margin:0 30px;padding:24px;border-radius:210px 210px 40px 40px;border:0;border-bottom:12px solid rgba(0,0,0,.18);font-family:inherit;color:var(--encre);outline:0;cursor:pointer;text-align:center}
+.k0{background:#ffd9d0}.k1{background:#d5f5da}.k2{background:#e4dcff}
+.carte svg{width:210px;height:210px;display:block;margin:22px auto 8px}
+.carte .nom{font-size:50px;font-weight:700;display:block}
+.carte .det{font-size:36px;display:block}
+.route{display:flex;justify-content:space-between;height:74px}
+.route span{flex:1;margin:0 7px;height:62px;line-height:64px;border-radius:31px;background:rgba(255,250,240,.6);font-size:30px;font-weight:700;text-align:center;white-space:nowrap;overflow:hidden}
+.route .ici{background:var(--encre);color:var(--creme)}
+.route .fait{background:#bdeec6}
+.page{position:absolute;left:0;right:0;top:96px;bottom:132px;background:var(--creme);border-radius:48px;border-bottom:12px solid #ecd9ad;display:flex;overflow:hidden}
+.vue{width:640px;flex:none}
+.vue svg{display:block;width:640px;height:100%}
+.txt{flex:1;padding:24px 50px;display:flex;flex-direction:column;justify-content:center;text-align:center;min-width:0}
+.num{font-size:32px;font-weight:700;color:#a8401f;margin-bottom:8px}
+.ar{font-family:AmiriQuran,"Amiri Quran","Noto Naskh Arabic",serif;direction:rtl;font-size:80px;line-height:1.95}
+.ar.long{font-size:56px;line-height:1.95}
+.ar.tlong{font-size:46px;line-height:1.85}
+.trad{font-size:38px;line-height:1.25;font-weight:700;margin-top:20px}
+.trad.long{font-size:34px}
+.simple{font-size:38px;line-height:1.25;margin-top:16px;color:#1d6b45}
+.src{font-size:32px;margin-top:22px;color:#5b5f54}
+.qui{font-size:34px;font-weight:700;color:#a8401f;margin-bottom:10px}
+.plein{flex-direction:column;justify-content:center;text-align:center;padding:18px 60px}
+.choix .b{display:block;width:1180px;margin:16px auto;min-height:88px;padding:14px 34px}
+.choix .b:nth-child(1){background:#ffd9d0;border-color:#f0aa9b}.choix .b:nth-child(2){background:#d5f5da;border-color:#98d3a2}.choix .b:nth-child(3){background:#dcebff;border-color:#a5c3ea}
+.retour{font-size:37px;line-height:1.25;font-weight:700;min-height:98px;display:flex;align-items:center;justify-content:center}
+.msg{position:absolute;left:640px;right:0;bottom:146px;text-align:center;font-size:32px;font-weight:700;color:#a8401f}
+#fete{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;overflow:hidden}
+#fete i{position:absolute;top:-60px;width:34px;height:34px;animation:tombe 2.6s linear forwards}
+.parent{display:block;padding:26px 52px;overflow:hidden}
+.parent li{font-size:30px;line-height:1.25;margin:0 0 8px 34px}
+.parent h3{font-size:34px;margin:10px 0 6px}
+.entre{animation:entre .5s ease-out}
+/* carte du monde */
+.monde{display:flex;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.tuile{position:relative;width:500px;height:290px;margin:14px 22px;padding:12px;border-radius:40px;background:#fffaf0;border-bottom:10px solid #e2cfa4;display:flex;align-items:center;text-align:left}
+.tuile svg{width:190px;height:190px;flex:none;border-radius:30px;margin-right:18px}
+.tuile .tn{display:block;font-size:30px;color:#a8401f}
+.tuile .tt{display:block;font-size:40px;line-height:1.1}
+.tuile .tf{position:absolute;right:18px;bottom:16px;width:76px;height:96px}
+.jardin{display:flex;justify-content:center;align-items:flex-end;height:120px;margin-top:6px}
+.jardin span{font-size:34px;font-weight:700;margin-right:20px;align-self:center}
+.jardin svg{width:80px;height:110px;margin:0 8px}
+/* jeux */
+.ordre,.images{display:flex;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.carteimg{width:330px;height:372px;margin:10px 16px;padding:12px;border-radius:36px;overflow:hidden;position:relative}
+.carteimg svg{width:306px;height:250px;border-radius:26px;display:block}
+.carteimg .l{display:block;font-size:32px;line-height:1.1;margin-top:10px}
+.carteimg.pris{background:#bdeec6!important;border-color:#7cc98a!important}
+.n{position:absolute;left:22px;top:22px;font:700 44px Baloo,sans-serif;width:70px;height:70px;line-height:72px;border-radius:35px;background:var(--vert);color:#fff}
+.lant{width:340px;height:330px;margin:0 50px;border-radius:40px}
+.lant svg{width:150px;height:200px;display:block;margin:0 auto}
+.phrase{font-size:56px;font-weight:700;margin:22px 0 18px}
+.rocs{display:flex;justify-content:center;margin-top:16px}
+.roc{width:330px;height:300px;margin:0 16px;border-radius:40px;padding:8px}
+.roc svg{width:300px;height:250px}
+.champ{position:relative;height:430px;margin:0 auto;width:1500px}
+.champ .b{position:absolute;width:210px;height:210px;padding:8px;border-radius:50%}
+.champ svg{width:190px;height:190px}
+.panier{height:120px;display:flex;justify-content:center;align-items:center}
+.panier svg{width:96px;height:96px;margin:0 8px}
+.paires{display:flex;justify-content:center;margin-top:6px}
+.col{display:flex;flex-direction:column;margin:0 40px}
+.col .b{width:560px;margin:6px 0;min-height:88px;padding:8px 24px}
+.col .b svg{width:80px;height:72px;vertical-align:middle;margin-right:16px;border-radius:14px}
+.col .b.sel{background:#dcebff;border-color:#a5c3ea}
+.col .b.ok{background:#bdeec6;border-color:#7cc98a}
+.linge{position:relative;width:1100px;height:470px;margin:10px auto 0;background:#ffffff;border-radius:30px;border:10px solid #e8d8b8}
+.tache{position:absolute;width:170px;height:150px;border-radius:50%;background:#9a7b4f!important;border:0!important;min-height:0;padding:0;opacity:.85;transition:opacity .6s,transform .6s}
+.tache.f{background:#b9925b!important}
+.tache.part{opacity:0;transform:scale(.3)}
+@keyframes entre{from{transform:translateY(50px);opacity:0}to{transform:none;opacity:1}}
+@keyframes tombe{to{transform:translateY(1220px) rotate(540deg)}}
+@keyframes flotte{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes tourne{to{transform:rotate(360deg)}}
+@keyframes nuage{from{transform:translateX(-420px)}to{transform:translateX(2100px)}}
+@keyframes balance{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes brille{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes pousse{0%{transform:scale(0)}100%{transform:scale(1)}}
+@keyframes pluie{from{transform:translateY(-60px);opacity:0}30%{opacity:1}to{transform:translateY(230px);opacity:0}}
+@keyframes ouvreG{0%,15%{transform:scaleX(1)}100%{transform:scaleX(.16)}}
+@keyframes avance{to{stroke-dashoffset:-80}}
+@keyframes eclair{0%,86%,100%{opacity:0}88%,92%{opacity:1}}
+.flotte{animation:flotte 3.4s ease-in-out infinite}
+.tourne{animation:tourne 40s linear infinite}
+.balance{animation:balance 4s ease-in-out infinite}
+.brille{animation:brille 2.4s ease-in-out infinite}
+.pousse{animation:pousse 1.3s ease-out both}
+.pluie{animation:pluie 1.8s linear infinite}
+.eclair{animation:eclair 4s linear infinite}
+.porteG{animation:ouvreG 2.6s ease-in-out .3s both;transform-origin:170px 0}
+.porteD{animation:ouvreG 2.6s ease-in-out .3s both;transform-origin:470px 0}
+.avance{animation:avance 2s linear infinite}
+.calme *{animation:none!important;transition:none!important}
+.calme .porteG,.calme .porteD{transform:scaleX(.16)}
+.calme #fete{display:none}
+</style>
+</head>
+<body>
+<div id="scene" class="c0">
+<div class="ciel aube"></div><div class="ciel jour"></div><div class="ciel soir"></div>
+<svg id="decor" viewBox="0 0 1920 1080">
+<g id="soleil"><circle cx="1600" cy="190" r="150" fill="#fff3b8" opacity=".5"/><circle cx="1600" cy="190" r="104" fill="#ffd23f"/></g>
+<g fill="#fffaf0" opacity=".9"><g style="animation:nuage 90s linear infinite;animation-delay:-20s"><path d="M0 190a60 60 0 0 1 80-56 84 84 0 0 1 156-8 66 66 0 0 1 84 64z"/></g><g style="animation:nuage 130s linear infinite;animation-delay:-90s"><path d="M0 330a44 44 0 0 1 60-40 62 62 0 0 1 116-6 48 48 0 0 1 62 46z"/></g></g>
+<path d="M0 800Q300 640 660 770T1300 740T1920 780V1080H0z" fill="#8fd694"/>
+<path d="M0 900Q420 760 900 890T1920 850V1080H0z" fill="#57b86b"/>
+<path d="M0 1000Q560 900 1060 990T1920 960V1080H0z" fill="#3a9a5a"/>
+</svg>
+<div id="fete"></div><div id="ecran"></div>
+</div>
+<script>var MONDES=[];</script>
+<script src="data/versets.js?v=1"></script>
+<script src="data/monde1.js?v=1"></script>
+<script src="data/voix.js?v=1"></script>
+<script>
+/* Le jardin de la foi : programme d'enseignement islamique pour la TV. Code simple (ES5) pour le navigateur de la TV.
+   Construit à partir de la leçon pilote v2. Contenu dans data/ : ne pas écrire de verset ou de hadith ici.
+   Illustrations originales : paysages et objets, aucun personnage. Pas de musique. */
+var AUDIO = "https://cdn.islamic.network/quran/audio/64/ar.husary/";
+var NOMS_ETAPES = { coran: "Le Coran", prophete: "Le Prophète", compagnons: "Les compagnons", generations: "Les suivants", portrait: "Portrait", jeu: "Le jeu", quiz: "Le quiz" };
+
+/* ---- Illustrations (pilote + nouvelles) ---- */
+function fleur(x, y, c, d, t) { t = t || 1; var s = '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><g class="pousse" style="animation-delay:' + d + 's"><path d="M0 0V-70" stroke="#2f9e62" stroke-width="9"/><path d="M0-22q30-26 40-4-22 18-40 4z" fill="#2f9e62"/>'; for (var k = 0; k < 6; k++) s += '<ellipse cx="0" cy="-94" rx="13" ry="22" fill="' + c + '" transform="rotate(' + k * 60 + ' 0 -72)"/>'; return s + '<circle cy="-72" r="13" fill="#ffc52e"/></g></g>'; }
+function palmier(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-10 0Q6-110-6-210H12Q26-110 16 0z" fill="#a8683a"/><g transform="translate(2 -210)"><g class="balance" fill="#2f9e62"><path d="M0 0Q-60-60-130-6-60-24 0 0zM0 0Q60-60 130-6 60-24 0 0zM0 0Q-70-10-104 70-50 14 0 0zM0 0Q70-10 104 70 50 14 0 0zM0 0Q-40-84-76-96-20-60 0 0zM0 0Q40-84 76-96 20-60 0 0z"/></g><circle cx="-10" cy="10" r="11" fill="#c9502c"/><circle cx="12" cy="12" r="11" fill="#c9502c"/></g></g>'; }
+function etoiles(n) { var s = ""; for (var k = 0; k < n; k++) { var x = (k * 137 + 50) % 600 + 20, y = (k * 89 + 40) % 330 + 20; s += '<circle class="brille" style="animation-delay:' + (k % 7) * .35 + 's" cx="' + x + '" cy="' + y + '" r="' + (3 + k % 4) + '" fill="#fff3b8"/>'; } return s; }
+function etoile(x, y, r, c, cl) { return '<path class="' + (cl || "") + '" d="M' + x + ' ' + (y - r) + 'Q' + (x + r * .18) + ' ' + (y - r * .18) + ' ' + (x + r) + ' ' + y + 'Q' + (x + r * .18) + ' ' + (y + r * .18) + ' ' + x + ' ' + (y + r) + 'Q' + (x - r * .18) + ' ' + (y + r * .18) + ' ' + (x - r) + ' ' + y + 'Q' + (x - r * .18) + ' ' + (y - r * .18) + ' ' + x + ' ' + (y - r) + 'z" fill="' + c + '"/>'; }
+function rayons() { var s = ""; for (var k = 0; k < 12; k++) s += '<path d="M-16-130L0-300 16-130z" fill="#ffe9a0" transform="rotate(' + k * 30 + ')"/>'; return s; }
+function lanterne(x, d, y, c) { y = y || 0; return '<g transform="translate(' + x + ' ' + y + ')"><g class="balance" style="animation-delay:-' + d * 2 + 's"><path d="M0 0V90" stroke="#ffc52e" stroke-width="6"/><path d="M-26 110L0 84l26 26z" fill="#ffc52e"/><path d="M-30 112h60l-10 84h-40z" fill="' + (c || "#ff7a59") + '"/><path class="brille" d="M-14 124h28l-5 58H-9z" fill="#fff3b8"/><path d="M-26 196h52v12h-52z" fill="#ffc52e"/></g></g>'; }
+function roche(x, y, t, c) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-150 0Q-170-90-110-150-40-210 40-190 130-170 160-80 175 0 150 0z" fill="' + (c || "#8d8a99") + '"/><path d="M-110-30Q-90-120-30-150" fill="none" stroke="#a9a6b6" stroke-width="16" stroke-linecap="round"/><path d="M20-180l-10 60 30 40-20 60" fill="none" stroke="#6f6c7c" stroke-width="8"/></g>'; }
+function graine(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><circle class="brille" r="34" fill="#fff3b8"/><ellipse rx="13" ry="18" fill="#c98a2c"/><path d="M0-18q6 14 0 34" stroke="#8a5a1a" stroke-width="3" fill="none"/></g>'; }
+function dessin(n) {
+  var s = '<svg viewBox="0 0 640 732" preserveAspectRatio="xMidYMid slice">', F = function (c) { return '<rect width="640" height="732" fill="' + c + '"/>'; }, k;
+  if (n === "porte") s += F("#5b4b9a") + etoiles(26) + '<path d="M120 732V330C120 190 230 150 320 70c90 80 200 120 200 260v402z" fill="#ffc52e"/><path d="M170 732V340C170 230 250 196 320 136c70 60 150 94 150 204v392z" fill="#fff3b8"/><g class="brille"><circle cx="320" cy="420" r="110" fill="#ffffff"/></g><g class="porteG"><path d="M170 732V340C170 230 250 196 320 136V732z" fill="#1d8a86"/><path d="M245 330l34 60-34 60-34-60z" fill="#ffc52e"/><path d="M245 520l34 60-34 60-34-60z" fill="#ffc52e"/></g><g class="porteD"><path d="M470 732V340C470 230 390 196 320 136V732z" fill="#1d8a86"/><path d="M395 330l34 60-34 60-34-60z" fill="#ffc52e"/><path d="M395 520l34 60-34 60-34-60z" fill="#ffc52e"/></g>' + lanterne(70, 0) + lanterne(570, .8);
+  else if (n === "monde") s += F("#274b8f") + etoiles(40) + '<g class="flotte"><path d="M470 80a70 70 0 1 0 62 102A58 58 0 1 1 470 80z" fill="#fff3b8"/></g><path d="M0 520L150 300l110 150 130-210 250 290V732H0z" fill="#6d7fc9"/><path d="M390 240l62 72-34 16-28-22-30 30-26-16z" fill="#fffaf0"/><path d="M0 560Q170 480 330 560T640 540V732H0z" fill="#3aa5c9"/><path class="avance" d="M0 620Q80 600 160 620T320 620 480 620 640 620" fill="none" stroke="#bfeaf6" stroke-width="8" stroke-dasharray="40 40"/><path d="M0 680Q200 620 640 690V732H0z" fill="#57b86b"/>' + palmier(520, 700, .9);
+  else if (n === "pluie") { s += F("#a6e1f2") + '<g class="flotte"><path d="M120 250a76 76 0 0 1 100-70 108 108 0 0 1 200-10 84 84 0 0 1 108 80z" fill="#fffaf0"/></g><g fill="#3a8fd0">'; for (k = 0; k < 14; k++) s += '<path class="pluie" style="animation-delay:' + (k * .37 % 1.8) + 's" d="M' + (140 + k * 27) + ' ' + (280 + k % 3 * 26) + 'q-16 26 0 34 16-8 0-34z"/>'; s += '</g><path d="M0 610Q200 540 400 600T640 580V732H0z" fill="#57b86b"/>' + fleur(110, 650, "#ff7a59", .2, 1.2) + fleur(240, 640, "#a37bea", .6, 1.4) + fleur(380, 650, "#ff6f9f", 1, 1.2) + fleur(520, 640, "#ff7a59", 1.4, 1.4); }
+  else if (n === "balance") s += F("#ffd9a0") + '<g transform="translate(320 250)"><g class="tourne">' + rayons() + '</g></g><circle cx="320" cy="250" r="90" fill="#ffd23f"/><path d="M304 260h32v330h-32z" fill="#8a4b2a"/><path d="M210 590h220l30 50H180z" fill="#8a4b2a"/><g style="transform-origin:320px 270px" class="balance"><path d="M110 258h420v22H110z" fill="#a8683a"/><path d="M130 280L70 440M130 280l60 160M510 280l-60 160M510 280l60 160" stroke="#a8683a" stroke-width="7"/><path d="M56 440h148q-14 60-74 60t-74-60zM436 440h148q-14 60-74 60t-74-60z" fill="#ff7a59"/></g><path d="M0 640h640v92H0z" fill="#e9a75f"/>';
+  else if (n === "tapis") s += F("#1d8a86") + '<path d="M140 500V270C140 160 240 130 320 60c80 70 180 100 180 210v230z" fill="#fff3b8"/><path d="M178 500V280C178 190 254 160 320 106c66 54 142 84 142 174v220z" fill="#ffe08a"/>' + lanterne(320, .3, 110) + '<path d="M0 500h640v232H0z" fill="#e8c48e"/><path d="M190 530h260l70 190H120z" fill="#c9413b"/><path d="M212 548h216l52 152H160z" fill="none" stroke="#ffc52e" stroke-width="9"/><path d="M270 690v-60q0-40 50-66 50 26 50 66v60z" fill="#ffc52e"/>';
+  else if (n === "chemin") s += F("#bdeefa") + '<g class="flotte"><circle cx="460" cy="150" r="76" fill="#ffd23f"/></g><path d="M0 360Q200 250 420 340T640 320V732H0z" fill="#8fd694"/><path d="M0 470Q260 370 640 450V732H0z" fill="#57b86b"/><path d="M170 732C230 600 480 560 400 470 350 420 330 400 372 340h22c-26 60 10 76 66 126 100 100-60 140-50 266z" fill="#ffe9b8"/><path class="avance" d="M290 732C330 610 480 570 430 470 390 420 350 400 384 344" fill="none" stroke="#ffc52e" stroke-width="10" stroke-dasharray="30 50"/>' + palmier(120, 560, .85) + fleur(70, 700, "#ff6f9f", .4, 1) + fleur(560, 710, "#a37bea", .8, 1);
+  else if (n === "jardin") s += F("#c9f1ef") + '<path d="M0 420Q320 300 640 420V732H0z" fill="#8fd694"/>' + palmier(130, 530, 1.1) + palmier(520, 540, 1.2) + '<path d="M270 400q50-60 100 0c20 90 10 180 80 332H190c70-152 60-242 80-332z" fill="#49b6dc"/><g class="flotte" fill="none" stroke="#dff7ff" stroke-width="9" stroke-linecap="round"><path d="M290 450q15-12 30 0t30 0M270 530q20-14 40 0t40 0 M300 610q20-14 40 0t40 0M240 680q20-14 40 0t40 0"/></g>' + fleur(60, 700, "#ff7a59", .2, 1.3) + fleur(160, 715, "#ff6f9f", .5, 1.1) + fleur(500, 710, "#a37bea", .8, 1.3) + fleur(590, 690, "#ff7a59", 1.1, 1.1);
+  else if (n === "desert") s += F("#2f3f86") + etoiles(34) + '<path d="M480 90a56 56 0 1 0 50 82A46 46 0 1 1 480 90z" fill="#fff3b8"/><path d="M0 470Q200 360 400 460T640 420V732H0z" fill="#e0a35c"/><path d="M0 590Q300 490 640 600V732H0z" fill="#f0bd78"/><path d="M110 590L270 380l170 210z" fill="#c9413b"/><path d="M270 380l36 210h-72z" fill="#fff3b8"/><path d="M190 486l-26 104M350 478l40 112" stroke="#ffc52e" stroke-width="10"/>' + palmier(540, 600, 1) + '<g transform="translate(500 660)"><g class="brille"><path d="M0 0q-34-40 0-92 34 52 0 92z" fill="#ff7a59"/><path d="M0 0q-16-20 0-48 16 28 0 48z" fill="#ffd23f"/></g><path d="M-46 4L46 22M46 4L-46 22" stroke="#8a4b2a" stroke-width="14"/></g>';
+  else if (/^nuit\d$/.test(n)) { var nb = +n.charAt(4); s += F("#22306b") + etoiles(30) + '<path d="M520 80a60 60 0 1 0 54 88A50 50 0 1 1 520 80z" fill="#fff3b8"/>'; var P = [[150, 200], [330, 140], [250, 330], [450, 290]]; for (k = 0; k < 4; k++) s += k < nb ? '<g class="pousse" style="transform-origin:' + P[k][0] + 'px ' + P[k][1] + 'px;animation-delay:' + (k === nb - 1 ? .3 : 0) + 's">' + etoile(P[k][0], P[k][1], 60, "#ffd23f", "brille") + '</g>' : etoile(P[k][0], P[k][1], 40, "#3d4a8a"); s += '<path d="M0 560Q200 470 400 540T640 520V732H0z" fill="#1d6b45"/><path d="M0 640Q300 580 640 650V732H0z" fill="#16543a"/>'; }
+  else if (n === "etoile1") s += F("#22306b") + etoiles(20) + etoile(320, 330, 170, "#ffd23f", "brille");
+  else if (n === "rocher") s += F("#bfe6f5") + '<g class="flotte"><circle cx="520" cy="120" r="60" fill="#ffd23f"/></g><path d="M0 520Q320 440 640 520V732H0z" fill="#8fd694"/>' + roche(320, 600, 1.5) + '<path d="M300 420q20-30 40 0t0 50-40 0z" fill="#5f5c6c"/>' + graine(320, 446, .8) + fleur(70, 700, "#ff7a59", .3, 1) + fleur(580, 700, "#a37bea", .6, 1);
+  else if (n === "arcenciel") { s += F("#bfe6f5"); var C = ["#ff6f6f", "#ffb04a", "#ffe066", "#7cd67c", "#5fb4f0", "#a37bea"]; s += '<g class="pousse" style="transform-origin:320px 560px">'; for (k = 0; k < 6; k++) s += '<path d="M' + (40 + k * 24) + ' 560A' + (280 - k * 24) + ' ' + (280 - k * 24) + ' 0 0 1 ' + (600 - k * 24) + ' 560" fill="none" stroke="' + C[k] + '" stroke-width="26"/>'; s += '</g><g class="flotte" fill="#fffaf0"><path d="M60 300a50 50 0 0 1 70-46 70 70 0 0 1 130-6 54 54 0 0 1 70 52z"/><path d="M360 200a40 40 0 0 1 56-36 56 56 0 0 1 104-4 42 42 0 0 1 56 40z"/></g><path d="M0 560Q320 500 640 560V732H0z" fill="#57b86b"/>' + fleur(120, 690, "#ff7a59", .3, 1.2) + fleur(320, 700, "#ff6f9f", .6, 1.2) + fleur(520, 690, "#a37bea", .9, 1.2); }
+  else if (n === "orage") { s += F("#4a5878") + '<g fill="#6d7a99"><path d="M40 260a70 70 0 0 1 90-62 100 100 0 0 1 190-10 80 80 0 0 1 100 72z"/><path d="M280 180a60 60 0 0 1 80-50 84 84 0 0 1 160-8 66 66 0 0 1 84 58z"/></g><path class="eclair" d="M300 250l-60 150h60l-40 130 120-180h-70l50-100z" fill="#ffe066"/><g fill="#9fc6ee">'; for (k = 0; k < 12; k++) s += '<path class="pluie" style="animation-delay:' + (k * .41 % 1.8) + 's" d="M' + (90 + k * 40) + ' ' + (300 + k % 3 * 30) + 'q-12 20 0 26 12-6 0-26z"/>'; s += '</g><path d="M0 600Q320 540 640 600V732H0z" fill="#3a7a5a"/>'; }
+  else if (n === "soleil") s += F("#ffe7a8") + '<g transform="translate(320 330)"><g class="tourne">' + rayons() + '</g></g><circle cx="320" cy="330" r="120" fill="#ffc52e"/><path d="M0 600Q320 520 640 600V732H0z" fill="#8fd694"/>' + fleur(110, 700, "#ff7a59", .2, 1.2) + fleur(530, 700, "#a37bea", .5, 1.2);
+  else if (n === "maison") s += F("#ffb98a") + '<circle cx="500" cy="150" r="70" fill="#ffe08a"/><path d="M0 560Q320 500 640 560V732H0z" fill="#57b86b"/><path d="M150 620V380L320 250l170 130v240z" fill="#fffaf0"/><path d="M120 400L320 230l200 170" fill="none" stroke="#c9413b" stroke-width="30" stroke-linejoin="round"/><rect class="brille" x="190" y="420" width="80" height="80" rx="10" fill="#ffd23f"/><rect class="brille" style="animation-delay:.8s" x="370" y="420" width="80" height="80" rx="10" fill="#ffd23f"/><path d="M285 620v-90q35-30 70 0v90z" fill="#a8683a"/>' + palmier(560, 640, .7);
+  else if (n === "plume") s += F("#d9c3ff") + '<g class="flotte"><path d="M110 170h420v440H110z" fill="#fffaf0"/><path d="M150 250h340M150 320h300M150 390h330M150 460h220" stroke="#e2cfa4" stroke-width="14" stroke-linecap="round"/><path class="avance" d="M150 530h260" stroke="#1d8a86" stroke-width="10" stroke-dasharray="30 20" stroke-linecap="round"/></g><g transform="rotate(30 460 400)"><path d="M460 220q60 100 0 300-60-200 0-300z" fill="#ff7a59"/><path d="M460 230v320" stroke="#8a4b2a" stroke-width="6"/></g>';
+  else if (n === "lanternes") s += F("#5b4b9a") + etoiles(30) + lanterne(140, 0, 80, "#ff7a59") + lanterne(320, .5, 40, "#2f9e62") + lanterne(500, 1, 100, "#3aa5c9") + '<path d="M0 600Q320 540 640 600V732H0z" fill="#3d3270"/>';
+  else s += F("#ffd9d0") + '<g transform="translate(320 330)"><g class="tourne">' + rayons() + '</g></g><g class="flotte"><path d="M320 300C250 240 150 240 90 270v220c60-30 160-30 230 30 70-60 170-60 230-30V270c-60-30-160-30-230 30z" fill="#fffaf0" stroke="#1d8a86" stroke-width="14"/><path d="M320 300v220" stroke="#1d8a86" stroke-width="10"/><path d="M130 320q80-16 150 22M130 370q80-16 150 22M130 420q80-16 150 22M510 320q-80-16-150 22M510 370q-80-16-150 22M510 420q-80-16-150 22" fill="none" stroke="#e2cfa4" stroke-width="10"/></g><path d="M170 732l100-170h100l100 170z" fill="#a8683a"/>';
+  return s + '</svg>';
+}
+/* petites images (jeux, carte) dans un carré de 200 */
+function icone(n) {
+  var s = '<svg viewBox="0 0 200 200">';
+  if (n === "i-soleil" || n === "soleil") s += '<circle cx="100" cy="100" r="92" fill="#fff1c2"/><g transform="translate(100 100) scale(.42)">' + rayons() + '</g><circle cx="100" cy="100" r="44" fill="#ffc52e"/>';
+  else if (n === "i-eau" || n === "goutte") s += '<circle cx="100" cy="100" r="92" fill="#dff3ff"/><path d="M100 30q56 70 50 104a50 50 0 0 1-100 0q-6-34 50-104z" fill="#3a8fd0"/><path d="M78 120q0 24 20 32" stroke="#bfe6ff" stroke-width="9" fill="none" stroke-linecap="round"/>';
+  else if (n === "i-pomme") s += '<circle cx="100" cy="100" r="92" fill="#ffe3dc"/><path d="M100 70q-50-30-62 30-6 60 62 74 68-14 62-74-12-60-62-30z" fill="#e5484d"/><path d="M100 72q4-26 22-38" stroke="#8a4b2a" stroke-width="8" fill="none"/><path d="M106 52q26-14 40 4-24 12-40-4z" fill="#2f9e62"/>';
+  else if (n === "i-arbre") s += '<circle cx="100" cy="100" r="92" fill="#e2f6e2"/><path d="M88 180h24v-70H88z" fill="#a8683a"/><circle cx="100" cy="80" r="54" fill="#2f9e62"/><circle cx="72" cy="96" r="30" fill="#3aa864"/><circle cx="130" cy="96" r="30" fill="#3aa864"/>';
+  else if (n === "i-maison") s += '<circle cx="100" cy="100" r="92" fill="#ffe7cf"/><path d="M48 160V96l52-44 52 44v64z" fill="#fffaf0"/><path d="M36 100l64-56 64 56" fill="none" stroke="#c9413b" stroke-width="14" stroke-linejoin="round"/><rect x="66" y="108" width="26" height="26" rx="4" fill="#ffd23f"/><path d="M106 160v-36h26v36z" fill="#a8683a"/>';
+  else if (n === "i-lune") s += '<circle cx="100" cy="100" r="92" fill="#2b3a7a"/><path d="M120 40a62 62 0 1 0 40 104A50 50 0 1 1 120 40z" fill="#fff3b8"/>' + etoile(60, 60, 12, "#fff3b8");
+  else if (n === "porte") s += '<circle cx="100" cy="100" r="92" fill="#5b4b9a"/><path d="M50 190V96c0-40 30-56 50-80 20 24 50 40 50 80v94z" fill="#ffc52e"/><path d="M64 190V100c0-30 20-44 36-62 16 18 36 32 36 62v90z" fill="#1d8a86"/><path d="M100 190V38" stroke="#ffc52e" stroke-width="5"/>';
+  else if (n === "etoile") s += '<circle cx="100" cy="100" r="92" fill="#22306b"/>' + etoile(100, 100, 64, "#ffd23f") + etoile(46, 52, 10, "#fff3b8") + etoile(156, 146, 10, "#fff3b8");
+  else if (n === "graine") s += '<circle cx="100" cy="100" r="92" fill="#e8f4ea"/>' + roche(100, 166, .5) + graine(100, 120, .9);
+  else if (n === "livre") s += '<circle cx="100" cy="100" r="92" fill="#ffd9d0"/><path d="M100 76C78 60 48 60 30 70v78c18-10 48-10 70 8 22-18 52-18 70-8V70c-18-10-48-10-70 6z" fill="#fffaf0" stroke="#1d8a86" stroke-width="7"/><path d="M100 76v80" stroke="#1d8a86" stroke-width="6"/>';
+  else s += '<circle cx="100" cy="100" r="92" fill="#eee"/>';
+  return s + '</svg>';
+}
+function petiteFleur(ok, c, d) { return '<svg viewBox="-60 -125 120 130">' + (ok ? fleur(0, 0, c, d || 0, 1) : '<path d="M0 0V-40" stroke="#9fb7a4" stroke-width="7"/><circle cy="-46" r="9" fill="#c9d8cc"/>') + '</svg>'; }
+var COUL = ["#ff7a59", "#a37bea", "#ff6f9f", "#3aa5c9", "#ffb04a", "#2f9e62"];
+var ICONES = ['<svg viewBox="-70 -260 140 270"><path d="M0-250v40" stroke="#173042" stroke-width="7"/><g class="balance" transform-origin="0 -210"><path d="M-40-170L0-212l40 42z" fill="#1d8a86"/><path d="M-46-168h92L30-30h-60z" fill="#ff7a59"/><path class="brille" d="M-22-150h44l-8 102h-28z" fill="#fff3b8"/><path d="M-40-30h80v18h-80z" fill="#1d8a86"/></g></svg>',
+  '<svg viewBox="-150 -320 300 340">' + palmier(0, 10, 1) + '</svg>',
+  '<svg viewBox="0 0 200 200"><g class="flotte"><path d="M122 22a80 80 0 1 0 60 112A66 66 0 1 1 122 22z" fill="#7a5fd0"/></g><g class="brille" fill="#ffc52e"><rect x="130" y="66" width="34" height="34"/><rect x="130" y="66" width="34" height="34" transform="rotate(45 147 83)"/></g></svg>'];
+
+/* ---- Voix préenregistrées ---- */
+function cle(t) { var h = 5381, k; t = String(t); for (k = 0; k < t.length; k++) h = ((h * 33) ^ t.charCodeAt(k)) >>> 0; return "v" + h.toString(36) + t.length.toString(36); }
+var son = null;
+function stop() { if (son) { son.onended = son.onerror = null; try { son.pause(); } catch (e) {} son = null; } if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) {} }
+function jouer(url, fin, rate) {
+  stop();
+  var a = son = new Audio(url);
+  a.onended = function () { if (a === son) { son = null; if (fin) fin(); } };
+  a.onerror = function () { if (a === son) { son = null; if (rate) rate(); } };
+  var p = a.play();
+  if (p && p["catch"]) p["catch"](function (e) { if (a === son && e && e.name === "NotAllowedError") dire("Clique sur « Écouter » pour lancer le son."); });
+}
+function parler(t, fin) {
+  if (!t) return;
+  var k = cle(t);
+  if (VOIX[k]) { jouer("voix/" + k + ".mp3", fin); return; }
+  stop(); /* secours sur ordinateur : voix de synthèse (jamais pour le Coran) */
+  if (window.speechSynthesis && window.SpeechSynthesisUtterance) { var u = new SpeechSynthesisUtterance(t), v = speechSynthesis.getVoices(); u.lang = "fr-FR"; for (var i = 0; i < v.length; i++) if (/^fr/i.test(v[i].lang)) { u.voice = v[i]; break; } u.rate = .9; speechSynthesis.speak(u); }
+}
+function reciter(ref, fin) { dire(""); jouer(AUDIO + CORAN[ref].n + ".mp3", fin, function () { dire("La récitation n'est pas disponible. Vérifie la connexion internet."); }); }
+function dire(m) { var d = document.getElementById("msg"); if (d) d.textContent = m; }
+
+/* ---- État et sauvegarde ---- */
+var CLE = "jardin-foi-v1", etat = { vue: "accueil", p: 0, m: 0, t: 0, e: 0, i: 0 }, foc = 0, G = {};
+function neuf() { return { anim: 1, p: [{ nom: "Graine de star", age: "4 ans", fait: {}, cours: {} }, { nom: "L'Artiste", age: "5H", fait: {}, cours: {} }, { nom: "Le Tempétueux", age: "7H", fait: {}, cours: {} }] }; }
+function charger() { try { var x = JSON.parse(localStorage.getItem(CLE)); if (x && x.p && x.p.length === 3) return x; } catch (e) {} return neuf(); }
+var S = charger();
+function garder() { try { localStorage.setItem(CLE, JSON.stringify(S)); } catch (e) {} }
+function P() { return S.p[etat.p]; }
+function M() { return MONDES[etat.m]; }
+function T() { return M().themes[etat.t]; }
+function etapes(t) {
+  var l = [{ k: "intro", n: 1 }, { k: "coran", n: t.coran.length }, { k: "prophete", n: t.prophete.length }, { k: "compagnons", n: t.compagnons.length }];
+  if (t.generations && t.generations.length) l.push({ k: "generations", n: t.generations.length });
+  if (t.portrait) l.push({ k: "portrait", n: 1 });
+  l.push({ k: "jeu", n: 1 }, { k: "quiz", n: t.quiz.length }, { k: "applique", n: 1 }, { k: "fin", n: 1 });
+  return l;
+}
+function E() { return etapes(T())[etat.e]; }
+function faits() { var n = 0, l = M().themes; for (var k = 0; k < l.length; k++) if (P().fait[l[k].id]) n++; return n; }
+
+/* ---- Petits outils d'écran ---- */
+function btn(a, t, c) { return '<button class="b ' + (c || "") + '" data-a="' + a + '">' + t + '</button>'; }
+function route() {
+  var l = etapes(T()), s = '<div class="route">', cur = E().k, vu = false;
+  for (var k = 0; k < l.length; k++) { var nm = NOMS_ETAPES[l[k].k]; if (!nm) continue; var ici = l[k].k === cur; if (ici) vu = true; s += '<span class="' + (ici ? "ici" : (!vu && k < etat.e ? "fait" : "")) + '">' + nm + '</span>'; }
+  return s + '</div>';
+}
+function fete() { if (!S.anim) return; var d = document.getElementById("fete"), s = "", c = ["#ffc52e", "#ff7a59", "#a37bea", "#3aa5c9", "#ff6f9f"]; for (var k = 0; k < 26; k++) s += '<i style="left:' + (k * 73 + 20) + 'px;background:' + c[k % 5] + ';animation-delay:' + (k * 7 % 10) / 12 + 's;border-radius:' + (k % 2 ? "50%" : "6px") + '"></i>'; d.innerHTML = s; setTimeout(function () { d.innerHTML = ""; }, 3600); }
+function propre(fr) { return String(fr).replace(/\[\d+\]/g, ""); }
+function bas(l) { return '<div class="bas" id="bas">' + l.join("") + '</div>'; }
+function bLire(t) { return btn("lire", t || "Écouter"); }
+
+/* ---- Textes lus à voix haute (les mêmes servent à fabriquer les fichiers son) ---- */
+function phraseQuiz(q) { return q.q + " " + q.c.join(" ? ") + " ?"; }
+function texte() {
+  var v = etat.vue, t, e, d;
+  if (v === "accueil") return "Qui part à l'aventure aujourd'hui ?";
+  if (v === "carte") return "Bonjour " + P().nom + " ! Choisis un thème dans " + M().titre.toLowerCase() + ".";
+  if (v !== "lecon") return "";
+  t = T(); e = E();
+  if (e.k === "intro") return t.titre + ". " + t.but;
+  if (e.k === "coran") return t.coran[etat.i].simple;
+  if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations") { d = t[e.k][etat.i]; return d.titre + ". " + d.texte; }
+  if (e.k === "portrait") return "Petit portrait : " + t.portrait.nom + ". " + t.portrait.texte;
+  if (e.k === "jeu") return t.jeu.q;
+  if (e.k === "quiz") return phraseQuiz(t.quiz[etat.i]);
+  if (e.k === "applique") return "À moi de jouer ! " + t.applique;
+  return "Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : " + t.defi;
+}
+/* toutes les phrases possibles (pour outils/voix.ps1) */
+function toutesLesPhrases() {
+  var l = [], vu = {}, sv = etat, k, m, t, j, q, x;
+  function add(s) { if (s && !vu[s]) { vu[s] = 1; l.push(cle(s) + "\t" + s); } }
+  etat = { vue: "accueil", p: 0, m: 0, t: 0, e: 0, i: 0 }; add(texte());
+  for (k = 0; k < 3; k++) for (m = 0; m < MONDES.length; m++) { etat = { vue: "carte", p: k, m: m, t: 0, e: 0, i: 0 }; add(texte()); }
+  for (m = 0; m < MONDES.length; m++) for (t = 0; t < MONDES[m].themes.length; t++) {
+    var th = MONDES[m].themes[t], E2 = etapes(th);
+    for (j = 0; j < E2.length; j++) for (k = 0; k < E2[j].n; k++) { etat = { vue: "lecon", p: 0, m: m, t: t, e: j, i: k }; add(texte()); }
+    for (k = 0; k < th.quiz.length; k++) { q = th.quiz[k]; add("Oui ! " + q.e); add("Presque ! " + q.e + " Essaie encore."); }
+    x = th.jeu; add(x.bravo); add(x.rate);
+    if (x.type === "attrape") for (k = 0; k < x.items.length; k++) add("Merci Allah pour " + x.items[k].t + " !");
+    if (x.type === "vraifaux") for (k = 0; k < x.items.length; k++) add(x.items[k].t);
+  }
+  for (k = 0; k < FIXES.length; k++) add(FIXES[k]);
+  etat = sv;
+  return l.join("\n");
+}
+var FIXES = ["Oui ! Et ensuite ?", "Pas encore celle-ci. Regarde bien les images et cherche la suivante.", "Oui, c'est vrai !", "Oui, c'est faux !", "Non, réfléchis encore.", "Bien ! Ces deux-là vont ensemble.", "Pas ensemble. Essaie encore.", "Une tache de moins !", "Encore une fois : où est la graine maintenant ?"];
+
+/* ---- Dessin des écrans ---- */
+function dessiner(garde) {
+  document.getElementById("fete").innerHTML = "";
+  var h = "", v = etat.vue, k, sc = document.getElementById("scene"), t, e, d;
+  var ciel = 0;
+  if (v === "lecon") { var ek = E().k; ciel = ek === "intro" ? 0 : (ek === "applique" || ek === "fin") ? 2 : 1; }
+  sc.className = "c" + ciel + (S.anim ? "" : " calme");
+  if (v === "accueil") {
+    h = '<div class="centre entre"><h1>Le jardin de la foi</h1><p>Qui part à l\'aventure aujourd\'hui ?</p></div><div class="profils">';
+    for (k = 0; k < 3; k++) { var p = S.p[k], n = 0; for (var id in p.fait) n++; h += '<button class="carte k' + k + '" data-a="profil' + k + '">' + ICONES[k] + '<span class="nom">' + p.nom + '</span><span class="det">' + p.age + '</span><span class="det">' + (n ? n + (n > 1 ? " fleurs" : " fleur") + " au jardin" : "Nouveau départ") + '</span></button>'; }
+    h += '</div>' + bas([btn("parent", "Espace parent"), btn("anim", "Animations : " + (S.anim ? "oui" : "non"))]);
+  } else if (v === "carte") {
+    var mo = M();
+    h = '<div class="centre entre"><h2>Monde ' + (etat.m + 1) + ' · ' + mo.titre + '</h2><p style="font-size:36px">' + mo.sous + ' — bonjour ' + P().nom + ' !</p></div><div class="monde">';
+    for (k = 0; k < mo.themes.length; k++) { t = mo.themes[k]; var ok = !!P().fait[t.id], enc = P().cours[t.id]; h += '<button class="b tuile" data-a="theme' + k + '">' + icone(t.icone) + '<span><span class="tn">Thème ' + (k + 1) + (enc && !ok ? " · en cours" : "") + '</span><span class="tt">' + t.court + '</span></span>' + (ok ? '<span class="tf">' + petiteFleur(1, COUL[k]) + '</span>' : "") + '</button>'; }
+    h += '</div><div class="jardin"><span>Mon jardin :</span>';
+    for (k = 0; k < mo.themes.length; k++) h += petiteFleur(P().fait[mo.themes[k].id], COUL[k], k * .15);
+    h += '</div>' + bas([btn("accueil", "Accueil"), bLire()]);
+  } else if (v === "parent") {
+    h = '<h2>Espace parent</h2><div class="page parent" style="top:80px;bottom:120px"><ul>';
+    h += '<li>Niveau unique « débutant » pour les trois enfants : tout est lu à voix haute, sans rien supposer de connu.</li>';
+    h += '<li>Texte arabe et traduction : QuranEnc.com, Muhammad Hamidullah (version V1.0.2 du 02/07/2025). Récitation : Mahmoud Khalil Al-Husary (islamic.network), internet nécessaire.</li>';
+    h += '<li>Les hadiths sont racontés avec des mots simples, pas cités mot à mot ; texte vérifié sur sunnah.com. Les explications ne sont pas un tafsir : à faire relire par une personne de savoir.</li>';
+    h += '<li>La voix française est préenregistrée (voix Windows « Hortense »). Elle ne lit jamais le texte arabe du Coran. Les mots arabes (Al-hamdu lillah, Astaghfirullah) gagnent à être redits par un parent.</li>';
+    h += '<li>Illustrations : paysages et objets seulement, sans personnage. Aucune musique. Aucune donnée envoyée.</li></ul>';
+    var mo2 = MONDES[0];
+    for (k = 0; k < mo2.themes.length; k++) { t = mo2.themes[k]; if (t.parent && t.parent.length) { h += '<h3>Thème ' + (k + 1) + ' · ' + t.court + '</h3><ul>'; for (var j = 0; j < t.parent.length; j++) h += '<li>' + t.parent[j] + '</li>'; h += '</ul>'; } }
+    h += '</div>' + bas([btn("accueil", "Retour")]);
+  } else {
+    t = T(); e = E();
+    if (e.k === "intro") {
+      h = '<div class="page entre" style="top:20px"><div class="vue">' + dessin(t.decor) + '</div><div class="txt"><div class="num">Monde ' + (etat.m + 1) + ' · Thème ' + (etat.t + 1) + '</div><h1>' + t.titre + '</h1><p style="margin-top:22px;font-size:42px">' + t.but + '</p></div></div>' + bas([btn("carte", "La carte"), bLire(), btn("suite", "C'est parti !")]);
+    } else if (e.k === "coran") {
+      var c = t.coran[etat.i], V = CORAN[c.v], fr = propre(V.fr), lg = V.ar.length;
+      h = route() + '<div class="page entre"><div class="vue">' + dessin(c.d) + '</div><div class="txt"><div class="num">Le Coran · ' + "sourate " + c.v.replace(":", ", verset ") + (t.coran.length > 1 ? " · " + (etat.i + 1) + " sur " + t.coran.length : "") + '</div><div class="ar' + (lg > 160 ? " tlong" : lg > 90 ? " long" : "") + '" lang="ar">' + V.ar + '</div><div class="trad' + (fr.length > 150 ? " long" : "") + '">' + fr + '</div><div class="simple">' + c.simple + '</div></div></div>' + bas([btn("prec", "Précédent"), btn("ecoute", "Écouter"), btn("explique", "Explication"), btn("suite", "Suivant")]);
+    } else if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations" || e.k === "portrait") {
+      d = e.k === "portrait" ? { titre: t.portrait.nom, texte: t.portrait.texte, ref: t.portrait.ref, d: t.portrait.d } : t[e.k][etat.i];
+      var qui = { prophete: "Ce qu'a enseigné le Prophète", compagnons: "Ce qu'ont fait les compagnons", generations: "Ceux qui ont suivi les compagnons", portrait: "Petit portrait" }[e.k];
+      h = route() + '<div class="page entre"><div class="vue">' + dessin(d.d) + '</div><div class="txt"><div class="qui">' + qui + '</div><h2>' + d.titre + '</h2><p style="margin-top:20px">' + d.texte + '</p><div class="src">Source : ' + d.ref + '</div></div></div>' + bas([btn("prec", "Précédent"), bLire(), btn("suite", "Suivant")]);
+    } else if (e.k === "jeu") {
+      h = route() + '<div class="page plein entre" id="jeu"></div>' + bas([btn("prec", "Précédent"), bLire("Écouter la consigne")]);
+    } else if (e.k === "quiz") {
+      var q = t.quiz[etat.i];
+      h = route() + '<div class="page plein entre"><div class="num" style="margin:0">Question ' + (etat.i + 1) + ' sur ' + t.quiz.length + '</div><h2>' + q.q + '</h2><div class="choix">';
+      for (k = 0; k < q.c.length; k++) h += btn("rep" + k, q.c[k]);
+      h += '</div><div class="retour" id="retour"></div></div>' + bas([btn("prec", "Précédent"), bLire("Écouter la question")]);
+    } else if (e.k === "applique") {
+      h = '<div class="page entre" style="top:20px"><div class="vue">' + dessin("tapis") + '</div><div class="txt"><h1>À moi de jouer !</h1><p style="margin-top:26px;font-size:48px">' + t.applique + '</p></div></div>' + bas([btn("prec", "Précédent"), bLire(), btn("suite", "Suivant")]);
+    } else {
+      h = '<div class="page entre" style="top:20px"><div class="vue">' + dessin("jardin") + '</div><div class="txt"><h1>Bravo !</h1><p style="margin-top:14px">Une nouvelle fleur pousse dans ton jardin.</p><svg width="150" height="180" viewBox="-60 -120 120 125" style="margin:10px auto">' + fleur(0, 0, COUL[etat.t % 6], .4, 1) + '</svg><h2>Ton défi en famille</h2><p style="margin-top:8px">' + t.defi + '</p></div></div>' + bas([bLire(), btn("refaire", "Recommencer"), btn("carte", "La carte")]);
+    }
+  }
+  document.getElementById("ecran").innerHTML = h + '<div class="msg" id="msg"></div>';
+  if (v === "lecon" && E().k === "jeu") jeuDebut();
+  var l = bs(), a = garde || defaut();
+  foc = 0; for (k = 0; k < l.length; k++) if (l[k].getAttribute("data-a") === a) foc = k; focaliser();
+}
+function defaut() {
+  var v = etat.vue;
+  if (v === "accueil") return "profil" + etat.p;
+  if (v === "carte") { var l = M().themes; for (var k = 0; k < l.length; k++) if (!P().fait[l[k].id]) return "theme" + k; return "theme0"; }
+  if (v === "parent") return "accueil";
+  var k2 = E().k;
+  if (k2 === "quiz") return "rep0";
+  if (k2 === "jeu") return G.premier || "prec";
+  if (k2 === "fin") return "carte";
+  return "suite";
+}
+function bs() { return document.querySelectorAll("#ecran [data-a]"); }
+function focaliser() { var l = bs(); for (var k = 0; k < l.length; k++) l[k].className = l[k].className.replace(/(^| )f(?= |$)/g, "") + (k === foc ? " f" : ""); }
+function focusSur(a) { var l = bs(); for (var k = 0; k < l.length; k++) if (l[k].getAttribute("data-a") === a) { foc = k; focaliser(); return; } }
+function bouger(dx, dy) {
+  var l = bs(); if (!l.length) return; if (foc >= l.length) foc = 0;
+  var a = l[foc].getBoundingClientRect(), ax = (a.left + a.right) / 2, ay = (a.top + a.bottom) / 2, m = -1, best = 1e9;
+  for (var k = 0; k < l.length; k++) { if (k === foc) continue; var r = l[k].getBoundingClientRect(), x = (r.left + r.right) / 2 - ax, y = (r.top + r.bottom) / 2 - ay, av = dx ? x * dx : y * dy, lat = Math.abs(dx ? y : x); if (av <= 4) continue; if (dx && lat > a.height / 2 + 40) continue; var s = av + lat * (dx ? 2 : .4); if (s < best) { best = s; m = k; } }
+  if (m >= 0) { foc = m; focaliser(); }
+}
+
+/* ---- Navigation dans les leçons ---- */
+function sauver() { var p = P(), t = T(); if (E().k === "fin") delete p.cours[t.id]; else p.cours[t.id] = { e: etat.e, i: etat.i }; garder(); }
+function entrer() { /* son automatique à l'arrivée sur un écran */
+  var e = E();
+  if (e.k === "coran") { var c = T().coran[etat.i]; reciter(c.v, function () { parler(c.simple); }); }
+  else parler(texte());
+}
+function suite() {
+  var l = etapes(T());
+  if (etat.i + 1 < l[etat.e].n) etat.i++; else if (etat.e < l.length - 1) { etat.e++; etat.i = 0; }
+  if (E().k === "fin") P().fait[T().id] = 1;
+  sauver(); dessiner(); entrer(); if (E().k === "fin") fete();
+}
+function prec() {
+  var l = etapes(T());
+  if (etat.i > 0) etat.i--; else if (etat.e > 0) { etat.e--; etat.i = l[etat.e].n - 1; } else { carte(); return; }
+  sauver(); dessiner(); entrer();
+}
+function carte() { stop(); etat.vue = "carte"; dessiner(); parler(texte()); }
+function accueil() { stop(); etat.vue = "accueil"; dessiner(); }
+function verdict(ok, t) {
+  var r = document.getElementById("retour"); if (!r) return;
+  r.style.color = ok ? "#1d6b45" : "#a8401f"; r.textContent = t; parler(t);
+  if (ok) { fete(); document.getElementById("bas").innerHTML = btn("prec", "Précédent") + btn("suite", "Suivant"); focusSur("suite"); }
+}
+function repondre(k) { var q = T().quiz[etat.i]; if (k === q.r) verdict(1, "Oui ! " + q.e); else verdict(0, "Presque ! " + q.e + " Essaie encore."); }
+
+/* ---- Les jeux (un état G par partie) ---- */
+var MELANGE = [2, 0, 3, 1, 5, 4];
+function ordreMelange(n) { var l = []; for (var k = 0; k < MELANGE.length; k++) if (MELANGE[k] < n) l.push(MELANGE[k]); return l; }
+function jeuDebut() {
+  var j = T().jeu, z = document.getElementById("jeu"), h = '<h2>' + j.q + '</h2>', k, o;
+  G = { type: j.type, pris: 0, fini: false };
+  if (j.type === "ordre") {
+    o = ordreMelange(j.items.length); h += '<div class="ordre">';
+    for (k = 0; k < o.length; k++) h += btn("ord" + o[k], dessin(j.items[o[k]].d) + '<span class="l">' + j.items[o[k]].t + '</span>', "carteimg");
+    h += '</div>'; G.premier = "ord" + o[0];
+  } else if (j.type === "vraifaux") {
+    h += '<div class="phrase" id="phrase"></div><div class="profils" style="margin-top:0">' + btn("vf1", '<svg viewBox="-60 -10 120 220">' + lanterne(0, 0, 0, "#2f9e62") + '</svg>Vrai', "lant") + btn("vf0", '<svg viewBox="-60 -10 120 220">' + lanterne(0, .5, 0, "#c9413b") + '</svg>Faux', "lant") + '</div>';
+    G.i = 0; G.premier = "vf1";
+  } else if (j.type === "cache") {
+    G.tour = 0; G.cache = 2; h += '<div class="rocs" id="rocs"></div>'; G.premier = "roc0";
+  } else if (j.type === "attrape") {
+    h += '<div class="champ" id="champ">'; var pos = [[80, 40], [420, 150], [760, 20], [1100, 140], [250, 230], [930, 230]];
+    for (k = 0; k < j.items.length; k++) h += '<button class="b" data-a="att' + k + '" style="left:' + pos[k][0] + 'px;top:' + pos[k][1] + 'px"><span class="flotte" style="display:block;animation-delay:-' + k * .6 + 's">' + icone(j.items[k].d) + '</span></button>';
+    h += '</div><div class="panier" id="panier"></div>'; G.premier = "att0";
+  } else if (j.type === "paires") {
+    o = ordreMelange(j.items.length); h += '<div class="paires"><div class="col">';
+    for (k = 0; k < j.items.length; k++) h += btn("pg" + k, j.items[k].g);
+    h += '</div><div class="col">';
+    for (k = 0; k < o.length; k++) h += btn("pd" + o[k], dessin(j.items[o[k]].d) + j.items[o[k]].t);
+    h += '</div></div>'; G.sel = -1; G.premier = "pg0";
+  } else if (j.type === "taches") {
+    h += '<div class="linge" id="linge">'; var tp = [[90, 60], [400, 40], [760, 80], [200, 260], [560, 250], [860, 280]];
+    for (k = 0; k < tp.length; k++) h += '<button class="b tache" data-a="ta' + k + '" style="left:' + tp[k][0] + 'px;top:' + tp[k][1] + 'px"></button>';
+    h += '</div>'; G.n = tp.length; G.premier = "ta0";
+  }
+  z.innerHTML = h + '<div class="retour" id="retour"></div>';
+  if (j.type === "vraifaux") vfMontre();
+  if (j.type === "cache") cacheTour();
+}
+function jeuFini() { G.fini = true; verdict(1, T().jeu.bravo); }
+function vfMontre() { var it = T().jeu.items[G.i]; document.getElementById("phrase").textContent = "« " + it.t + " »"; }
+function cacheTour() {
+  var h = "", k; G.cache = [2, 0, 3, 1][G.tour % 4];
+  for (k = 0; k < 4; k++) h += btn("roc" + k, '<svg viewBox="-170 -220 340 230">' + roche(0, 0, 1, ["#8d8a99", "#9b8f7a", "#7f8fa0", "#a08a8a"][k]) + '</svg>', "roc");
+  document.getElementById("rocs").innerHTML = h; focusSur("roc0");
+}
+function jeuAction(a) {
+  var j = T().jeu, n, b, r = document.getElementById("retour");
+  if (G.fini && !/^ord|^ta|^att/.test(a)) return;
+  if (/^ord/.test(a)) {
+    n = +a.slice(3); b = bouton(a); if (!b || /pris/.test(b.className)) return;
+    if (n === G.pris) { G.pris++; b.className += " pris"; b.innerHTML += '<span class="n">' + G.pris + '</span>'; if (G.pris === j.items.length) jeuFini(); else { r.style.color = "#1d6b45"; r.textContent = "Oui ! Et ensuite ?"; parler("Oui ! Et ensuite ?"); } }
+    else verdict(0, "Pas encore celle-ci. Regarde bien les images et cherche la suivante.");
+  } else if (/^vf/.test(a)) {
+    var it = j.items[G.i], dit = +a.slice(2);
+    if (dit === it.v) {
+      var t = it.v ? "Oui, c'est vrai !" : "Oui, c'est faux !"; r.style.color = "#1d6b45"; r.textContent = t; G.i++;
+      if (G.i >= j.items.length) jeuFini();
+      else { var sv = G; parler(t, function () { if (G === sv) { vfMontre(); r.textContent = ""; parler(j.items[G.i].t); } }); }
+    } else verdict(0, "Non, réfléchis encore.");
+  } else if (/^roc/.test(a)) {
+    n = +a.slice(3); b = bouton(a);
+    if (n === G.cache) {
+      b.innerHTML = '<svg viewBox="-170 -220 340 230">' + roche(0, 0, 1, "#cfcbd8") + graine(0, -90, 1.6) + '</svg>'; G.tour++;
+      if (G.tour >= (j.tours || 1)) jeuFini();
+      else { fete(); r.style.color = "#1d6b45"; r.textContent = j.bravo; var g2 = G; parler(j.bravo, function () { if (G === g2) { cacheTour(); r.textContent = "Encore une fois : où est la graine maintenant ?"; parler(r.textContent); } }); }
+    } else { b.style.opacity = ".45"; verdict(0, j.rate); }
+  } else if (/^att/.test(a)) {
+    n = +a.slice(3); b = bouton(a); if (!b) return;
+    b.parentNode.removeChild(b); document.getElementById("panier").innerHTML += icone(j.items[n].d); G.pris++;
+    if (G.pris >= j.items.length) jeuFini(); else { r.style.color = "#1d6b45"; r.textContent = "Merci Allah pour " + j.items[n].t + " !"; parler(r.textContent); var l = bs(); for (var k = 0; k < l.length; k++) if (/^att/.test(l[k].getAttribute("data-a"))) { foc = k; break; } focaliser(); }
+  } else if (/^pg/.test(a)) {
+    n = +a.slice(2); b = bouton(a); if (/ok/.test(b.className)) return;
+    var l2 = bs(); for (var i = 0; i < l2.length; i++) l2[i].className = l2[i].className.replace(/ sel/g, "");
+    b.className += " sel"; G.sel = n; focusSur("pd" + ordreMelange(j.items.length)[0]);
+  } else if (/^pd/.test(a)) {
+    n = +a.slice(2); b = bouton(a); if (/ok/.test(b.className)) return;
+    if (G.sel < 0) { focusSur("pg0"); return; }
+    if (n === G.sel) {
+      var g = bouton("pg" + n); g.className = g.className.replace(/ sel/g, "") + " ok"; b.className += " ok"; G.pris++; G.sel = -1;
+      if (G.pris >= j.items.length) jeuFini(); else { r.style.color = "#1d6b45"; r.textContent = "Bien ! Ces deux-là vont ensemble."; parler(r.textContent); for (var q = 0; q < j.items.length; q++) if (!/ok/.test(bouton("pg" + q).className)) { focusSur("pg" + q); break; } }
+    } else verdict(0, "Pas ensemble. Essaie encore.");
+  } else if (/^ta/.test(a)) {
+    b = bouton(a); if (!b || /part/.test(b.className)) return;
+    b.className += " part"; b.removeAttribute("data-a"); G.pris++;
+    setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 650);
+    if (G.pris >= G.n) jeuFini(); else { r.style.color = "#1d6b45"; r.textContent = "Une tache de moins !"; parler(r.textContent); var l3 = bs(); for (var m = 0; m < l3.length; m++) if (/^ta/.test(l3[m].getAttribute("data-a"))) { foc = m; break; } focaliser(); }
+  }
+}
+function bouton(a) { var l = bs(); for (var k = 0; k < l.length; k++) if (l[k].getAttribute("data-a") === a) return l[k]; return null; }
+
+/* ---- Actions ---- */
+function agir(a) {
+  if (!a) return;
+  if (a === "suite") { stop(); suite(); }
+  else if (a === "prec") { stop(); prec(); }
+  else if (a === "accueil") accueil();
+  else if (a === "carte") carte();
+  else if (a === "parent") { stop(); etat.vue = "parent"; dessiner(); }
+  else if (a === "anim") { S.anim = S.anim ? 0 : 1; garder(); dessiner("anim"); }
+  else if (a === "lire") parler(texte());
+  else if (a === "ecoute") reciter(T().coran[etat.i].v);
+  else if (a === "explique") parler(T().coran[etat.i].simple);
+  else if (a === "refaire") { stop(); etat.e = 0; etat.i = 0; sauver(); dessiner(); entrer(); }
+  else if (/^profil/.test(a)) { etat.p = +a.slice(6); etat.m = 0; carte(); }
+  else if (/^theme/.test(a)) { stop(); etat.vue = "lecon"; etat.t = +a.slice(5); var c = P().cours[T().id]; etat.e = c ? c.e : 0; etat.i = c ? c.i : 0; if (etat.e >= etapes(T()).length - 1) { etat.e = 0; etat.i = 0; } dessiner(); entrer(); }
+  else if (/^rep/.test(a)) repondre(+a.slice(3));
+  else jeuAction(a);
+}
+var dernier = 0;
+function retour() { var t = Date.now(); if (t - dernier < 400) return; dernier = t; if (etat.vue === "parent" || etat.vue === "carte") accueil(); else if (etat.vue === "lecon") { stop(); prec(); } }
+document.addEventListener("keydown", function (ev) {
+  var k = ev.keyCode, n = ev.key, ok = true;
+  if (k === 37) bouger(-1, 0); else if (k === 39) bouger(1, 0); else if (k === 38) bouger(0, -1); else if (k === 40) bouger(0, 1);
+  else if (k === 13 || k === 32) { var l = bs(); if (l[foc]) agir(l[foc].getAttribute("data-a")); }
+  else if (k === 8 || k === 27 || k === 461 || k === 10009 || n === "GoBack" || n === "BrowserBack") { if (etat.vue === "accueil") ok = false; else retour(); }
+  else if (k === 415 || k === 179 || k === 19 || k === 10252) { if (etat.vue === "lecon" && E().k === "coran") { if (son) { if (son.paused) son.play(); else son.pause(); } else agir("ecoute"); } }
+  else ok = false;
+  if (ok) ev.preventDefault();
+});
+function cible(t) { while (t && t.getAttribute && !t.getAttribute("data-a")) t = t.parentNode; return t && t.getAttribute ? t : null; }
+document.addEventListener("click", function (ev) { var t = cible(ev.target); if (!t) return; var l = bs(); for (var k = 0; k < l.length; k++) if (l[k] === t) foc = k; focaliser(); t.blur(); agir(t.getAttribute("data-a")); });
+/* pointeur de la TV : le bouton sous le pointeur s'allume */
+document.addEventListener("mouseover", function (ev) { var t = cible(ev.target); if (!t) return; var l = bs(); for (var k = 0; k < l.length; k++) if (l[k] === t && foc !== k) { foc = k; focaliser(); } });
+try { history.pushState({ a: 1 }, ""); window.addEventListener("popstate", function () { if (etat.vue !== "accueil") { history.pushState({ a: 1 }, ""); retour(); } }); } catch (e) {}
+function taille() { var s = Math.min(innerWidth / 1920, innerHeight / 1080); document.getElementById("scene").style.transform = "translate(" + (innerWidth - 1920 * s) / 2 + "px," + (innerHeight - 1080 * s) / 2 + "px) scale(" + s + ")"; }
+window.addEventListener("resize", taille); taille(); dessiner();
+</script>
+</body>
+</html>

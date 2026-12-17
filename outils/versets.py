@@ -1,0 +1,31 @@
+"""Récupère le texte arabe et la traduction Hamidullah des versets utilisés, depuis l'API de QuranEnc.com.
+Écrit data/versets.js (ne jamais modifier ce fichier à la main : relancer ce script).
+Usage : python -I outils/versets.py <dossier du projet>
+"""
+import json, sys, urllib.request
+
+ROOT = sys.argv[1]
+TRAD = "french_hameedullah"
+# (sourate, premier verset, dernier verset)
+VOULUS = [(1, 1, 7), (112, 1, 4), (31, 16, 16), (14, 7, 7), (55, 1, 9), (96, 1, 5), (2, 2, 2), (39, 53, 53)]
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "ecole-tv-famille"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+out = {}
+for s, a, b in VOULUS:
+    for v in get("https://quranenc.com/api/v1/translation/sura/%s/%d" % (TRAD, s))["result"]:
+        n = int(v["aya"])
+        if a <= n <= b:
+            out["%d:%d" % (s, n)] = {"n": int(v["id"]), "ar": v["arabic_text"], "fr": v["translation"], "notes": v["footnotes"]}
+
+js = ("/* Texte arabe et traduction : QuranEnc.com, Muhammad Hamidullah (" + TRAD + ", version V1.0.2 du 02/07/2025).\n"
+      "   Fichier généré par outils/versets.py : ne pas modifier à la main. n = numéro du verset de 1 à 6236 (récitation). */\n"
+      "var CORAN=" + json.dumps(out, ensure_ascii=False, indent=0) + ";\n")
+open(ROOT + "/data/versets.js", "w", encoding="utf-8", newline="\n").write(js)
+for k, v in out.items():
+    print(k, v["n"], v["fr"][:90])
