@@ -600,5 +600,71 @@ var CORAN={
 "ar": "فَإِذَا قَرَأۡتَ ٱلۡقُرۡءَانَ فَٱسۡتَعِذۡ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ",
 "fr": "Lorsque tu lis le Coran, demande la protection (cherche refuge auprès) d’Allah contre le Diable (Satan) banni.",
 "notes": ""
+},
+"113:1": {
+"n": 6226,
+"ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+"fr": "Dis: \"Je cherche protection auprès du Seigneur de l’aube naissante,",
+"notes": ""
+},
+"113:2": {
+"n": 6227,
+"ar": "مِن شَرِّ مَا خَلَقَ",
+"fr": "contre le mal des êtres qu’Il a créés,",
+"notes": ""
+},
+"113:3": {
+"n": 6228,
+"ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+"fr": "contre le mal de l’obscurité quand elle s’approfondit,",
+"notes": ""
+},
+"113:4": {
+"n": 6229,
+"ar": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ",
+"fr": "contre le mal de celles qui soufflent (les sorcières) sur les nœuds,",
+"notes": ""
+},
+"113:5": {
+"n": 6230,
+"ar": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+"fr": "et contre le mal de l’envieux quand il envie[1].\"",
+"notes": "[1] Quand il envie: quand l’envie se manifeste."
+},
+"114:1": {
+"n": 6231,
+"ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+"fr": "Dis : \"Je cherche protection auprès du Seigneur des hommes.",
+"notes": ""
+},
+"114:2": {
+"n": 6232,
+"ar": "مَلِكِ ٱلنَّاسِ",
+"fr": "Le Souverain des hommes,",
+"notes": ""
+},
+"114:3": {
+"n": 6233,
+"ar": "إِلَٰهِ ٱلنَّاسِ",
+"fr": "Dieu des hommes,",
+"notes": ""
+},
+"114:4": {
+"n": 6234,
+"ar": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+"fr": "contre le mal du mauvais conseiller, furtif,",
+"notes": ""
+},
+"114:5": {
+"n": 6235,
+"ar": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+"fr": "qui insuffle des mauvaises pensées dans les poitrines des hommes,",
+"notes": ""
+},
+"114:6": {
+"n": 6236,
+"ar": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+"fr": "qu’il (le conseiller) soit un djinn, ou un être humain\".",
+"notes": ""
 }
 };

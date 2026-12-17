@@ -6,6 +6,7 @@ v1gl41sg1w	Bonjour Graine de star ! Choisis un thème dans le village des cœurs
 v10v97co1x	Bonjour Graine de star ! Choisis un thème dans une journée lumineuse.
 v1h1v5z61z	Bonjour Graine de star ! Choisis un thème dans sur les pas du prophète.
 vvxumei1v	Bonjour Graine de star ! Choisis un thème dans la prière pas à pas.
+v175j7l31k	Bonjour Graine de star ! Choisis un thème dans par cœur.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
 v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
@@ -13,6 +14,7 @@ v1qpwmlw1r	Bonjour L'Artiste ! Choisis un thème dans le village des cœurs.
 v19p8acc1s	Bonjour L'Artiste ! Choisis un thème dans une journée lumineuse.
 v1ld6axy1u	Bonjour L'Artiste ! Choisis un thème dans sur les pas du prophète.
 v182bnta1q	Bonjour L'Artiste ! Choisis un thème dans la prière pas à pas.
+v10lspab1f	Bonjour L'Artiste ! Choisis un thème dans par cœur.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
 v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
@@ -20,6 +22,7 @@ v3etudy1v	Bonjour Le Tempétueux ! Choisis un thème dans le village des cœurs.
 v1pcfhz21w	Bonjour Le Tempétueux ! Choisis un thème dans une journée lumineuse.
 vm2bcuc1y	Bonjour Le Tempétueux ! Choisis un thème dans sur les pas du prophète.
 v13wyuuk1u	Bonjour Le Tempétueux ! Choisis un thème dans la prière pas à pas.
+v18bpd411j	Bonjour Le Tempétueux ! Choisis un thème dans par cœur.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -1005,6 +1008,118 @@ vx1t19g20	Presque ! Dans la 3e rak'at du witr, avant de s'incliner. Essaie encor
 v13i83oo22	Oui ! On prie le witr après Al-Isha : c'est la dernière prière de la nuit.
 v1to806w2l	Presque ! On prie le witr après Al-Isha : c'est la dernière prière de la nuit. Essaie encore.
 v1jxut7f1j	Bravo ! Sunna, Al-Isha, sunna, puis le witr en dernier.
+v176bgnn44	Al-Kawthar. Al-Kawthar est la plus courte sourate du Coran : seulement 3 versets. C'est une très bonne sourate pour commencer à apprendre par cœur !
+v1ngtg3o2n	Allah dit au Prophète : Nous t'avons donné Al-Kawthar, c'est-à-dire beaucoup, beaucoup de bien.
+v1xv4b5s13	Pour remercier Allah, on prie pour Lui.
+vfrneha2g	Apprenons par cœur, un verset à la fois. Écoute bien le récitant, puis répète après lui.
+vkmi2f815	Verset suivant. Écoute bien, puis répète.
+v1ukac3g1t	Maintenant, tout ensemble ! Écoute, puis récite avec le récitant.
+v1jg7z6he4	Pourquoi souris-tu ?. Un jour, le Prophète, paix et bénédiction sur lui, était assis avec ses compagnons. Il s'est endormi un petit instant, puis il a levé la tête en souriant. Ils ont demandé : « Pourquoi souris-tu ? » Il a dit : « Une sourate vient de m'être révélée », et il a récité Al-Kawthar. Puis il a expliqué : Al-Kawthar est une rivière que mon Seigneur m'a promise, pleine de bien. Au Jour de la Résurrection, ma communauté viendra y boire, et les coupes y seront aussi nombreuses que les étoiles.
+v5ew40d6s	Anas était là. C'est Anas ibn Malik qui raconte ce moment. Il était assis avec le Prophète quand Al-Kawthar a été révélée, et il a entendu la sourate pour la première fois, de la bouche du Prophète. Il l'a retenue, et il l'a racontée pour nous.
+v10pldjl1y	Remets les versets d'Al-Kawthar dans l'ordre. Le récitant te les lira.
+v1mvz6gz1a	Combien de versets a Al-Kawthar ? 3 ? 7 ? 10 ?
+v1tksxif2y	Al-Kawthar, c'est… beaucoup de bien, et une rivière promise au Prophète ? un nom de ville ? une montagne ?
+v1i91f1s37	Pourquoi le Prophète souriait-il ? Une sourate venait de lui être révélée ? Il avait gagné un jeu ? Il avait faim ?
+vllffjx1y	À moi de jouer ! Je récite Al-Kawthar dans ma prière, après Al-Fatiha.
+v19y5v8k3t	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Récite Al-Kawthar par cœur à tes parents, sans regarder l'écran.
+vpdugnn1o	Oui ! Al-Kawthar a 3 versets : c'est la plus courte sourate.
+v1tiqe8z27	Presque ! Al-Kawthar a 3 versets : c'est la plus courte sourate. Essaie encore.
+v1uy0aat25	Oui ! Al-Kawthar, c'est beaucoup de bien, et une rivière promise au Prophète.
+v1iy44ut2o	Presque ! Al-Kawthar, c'est beaucoup de bien, et une rivière promise au Prophète. Essaie encore.
+v1xn0vgb1t	Oui ! Il souriait parce qu'Al-Kawthar venait de lui être révélée.
+vu0gs3v2c	Presque ! Il souriait parce qu'Al-Kawthar venait de lui être révélée. Essaie encore.
+v1csv2ou18	Bravo ! Tu as remis Al-Kawthar dans l'ordre.
+v13aiamq23	Pas encore ce verset. Écoute bien la sourate, et cherche le verset suivant.
+vvyt6ag47	Al-Ikhlas. Al-Ikhlas parle d'Allah : Il est Un, personne n'est comme Lui. Tu l'as découverte dans le premier monde. Maintenant, on l'apprend par cœur !
+v6uwbf219	Dis : Allah est Un. Il n'y a qu'un seul Dieu.
+vql4aku1e	Personne n'est comme Allah. Rien ne Lui ressemble.
+v17tmdpz7u	Un tiers du Coran en une nuit. Le Prophète, paix et bénédiction sur lui, a demandé à ses compagnons : « Est-ce difficile pour l'un de vous de réciter un tiers du Coran en une nuit ? » Ils ont trouvé ça très difficile. Il leur a dit : « Qul huwa llahu ahad vaut un tiers du Coran ! »
+v1tbq3im90	Rassemblez-vous !. Le Prophète a dit : « Rassemblez-vous, je vais vous réciter un tiers du Coran. » Les compagnons se sont réunis. Il est venu, il a récité Al-Ikhlas, puis il est rentré chez lui. Les compagnons se demandaient pourquoi. Il est revenu et a dit : « Je vous l'avais dit : cette sourate vaut un tiers du Coran. »
+v163og531x	Remets les versets d'Al-Ikhlas dans l'ordre. Le récitant te les lira.
+viaxfm818	Combien de versets a Al-Ikhlas ? 4 ? 3 ? 7 ?
+v1yges1a1k	Al-Ikhlas vaut… un tiers du Coran ? rien ? un seul mot ?
+v1khdqmy1x	De qui parle Al-Ikhlas ? D'Allah, l'Unique ? D'un roi ? D'un animal ?
+v1m2x16a1i	À moi de jouer ! Avant de dormir, je récite Al-Ikhlas.
+v1br7vwf3v	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Récite Al-Ikhlas par cœur à tes parents, puis récitez-la ensemble.
+v1l8z2zss	Oui ! Al-Ikhlas a 4 versets.
+vsdjso1b	Presque ! Al-Ikhlas a 4 versets. Essaie encore.
+vtf2iiv1o	Oui ! Le Prophète a dit qu'Al-Ikhlas vaut un tiers du Coran.
+v1ho69dj27	Presque ! Le Prophète a dit qu'Al-Ikhlas vaut un tiers du Coran. Essaie encore.
+v130vc221w	Oui ! Al-Ikhlas parle d'Allah : Il est Un, personne n'est comme Lui.
+vp47nyy2f	Presque ! Al-Ikhlas parle d'Allah : Il est Un, personne n'est comme Lui. Essaie encore.
+veur3bc14	Bravo ! Al-Ikhlas est dans le bon ordre.
+vu4vov14x	Les invocations Rabbana. À la fin de la prière, assis, on dit deux invocations qui viennent du Coran. Elles commencent par « Rabbana » : notre Seigneur. Apprenons-les par cœur !
+vm2ol1o2j	Seigneur, donne-nous du bien dans ce monde, du bien dans l'au-delà, et protège-nous du feu.
+v1eu6j5p2u	Seigneur, pardonne-moi, pardonne à mes parents et à tous les croyants, le jour où on fera les comptes.
+vq94t1qcf	Le malade qui a guéri. Le Prophète, paix et bénédiction sur lui, est allé voir un musulman malade, devenu très faible. Il lui a demandé : « Est-ce que tu as demandé quelque chose à Allah ? » L'homme avait fait une invocation qui n'était pas bonne. Le Prophète lui a dit : « Pourquoi n'as-tu pas dit : Rabbana atina fi d-dunya hasanatan, wa fi l-akhirati hasanatan, wa qina 'adhaba n-nar ? » Il a fait cette invocation pour lui, et Allah l'a guéri.
+v1x66agp89	L'invocation préférée d'Anas. Qatada a demandé à Anas quelle invocation le Prophète faisait le plus souvent. Anas a répondu : « Rabbana atina fi d-dunya hasanatan… » Et à chaque fois qu'Anas faisait une invocation, il disait celle-là. Et quand il en faisait une autre, il ajoutait aussi celle-là !
+v13unvu6z	Relie chaque invocation à son sens.
+v2atvzo1p	« Rabbana », ça veut dire… notre Seigneur ? bonjour ? merci ?
+v14iy1zx33	Quand dit-on les invocations Rabbana ? Assis, à la fin de la prière ? Au tout début, debout ? Pendant le ruku ?
+vxdol3u39	Dans Rabbana ighfir li, on demande pardon pour… soi, ses parents et les croyants ? personne ? seulement les animaux ?
+vdr4hjl21	À moi de jouer ! Je fais l'invocation Rabbana ighfir li pour mes parents.
+v16i1vl39	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Ce soir, dis Rabbana atina avec tes parents.
+v1chlgw015	Oui ! Rabbana veut dire : notre Seigneur.
+vx2bnf41o	Presque ! Rabbana veut dire : notre Seigneur. Essaie encore.
+v9bg5oj1q	Oui ! On les dit assis, à la fin de la prière, avant le salam.
+v1ltrzhv29	Presque ! On les dit assis, à la fin de la prière, avant le salam. Essaie encore.
+v12l484u25	Oui ! On demande pardon pour soi, pour ses parents et pour tous les croyants.
+v1h8rpz22o	Presque ! On demande pardon pour soi, pour ses parents et pour tous les croyants. Essaie encore.
+v435tkn17	Bravo ! Tu connais le sens des invocations.
+vnv8lo94j	Al-Fatiha. Al-Fatiha est la plus grande sourate du Coran, et on la récite à chaque rak'at. Elle a 7 versets. On va l'apprendre tranquillement, un verset à la fois.
+vf0sa7e2a	C'est Toi seul que nous adorons, et c'est à Toi seul que nous demandons de l'aide.
+v1ju69k0q	Montre-nous le bon chemin.
+vnwcp59u	Deux lumières. Un jour, une porte du ciel s'est ouverte, et un ange est descendu sur la terre pour la première fois. Il a salué le Prophète, paix et bénédiction sur lui, et lui a dit : « Réjouis-toi de deux lumières qu'aucun prophète n'a reçues avant toi : Al-Fatiha, et la fin de la sourate Al-Baqara. Chaque lettre que tu en réciteras te sera donnée. »
+v1fajzjq8b	Le chef piqué par un scorpion. Pendant un voyage, des compagnons se sont arrêtés près d'une tribu. Le chef venait d'être piqué par un scorpion. L'un des compagnons a récité Al-Fatiha pour lui, et le chef a guéri. Ils l'ont raconté au Prophète, qui a dit : « Comment savait-il qu'Al-Fatiha soigne ? »
+v17k1d106g	Petit portrait : Abu Sa'id al-Khudri. Abu Sa'id al-Khudri était un compagnon du Prophète. Il était dans le voyage où Al-Fatiha a soigné le chef de la tribu, et il a raconté beaucoup de paroles du Prophète, comme celle sur Al-Ikhlas.
+v171up3k1x	Remets les versets d'Al-Fatiha dans l'ordre. Le récitant te les lira.
+v1usjmxj18	Combien de versets a Al-Fatiha ? 7 ? 3 ? 4 ?
+vep6qi82h	Quand récite-t-on Al-Fatiha ? À chaque rak'at ? Une fois par an ? Jamais dans la prière ?
+v1hnboep1t	L'ange a appelé Al-Fatiha… une lumière ? un secret ? une maison ?
+vyt2mky1y	À moi de jouer ! Je récite Al-Fatiha lentement, en pensant à son sens.
+vrhee9548	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Apprends un nouveau verset d'Al-Fatiha chaque jour, et récite-le à tes parents.
+v17hm25os	Oui ! Al-Fatiha a 7 versets.
+vl4uinw1b	Presque ! Al-Fatiha a 7 versets. Essaie encore.
+v1jf930320	Oui ! L'ange a parlé de deux lumières : Al-Fatiha et la fin d'Al-Baqara.
+v1hke9s32j	Presque ! L'ange a parlé de deux lumières : Al-Fatiha et la fin d'Al-Baqara. Essaie encore.
+v1juzd2s1g	Bravo ! Les 7 versets d'Al-Fatiha sont dans l'ordre.
+vheglta3t	An-Nas. An-Nas veut dire « les hommes ». Avec cette sourate, on demande à Allah de nous protéger des mauvaises pensées. Elle a 6 versets.
+v1445fr51z	Dis : je demande la protection d'Allah, le Seigneur de tous les hommes.
+v129lxy226	Il nous protège de celui qui souffle de mauvaises idées dans le cœur des gens.
+vnncg8p6m	Des versets merveilleux. Le Prophète, paix et bénédiction sur lui, a dit à Uqba ibn Amir : « Des versets merveilleux ont été révélés cette nuit, on n'en a jamais vu de pareils : Qul a'udhu bi rabbi l-falaq, et Qul a'udhu bi rabbi n-nas. »
+v1flt2og7b	Aïcha récitait pour lui. Quand le Prophète était malade, il récitait Al-Falaq et An-Nas, puis il soufflait doucement sur lui. Aïcha raconte : quand il est devenu très malade, c'est moi qui les récitais pour lui, et je passais sa main sur lui, pour la bénédiction.
+vaw7o1p1u	Remets les versets d'An-Nas dans l'ordre. Le récitant te les lira.
+vr0j6u91d	An-Nas veut dire… les hommes ? la lune ? le feu ?
+v1waac2u2q	Avec An-Nas, on demande à Allah… de nous protéger des mauvaises pensées ? un jouet ? de la pluie ?
+v1j0t8sy25	Qui récitait An-Nas pour le Prophète malade ? Aïcha ? Personne ? Un médecin ?
+v1djidcz29	À moi de jouer ! Quand j'ai une mauvaise idée, je demande à Allah de me protéger.
+v10w8p6t3i	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Récite An-Nas par cœur à tes parents avant de dormir.
+v1spnl2610	Oui ! An-Nas veut dire : les hommes.
+vg696z21j	Presque ! An-Nas veut dire : les hommes. Essaie encore.
+v1x5gto31s	Oui ! On demande à Allah de nous protéger des mauvaises pensées.
+v6xxbwj2b	Presque ! On demande à Allah de nous protéger des mauvaises pensées. Essaie encore.
+veh9t20k	Oui ! C'était Aïcha.
+vqjptxk13	Presque ! C'était Aïcha. Essaie encore.
+v5klj611	Bravo ! An-Nas est dans le bon ordre.
+vj0xqil43	Al-Falaq. Al-Falaq veut dire « l'aube », quand la lumière arrive. On demande à Allah de nous protéger de tout ce qui est mauvais. Elle a 5 versets.
+v1z0lwgt27	Dis : je demande la protection du Seigneur de l'aube, quand la lumière se lève.
+v1fcx4fu1d	Allah nous protège aussi quand il fait tout noir.
+v1ggjp6f9j	Le vent et le noir. Uqba ibn Amir voyageait avec le Prophète, paix et bénédiction sur lui. Tout à coup, un grand vent s'est levé et il a fait très noir. Le Prophète a récité Al-Falaq et An-Nas pour demander la protection d'Allah. Puis il a dit : « Uqba, demande la protection d'Allah avec ces deux sourates : rien ne protège autant qu'elles. »
+vrx5dj15q	Uqba les a gardées. Uqba a bien retenu la leçon. Il a raconté qu'il entendait aussi le Prophète réciter ces deux sourates quand il guidait la prière. Grâce à Uqba, nous savons combien elles sont précieuses.
+v1mg0z5h50	Petit portrait : Uqba ibn Amir. Uqba ibn Amir était un compagnon qui voyageait avec le Prophète. C'est à lui que le Prophète a parlé des versets merveilleux d'Al-Falaq et d'An-Nas.
+vdtk8mw1w	Remets les versets d'Al-Falaq dans l'ordre. Le récitant te les lira.
+vuy73ny1b	Al-Falaq veut dire… l'aube ? la mer ? le soir ?
+vivfab22e	Pendant le grand vent, le Prophète a récité… Al-Falaq et An-Nas ? rien ? une chanson ?
+v1920m7z17	Combien de versets a Al-Falaq ? 5 ? 6 ? 3 ?
+v1w6kze01r	À moi de jouer ! Quand j'ai peur, je récite Al-Falaq et An-Nas.
+vqlrhtv3t	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avant de dormir, récitez ensemble Al-Ikhlas, Al-Falaq et An-Nas.
+v1nnj5zcy	Oui ! Al-Falaq veut dire : l'aube.
+vvrsc9k1h	Presque ! Al-Falaq veut dire : l'aube. Essaie encore.
+vqvg5vp11	Oui ! Il a récité Al-Falaq et An-Nas.
+v1n6ijw51k	Presque ! Il a récité Al-Falaq et An-Nas. Essaie encore.
+vjnl7jar	Oui ! Al-Falaq a 5 versets.
+vsabwl21a	Presque ! Al-Falaq a 5 versets. Essaie encore.
+v1xrgskt1y	Bravo ! Al-Falaq est dans le bon ordre. Tu as fini le monde Par cœur !
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !
