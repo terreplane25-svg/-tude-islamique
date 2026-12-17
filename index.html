@@ -52,7 +52,7 @@ p{font-size:42px;line-height:1.35}
 .large .simple{font-size:34px}
 /* jeux du monde 2 */
 .pil{display:flex;align-items:center;justify-content:center}
-.pil svg{width:520px;height:560px;flex:none}
+.pil svg{width:500px;height:520px;flex:none}
 .alluD{width:860px;margin-left:40px}.alluD .phrase{font-size:54px;min-height:140px}.alluD .grand{margin-left:0}
 .pchoix{display:flex;flex-wrap:wrap;width:1040px;justify-content:center}
 .pchoix .b{width:480px;margin:8px 12px;min-height:84px}
@@ -212,17 +212,18 @@ p{font-size:42px;line-height:1.35}
 <div id="fete"></div><div id="ecran"></div>
 </div>
 <script>var MONDES=[];</script>
-<script src="data/versets.js?v=8"></script>
-<script src="data/monde1.js?v=8"></script>
-<script src="data/monde2.js?v=8"></script>
-<script src="data/monde3.js?v=8"></script>
-<script src="data/monde4.js?v=8"></script>
-<script src="data/monde5.js?v=8"></script>
-<script src="data/monde6.js?v=8"></script>
-<script src="data/monde7.js?v=8"></script>
-<script src="data/monde8.js?v=8"></script>
-<script src="data/monde9.js?v=8"></script>
-<script src="data/voix.js?v=8"></script>
+<script src="data/versets.js?v=10"></script>
+<script src="data/monde1.js?v=10"></script>
+<script src="data/monde2.js?v=10"></script>
+<script src="data/monde3.js?v=10"></script>
+<script src="data/monde4.js?v=10"></script>
+<script src="data/monde5.js?v=10"></script>
+<script src="data/monde6.js?v=10"></script>
+<script src="data/monde7.js?v=10"></script>
+<script src="data/monde8.js?v=10"></script>
+<script src="data/monde9.js?v=10"></script>
+<script src="data/monde10.js?v=10"></script>
+<script src="data/voix.js?v=10"></script>
 <script>
 /* Le jardin de la foi : programme d'enseignement islamique pour la TV. Code simple (ES5) pour le navigateur de la TV.
    Construit à partir de la leçon pilote v2. Contenu dans data/ : ne pas écrire de verset ou de hadith ici.
@@ -242,10 +243,10 @@ function lanterne(x, d, y, c) { y = y || 0; return '<g transform="translate(' + 
 function roche(x, y, t, c) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-150 0Q-170-90-110-150-40-210 40-190 130-170 160-80 175 0 150 0z" fill="' + (c || "#8d8a99") + '"/><path d="M-110-30Q-90-120-30-150" fill="none" stroke="#a9a6b6" stroke-width="16" stroke-linecap="round"/><path d="M20-180l-10 60 30 40-20 60" fill="none" stroke="#6f6c7c" stroke-width="8"/></g>'; }
 function graine(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><circle class="brille" r="34" fill="#fff3b8"/><ellipse rx="13" ry="18" fill="#c98a2c"/><path d="M0-18q6 14 0 34" stroke="#8a5a1a" stroke-width="3" fill="none"/></g>'; }
 var PCOUL = ["#2f9e62", "#3aa5c9", "#ffb04a", "#a37bea", "#ff7a59"];
-function maisonPiliers(n, anim) {
-  var s = '<path d="M100 600h440v40H100z" fill="#a8683a"/>', k, x;
-  for (k = 0; k < 5; k++) { x = 140 + k * 90; s += k < n ? '<g class="' + (anim ? "pousse" : "") + '" style="transform-origin:' + (x + 25) + 'px 600px;animation-delay:' + (anim ? k * .25 : 0) + 's"><path d="M' + x + ' 600V340h50v260z" fill="' + PCOUL[k] + '"/><path d="M' + (x - 8) + ' 340h66v-18h-66z" fill="#fffaf0"/></g>' : '<path d="M' + x + ' 600V340h50v260z" fill="none" stroke="#a8683a" stroke-width="5" stroke-dasharray="14 12"/>'; }
-  s += n >= 5 ? '<g class="' + (anim ? "pousse" : "") + '" style="transform-origin:320px 300px;animation-delay:' + (anim ? 1.3 : 0) + 's"><path d="M110 322h420v-26H110z" fill="#c9413b"/><path d="M100 296L320 170l220 126z" fill="#c9413b"/><circle cx="320" cy="250" r="22" fill="#ffd23f"/></g>' : '<path d="M100 296L320 170l220 126z" fill="none" stroke="#c9413b" stroke-width="5" stroke-dasharray="14 12"/>';
+function maisonPiliers(n, anim, tot) {
+  tot = tot || 5; var s = '<path d="M100 600h440v40H100z" fill="#a8683a"/>', k, x, st = tot > 5 ? 76 : 90, x0 = tot > 5 ? 122 : 140;
+  for (k = 0; k < tot; k++) { x = x0 + k * st; s += k < n ? '<g class="' + (anim ? "pousse" : "") + '" style="transform-origin:' + (x + 25) + 'px 600px;animation-delay:' + (anim ? k * .25 : 0) + 's"><path d="M' + x + ' 600V340h50v260z" fill="' + PCOUL[k % PCOUL.length] + '"/><path d="M' + (x - 8) + ' 340h66v-18h-66z" fill="#fffaf0"/></g>' : '<path d="M' + x + ' 600V340h50v260z" fill="none" stroke="#a8683a" stroke-width="5" stroke-dasharray="14 12"/>'; }
+  s += n >= tot ? '<g class="' + (anim ? "pousse" : "") + '" style="transform-origin:320px 300px;animation-delay:' + (anim ? 1.3 : 0) + 's"><path d="M110 322h420v-26H110z" fill="#c9413b"/><path d="M100 296L320 170l220 126z" fill="#c9413b"/><circle cx="320" cy="250" r="22" fill="#ffd23f"/></g>' : '<path d="M100 296L320 170l220 126z" fill="none" stroke="#c9413b" stroke-width="5" stroke-dasharray="14 12"/>';
   return s;
 }
 function pelote(x, y, c) { return '<g transform="translate(' + x + ' ' + y + ')"><circle r="62" fill="' + c + '"/><path d="M-50-30q50 30 100 0M-58 6q58 34 116 0M-46 38q46 24 92 0M-20-58q-20 60 10 116" fill="none" stroke="#fffaf0" stroke-width="6" opacity=".6"/></g>'; }
@@ -475,7 +476,8 @@ function toutesLesPhrases() {
     if (x.type === "attrape") for (k = 0; k < x.items.length; k++) add((x.pre || "Merci Allah pour ") + x.items[k].t + " !");
     if (x.type === "vraifaux") for (k = 0; k < x.items.length; k++) add(x.items[k].t);
     if (x.type === "trouve") for (k = 0; k < x.items.length; k++) { add(x.items[k].p); add("Oui ! " + x.items[k].p); }
-    if (x.type === "piliers") for (k = 0; k < x.items.length; k++) if (x.items[k].v) add("Oui ! " + x.items[k].t + " : un pilier de l'islam.");
+    if (x.type === "piliers") for (k = 0; k < x.items.length; k++) if (x.items[k].v) add("Oui ! " + x.items[k].t + " : " + (x.pil || "un pilier de l'islam") + ".");
+    if (x.type === "piliers") add(x.non);
     add(x.trop); add(x.okv); add(x.okf); add(x.oui); add(x.encore);
     if (x.type === "portes" || x.type === "allumer") for (k = 0; k < x.items.length; k++) add(x.items[k].t);
     if (x.type === "histoire") for (k = 0; k < x.items.length; k++) add(phraseHist(x.items[k]));
@@ -628,11 +630,12 @@ function repondre(k) { var q = T().quiz[etat.i]; if (k === q.r) verdict(1, "Oui 
 
 /* ---- Les jeux (un état G par partie) ---- */
 var MELANGE = [2, 0, 3, 1, 5, 4];
+function pilTot(j) { var n = 0; for (var k = 0; k < j.items.length; k++) if (j.items[k].v) n++; return n; }
 var AR_PAR = /\s*\(([\u0600-\u06FF\s]+)\)/g;
 function arIn(t) { return t.replace(AR_PAR, ' <span class="arin" lang="ar" dir="rtl">$1</span>'); }
 function melange9(n) { var m = [3, 0, 7, 5, 1, 8, 2, 6, 4], l = []; for (var k = 0; k < m.length; k++) if (m[k] < n) l.push(m[k]); for (k = 9; k < n; k++) l.push(k); return l; }
 function trMontre() { document.getElementById("phrase").textContent = T().jeu.items[G.ordre[G.i]].p; }
-function ordreMelange(n) { var m = n > 6 ? [2, 0, 5, 3, 6, 1, 4] : MELANGE, l = []; for (var k = 0; k < m.length; k++) if (m[k] < n) l.push(m[k]); return l; }
+function ordreMelange(n) { var m = n > 7 ? [2, 0, 5, 7, 3, 6, 1, 4] : n > 6 ? [2, 0, 5, 3, 6, 1, 4] : MELANGE, l = []; for (var k = 0; k < m.length; k++) if (m[k] < n) l.push(m[k]); return l; }
 function image(it) { return it.i ? icone(it.i) : dessin(it.d); }
 function bolSvg(n) { var s = '<svg viewBox="0 0 380 300"><path d="M30 150h320q-10 130-160 130T30 150z" fill="#1d8a86"/><path d="M20 140h340v22H20z" fill="#ffc52e"/>'; for (var k = 0; k < n; k++) s += '<g class="pousse" style="transform-origin:' + (150 + k * 80) + 'px 130px">' + datte(150 + k * 80, 130).replace(/rx="22" ry="13"/g, 'rx="40" ry="24"') + '</g>'; return s + '</svg>'; }
 function tasDattes(n) { var s = ""; for (var k = 0; k < n; k++) s += icone("i-datte"); return s || '<span style="font-size:36px;font-weight:700">Plus de dattes à partager !</span>'; }
@@ -663,7 +666,7 @@ function jeuDebut() {
     for (k = 0; k < tp.length; k++) h += '<button class="b tache" data-a="ta' + k + '" style="left:' + tp[k][0] + 'px;top:' + tp[k][1] + 'px"></button>';
     h += '</div>'; G.n = tp.length; G.premier = "ta0";
   } else if (j.type === "piliers") {
-    o = ordreMelange(j.items.length); h += '<div class="pil"><svg viewBox="80 150 480 500" id="pmaison">' + maisonPiliers(0) + '</svg><div class="pchoix">';
+    o = ordreMelange(j.items.length); h += '<div class="pil"><svg viewBox="80 150 480 500" id="pmaison">' + maisonPiliers(0, 0, pilTot(j)) + '</svg><div class="pchoix">';
     for (k = 0; k < o.length; k++) h += btn("pil" + o[k], j.items[o[k]].t);
     h += '</div></div>'; G.premier = "pil" + o[0];
   } else if (j.type === "partage") {
@@ -767,8 +770,9 @@ function jeuAction(a) {
   }
   if (/^pil/.test(a)) {
     n = +a.slice(3); b = bouton(a); var ip = j.items[n]; if (!b || /pris|non/.test(b.className)) return;
-    if (ip.v) { b.className += " pris"; G.pris++; document.getElementById("pmaison").innerHTML = maisonPiliers(G.pris, 0); if (G.pris >= 5) { document.getElementById("pmaison").innerHTML = maisonPiliers(5, 1); jeuFini(); } else { r.style.color = "#1d6b45"; r.textContent = "Oui ! " + ip.t + " : un pilier de l'islam."; parler(r.textContent); } }
-    else { b.className += " non"; verdict(0, "Non, ce n'est pas un pilier de l'islam."); }
+    var nt = pilTot(j);
+    if (ip.v) { b.className += " pris"; G.pris++; document.getElementById("pmaison").innerHTML = maisonPiliers(G.pris, 0, nt); if (G.pris >= nt) { document.getElementById("pmaison").innerHTML = maisonPiliers(nt, 1, nt); jeuFini(); } else { r.style.color = "#1d6b45"; r.textContent = "Oui ! " + ip.t + " : " + (j.pil || "un pilier de l'islam") + "."; parler(r.textContent); } }
+    else { b.className += " non"; verdict(0, j.non || "Non, ce n'est pas un pilier de l'islam."); }
     return;
   }
   if (/^hc/.test(a)) {

@@ -726,5 +726,113 @@ var CORAN={
 "ar": "أَوۡ زِدۡ عَلَيۡهِ وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا",
 "fr": "ou un peu plus. Et récite le Coran, lentement et clairement.",
 "notes": ""
+},
+"2:285": {
+"n": 292,
+"ar": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ",
+"fr": "Le Messager a cru en ce qu’on a fait descendre vers lui venant de son Seigneur, et aussi les croyants: tous ont cru en Allah, en Ses Anges, à Ses Livres et en Ses Messagers (en disant): “Nous ne faisons aucune distinction entre Ses Messagers.” Et ils ont dit: “Nous avons entendu et obéi. Seigneur! Nous implorons Ton pardon. C’est vers Toi que sera le retour.”",
+"notes": ""
+},
+"59:22": {
+"n": 5148,
+"ar": "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ",
+"fr": "C’est Lui Allah. Nulle divinité autre que Lui, le Connaisseur de l’Invisible tout comme du visible. C’est Lui, le Tout Miséricordieux, le Très Miséricordieux.",
+"notes": ""
+},
+"59:23": {
+"n": 5149,
+"ar": "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ",
+"fr": "C’est Lui, Allah. Nulle divinité que Lui ; Le Souverain, le Pur, L’Apaisant, Le Rassurant, le Prédominant, Le Tout Puissant, Le Contraignant, L’Orgueilleux. Gloire à Allah! Il transcende ce qu’ils Lui associent.",
+"notes": ""
+},
+"59:24": {
+"n": 5150,
+"ar": "هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+"fr": "C’est Lui Allah, le Créateur, Celui qui donne un commencement à toute chose, le Formateur. A Lui les plus beaux noms. Tout ce qui est dans les cieux et la Terre Le glorifie. Et c’est Lui le Puissant, le Sage.",
+"notes": ""
+},
+"16:36": {
+"n": 1937,
+"ar": "وَلَقَدۡ بَعَثۡنَا فِي كُلِّ أُمَّةٖ رَّسُولًا أَنِ ٱعۡبُدُواْ ٱللَّهَ وَٱجۡتَنِبُواْ ٱلطَّٰغُوتَۖ فَمِنۡهُم مَّنۡ هَدَى ٱللَّهُ وَمِنۡهُم مَّنۡ حَقَّتۡ عَلَيۡهِ ٱلضَّلَٰلَةُۚ فَسِيرُواْ فِي ٱلۡأَرۡضِ فَٱنظُرُواْ كَيۡفَ كَانَ عَٰقِبَةُ ٱلۡمُكَذِّبِينَ",
+"fr": "Nous avons envoyé dans chaque communauté un Messager, [pour leur dire] : \"Adorez Allah et écartez-vous du Rebelle (Tâghût[1]) ! Alors Allah en guida certains, mais il y en eut qui ont été destinés à l’égarement. Parcourez donc la terre, et regardez quelle furent la fin de ceux qui traitaient [Nos Messagers] de menteurs !",
+"notes": "[1] Ṭāğūt: voir note S. 2, v. 257."
+},
+"33:40": {
+"n": 3573,
+"ar": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٖ مِّن رِّجَالِكُمۡ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّـۧنَۗ وَكَانَ ٱللَّهُ بِكُلِّ شَيۡءٍ عَلِيمٗا",
+"fr": "Mohammed n’a jamais été le père de l’un de vos hommes[1], mais le messager d’Allah et le dernier des Prophètes. Allah est Omniscient.",
+"notes": "[1] Père de l’un de vos hommes: les fils de Muḥammad ﷺ étaient tous morts en bas âge, il n’avait que des filles et il avait adopté Zayd comme fils."
+},
+"3:3": {
+"n": 296,
+"ar": "نَزَّلَ عَلَيۡكَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ مُصَدِّقٗا لِّمَا بَيۡنَ يَدَيۡهِ وَأَنزَلَ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ",
+"fr": "Il a fait descendre sur toi le Livre avec la vérité, confirmant les Livres descendus avant Lui. Et Il fit descendre la Thora et l’Évangile[1]",
+"notes": "[1] Sur toi: (ô Muḥammad) ﷺ. Ce qui était avant lui: avant le Coran: la Thora et l’Evangile."
+},
+"4:163": {
+"n": 656,
+"ar": "۞ إِنَّآ أَوۡحَيۡنَآ إِلَيۡكَ كَمَآ أَوۡحَيۡنَآ إِلَىٰ نُوحٖ وَٱلنَّبِيِّـۧنَ مِنۢ بَعۡدِهِۦۚ وَأَوۡحَيۡنَآ إِلَىٰٓ إِبۡرَٰهِيمَ وَإِسۡمَٰعِيلَ وَإِسۡحَٰقَ وَيَعۡقُوبَ وَٱلۡأَسۡبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيۡمَٰنَۚ وَءَاتَيۡنَا دَاوُۥدَ زَبُورٗا",
+"fr": "Nous t’avons fait une révélation comme Nous fîmes à Noé et aux Prophètes après lui. Et Nous avons fait révélation à Abraham, à Ismaël, à Isaac, à Jacob, aux Tribus, à Jésus, à Job, à Jonas, à Aaron et à Salomon, et Nous avons donné les Psaumes (Az-Zabûr) à David.",
+"notes": ""
+},
+"87:18": {
+"n": 5966,
+"ar": "إِنَّ هَٰذَا لَفِي ٱلصُّحُفِ ٱلۡأُولَىٰ",
+"fr": "Ceci se trouve, certes, dans les Feuilles anciennes,",
+"notes": ""
+},
+"87:19": {
+"n": 5967,
+"ar": "صُحُفِ إِبۡرَٰهِيمَ وَمُوسَىٰ",
+"fr": "les Feuilles d’Abraham et de Moïse.",
+"notes": ""
+},
+"82:10": {
+"n": 5839,
+"ar": "وَإِنَّ عَلَيۡكُمۡ لَحَٰفِظِينَ",
+"fr": "alors que veillent sur vous des gardiens[1],",
+"notes": "[1] Les Anges gardiens prennent note de ce que l’homme fait et dit."
+},
+"82:11": {
+"n": 5840,
+"ar": "كِرَامٗا كَٰتِبِينَ",
+"fr": "de nobles scribes,",
+"notes": ""
+},
+"82:12": {
+"n": 5841,
+"ar": "يَعۡلَمُونَ مَا تَفۡعَلُونَ",
+"fr": "qui savent ce que vous faites.",
+"notes": ""
+},
+"99:7": {
+"n": 6145,
+"ar": "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ",
+"fr": "Quiconque fait un bien fût-ce du poids d’un atome, le verra,",
+"notes": ""
+},
+"99:8": {
+"n": 6146,
+"ar": "وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ",
+"fr": "et quiconque fait un mal fût-ce du poids d’un atome, le verra",
+"notes": ""
+},
+"32:17": {
+"n": 3520,
+"ar": "فَلَا تَعۡلَمُ نَفۡسٞ مَّآ أُخۡفِيَ لَهُم مِّن قُرَّةِ أَعۡيُنٖ جَزَآءَۢ بِمَا كَانُواْ يَعۡمَلُونَ",
+"fr": "Aucun être ne sait ce qu’on a réservé pour eux comme réjouissance pour les yeux, en récompense de ce qu’ils œuvraient !",
+"notes": ""
+},
+"54:49": {
+"n": 4895,
+"ar": "إِنَّا كُلَّ شَيۡءٍ خَلَقۡنَٰهُ بِقَدَرٖ",
+"fr": "Nous avons créé toute chose avec mesure,",
+"notes": ""
+},
+"9:51": {
+"n": 1286,
+"ar": "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
+"fr": "Dis : \"Rien ne nous atteindra, en dehors de ce qu’Allah a prescrit pour nous. Il est notre Maître. Et c’est en Allah que les croyants doivent mettre leur confiance.\"",
+"notes": ""
 }
 };

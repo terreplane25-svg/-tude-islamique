@@ -8,6 +8,7 @@ v1h1v5z61z	Bonjour Graine de star ! Choisis un thème dans sur les pas du proph�
 vvxumei1v	Bonjour Graine de star ! Choisis un thème dans la prière pas à pas.
 v175j7l31k	Bonjour Graine de star ! Choisis un thème dans par cœur.
 v1ffqwea1u	Bonjour Graine de star ! Choisis un thème dans les lettres arabes.
+v1hphiov21	Bonjour Graine de star ! Choisis un thème dans les six piliers de la foi.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
 v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
@@ -17,6 +18,7 @@ v1ld6axy1u	Bonjour L'Artiste ! Choisis un thème dans sur les pas du prophète.
 v182bnta1q	Bonjour L'Artiste ! Choisis un thème dans la prière pas à pas.
 v10lspab1f	Bonjour L'Artiste ! Choisis un thème dans par cœur.
 v19qdgo61p	Bonjour L'Artiste ! Choisis un thème dans les lettres arabes.
+v8g9mm31w	Bonjour L'Artiste ! Choisis un thème dans les six piliers de la foi.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
 v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
@@ -26,6 +28,7 @@ vm2bcuc1y	Bonjour Le Tempétueux ! Choisis un thème dans sur les pas du prophè
 v13wyuuk1u	Bonjour Le Tempétueux ! Choisis un thème dans la prière pas à pas.
 v18bpd411j	Bonjour Le Tempétueux ! Choisis un thème dans par cœur.
 vyqqw3o1t	Bonjour Le Tempétueux ! Choisis un thème dans les lettres arabes.
+v1vzm8wp20	Bonjour Le Tempétueux ! Choisis un thème dans les six piliers de la foi.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -1391,6 +1394,164 @@ v1jmi3uyy	Trouve « rabbi », avec la shadda !
 vduh0go14	Oui ! Trouve « rabbi », avec la shadda !
 v1ap5unmx	Trouve « boun », avec le tanwin !
 v1krcfxc13	Oui ! Trouve « boun », avec le tanwin !
+vhyq0al3w	Les six piliers. L'islam a cinq piliers. La foi, elle, en a six ! Ce sont les six choses auxquelles croit le musulman. Viens les découvrir !
+vkwozdc41	Le Prophète et les croyants croient en Allah, en Ses anges, en Ses livres et en Ses messagers. Ils disent : nous avons entendu et nous obéissons.
+v4cw8mh8u	La question de l'inconnu. Un jour, un homme est venu demander au Prophète, paix et bénédiction sur lui : « Qu'est-ce que la foi ? » Le Prophète a répondu : « Croire en Allah, en Ses anges, en Ses livres, en Ses messagers, au Jour dernier, et croire au destin, au bien comme au mal. » Ce sont les six piliers de la foi.
+v1v56bsjb2	Umar raconte. Umar a raconté : « Nous étions assis avec le Prophète. Un homme est arrivé, avec des habits très blancs. Il n'avait pas l'air d'avoir voyagé, et personne ne le connaissait. » Après son départ, le Prophète a dit : « Umar, sais-tu qui c'était ? » Umar a répondu : « Allah et Son messager savent mieux. » Le Prophète a dit : « C'était Jibril. Il est venu vous apprendre votre religion. »
+vem46pl1n	Touche les six piliers de la foi pour construire la maison.
+v95dgv51l	Combien la foi a-t-elle de piliers ? Cinq ? Six ? Trois ?
+vras5hl27	Qui était l'homme aux habits très blancs ? Un voyageur ? Jibril ? Un marchand ?
+v1vhjqyv2s	Lequel est un pilier de la foi ? Croire aux anges ? Croire aux porte-bonheur ? Croire aux fantômes ?
+vtalygo2g	À moi de jouer ! Je pose des questions pour apprendre ma religion, comme les compagnons.
+vsfzt0p42	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, dis les six piliers de la foi en comptant sur tes doigts.
+vixu0vjr	Oui ! La foi a six piliers.
+vhcon1b1a	Presque ! La foi a six piliers. Essaie encore.
+vog96c21s	Oui ! C'était Jibril, venu apprendre la religion aux compagnons.
+v197qy6a2b	Presque ! C'était Jibril, venu apprendre la religion aux compagnons. Essaie encore.
+v1bu592t1b	Oui ! Croire aux anges est un pilier de la foi.
+vpz2ykl1u	Presque ! Croire aux anges est un pilier de la foi. Essaie encore.
+v1tozf8w1p	Bravo ! La maison de la foi tient debout sur ses six piliers.
+v1908yak18	Oui ! Croire en Allah : un pilier de la foi.
+v1ita64t19	Oui ! Croire aux anges : un pilier de la foi.
+v94mtd01a	Oui ! Croire aux livres : un pilier de la foi.
+vxhlgvg1d	Oui ! Croire aux prophètes : un pilier de la foi.
+v1a6jf7u1f	Oui ! Croire au Jour dernier : un pilier de la foi.
+vm5mmi19	Oui ! Croire au destin : un pilier de la foi.
+v19hz4fv12	Non, ce n'est pas un pilier de la foi.
+v12yhgoh2v	Croire en Allah. Le premier pilier, c'est croire en Allah. Allah est Unique. C'est Lui qui a tout créé.
+v1s66p3338	Il n'y a pas d'autre dieu qu'Allah. Il connaît ce qu'on voit et ce qu'on ne voit pas. Il est le Tout Miséricordieux.
+vioi45y3y	Allah est le Créateur : c'est Lui qui a fait commencer toute chose. Il a les plus beaux noms. Tout dans le ciel et sur la terre dit Sa gloire.
+v57npf24w	Les beaux noms d'Allah. Le Prophète, paix et bénédiction sur lui, a dit qu'Allah a quatre-vingt-dix-neuf noms, cent moins un. Celui qui les apprend par cœur entrera au Paradis.
+viy8llr7x	Mu'adh part au Yémen. Le Prophète a envoyé son compagnon Mu'adh au Yémen, pour enseigner l'islam. Il lui a dit : « La première chose que tu leur apprendras, c'est qu'Allah est Unique. S'ils l'apprennent, dis-leur qu'il y a cinq prières par jour, puis la zakat pour aider les pauvres. »
+v1ctafqk6l	Petit portrait : Mu'adh ibn Jabal. Mu'adh ibn Jabal était un compagnon du Prophète. Il connaissait bien la religion. Le Prophète l'a choisi pour aller l'enseigner aux gens du Yémen, en commençant par le plus important : Allah est Unique.
+vv6hw9726	Combien de noms d'Allah cite le hadith ? Dix ? Quatre-vingt-dix-neuf ? Mille ?
+v8rkpar2a	Qu'a enseigné Mu'adh en premier ? Qu'Allah est Unique ? Le commerce ? La cuisine ?
+v19m93gy1l	Qui a créé toute chose ? Les hommes ? Allah ? Le hasard ?
+v1qlrfbz27	À moi de jouer ! Quand je vois une belle chose, je pense à Allah qui l'a créée.
+v1deghf446	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, trouve trois beaux noms d'Allah dans les versets de ce thème.
+vlfduwo1g	Oui ! Le hadith parle de quatre-vingt-dix-neuf noms.
+v1krmkx41z	Presque ! Le hadith parle de quatre-vingt-dix-neuf noms. Essaie encore.
+v10fxmt01m	Oui ! Mu'adh a commencé par enseigner qu'Allah est Unique.
+v1gf9td025	Presque ! Mu'adh a commencé par enseigner qu'Allah est Unique. Essaie encore.
+v5tl4f51j	Oui ! C'est Allah, le Créateur, qui a créé toute chose.
+vy9rf522	Presque ! C'est Allah, le Créateur, qui a créé toute chose. Essaie encore.
+vzk7fim1b	Bravo ! Tu connais le premier pilier de la foi.
+vox1r32p	Allah a créé toute chose.
+v1f31k6dq	Allah ne voit pas la nuit.
+v1vapbxmr	Allah a de très beaux noms.
+v4er1lcp	Allah a besoin de dormir.
+v1mt063g3m	Croire aux prophètes. Allah a envoyé des prophètes pour montrer le bon chemin aux gens. Le dernier, c'est notre Prophète Muhammad.
+vp1pzem4t	Allah a donné la révélation à Muhammad, comme à Noé, à Abraham, à Ismaël, à Isaac, à Jacob, à Jésus, à Job, à Jonas, à Aaron et à Salomon. Et Il a donné les Psaumes à David.
+v1v4k6kc1q	Muhammad est le messager d'Allah, et le dernier des prophètes.
+v13m4r8va5	La dernière brique. Le Prophète, paix et bénédiction sur lui, a dit : « Les prophètes avant moi et moi, c'est comme un homme qui a construit une très belle maison, mais il manque une brique dans un coin. Les gens en font le tour, ils l'admirent, et ils disent : si seulement cette brique était à sa place ! Je suis cette brique : je suis le dernier des prophètes. »
+vb965f8r	Le plus noble. Des compagnons ont demandé au Prophète : « Qui est le plus noble des gens ? » Il a répondu : « Celui qui craint le plus Allah. » Ils ont dit que ce n'était pas leur question. Alors il a dit : « Yusuf, prophète d'Allah, fils du prophète Ya'qub, fils du prophète Ishaq, fils d'Ibrahim, l'ami d'Allah. »
+v12o9ddi1i	Comment sont les prophètes ? Allume la bonne lanterne.
+v13grb2i1n	Qui est le dernier des prophètes ? Moïse ? Muhammad ? Noé ?
+vctqqvc2e	Dans le hadith, le Prophète se compare à quoi ? Une brique ? Une porte ? Une fenêtre ?
+v1is1ytr1x	Qui était le père de Yusuf ? Le prophète Ya'qub ? Un roi ? Personne ?
+v900uvh2j	À moi de jouer ! Comme les prophètes, je dis la vérité et je garde bien ce qu'on me confie.
+v104p8ee44	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, retrouve les noms des prophètes cités dans le verset 4:163.
+vdyerk818	Oui ! Muhammad est le dernier des prophètes.
+v1hewpy01r	Presque ! Muhammad est le dernier des prophètes. Essaie encore.
+v1npeih51m	Oui ! Il est la dernière brique qui finit la belle maison.
+v1dkgint25	Presque ! Il est la dernière brique qui finit la belle maison. Essaie encore.
+v1o8h45l19	Oui ! Yusuf était le fils du prophète Ya'qub.
+vvjxiih1s	Presque ! Yusuf était le fils du prophète Ya'qub. Essaie encore.
+vtuefu62b	Bravo ! Les prophètes sont honnêtes, sages, et ils transmettent le message d'Allah.
+vw8xw4k14	Les prophètes disent toujours la vérité.
+vctb02r1c	Les prophètes gardent bien ce qu'on leur confie.
+v1qx5kmp15	Les prophètes cachent le message d'Allah.
+v50dadq15	Les prophètes sont intelligents et sages.
+v1dwj5u311	Il y aura un prophète après Muhammad.
+v1wf6p542s	Croire aux livres. Allah a envoyé des livres à certains prophètes. Le dernier livre, c'est le Coran.
+vcdfze43t	Allah a fait descendre le Coran avec la vérité. Il confirme les livres d'avant. Avant, Allah avait fait descendre la Torah et l'Évangile.
+v1tt2han1y	Ce que dit cette sourate se trouvait déjà dans les feuilles anciennes…
+v1q645wi10	…les feuilles d'Abraham et de Moïse.
+v7va2yp5t	Les livres et les prophètes. La Torah a été donnée à Moïse. Les Psaumes, à David. L'Évangile, à Jésus. Le Coran, à Muhammad. Et des feuilles ont été données à Abraham et à Moïse. Le Coran est le dernier livre.
+v1r6gc8z60	Le plus beau miracle. Le Prophète, paix et bénédiction sur lui, a dit que chaque prophète a reçu des miracles, et que les gens ont cru grâce à eux. Mais lui, il a reçu la révélation qu'Allah lui a envoyée : le Coran.
+v12r2etn5f	Le câlin d'Ibn Abbas. Ibn Abbas était un enfant. Un jour, le Prophète l'a pris dans ses bras, et il a dit : « Ô Allah, apprends-lui le Livre. » Ibn Abbas est devenu un très grand savant du Coran.
+v10gky3a64	Petit portrait : Abdullah ibn Abbas. Abdullah ibn Abbas était le cousin du Prophète. Petit, il a reçu une belle invocation : que Allah lui apprenne le Livre. Plus tard, les gens venaient le voir pour comprendre le Coran.
+v1cyahc918	Relie chaque livre au prophète qui l'a reçu.
+vl67n1o1z	Quel est le dernier livre d'Allah ? La Torah ? Le Coran ? Les Psaumes ?
+v16o57lg1q	À qui ont été donnés les Psaumes ? À David ? À Noé ? À Yusuf ?
+vthz9v034	Qu'a demandé le Prophète pour Ibn Abbas ? Qu'il soit riche ? Qu'Allah lui apprenne le Livre ? Qu'il soit grand ?
+vxbulmm25	À moi de jouer ! Je prends soin du Coran : je le pose dans un endroit propre.
+v1uvupgs4m	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, montre où est rangé le Coran à la maison, et lis ensemble une petite sourate.
+v1wh7zpp10	Oui ! Le Coran est le dernier livre.
+voucgu51j	Presque ! Le Coran est le dernier livre. Essaie encore.
+v1m04y0115	Oui ! Les Psaumes ont été donnés à David.
+v1eimnwx1o	Presque ! Les Psaumes ont été donnés à David. Essaie encore.
+vmw86461e	Oui ! Il a demandé qu'Allah lui apprenne le Livre.
+v13jbl21x	Presque ! Il a demandé qu'Allah lui apprenne le Livre. Essaie encore.
+v4wzkgx1l	Bravo ! Tu connais les livres d'Allah et leurs prophètes.
+vn2wcb03e	Croire aux anges. Les anges sont créés par Allah. On ne les voit pas, mais ils sont là, et ils obéissent toujours à Allah.
+v1j0f31iv	Des gardiens veillent sur nous…
+vs7uy1xv	…des anges nobles qui écrivent…
+v1nn4cpxz	…et qui savent ce que nous faisons.
+vhxo7qecd	Les anges de l'aube et de l'après-midi. Le Prophète, paix et bénédiction sur lui, a dit que des anges viennent auprès de nous, la nuit et le jour, à tour de rôle. Ils se retrouvent à la prière de l'aube et à la prière de l'après-midi. Quand ils remontent, Allah, qui sait tout, leur demande : « Comment avez-vous laissé Mes serviteurs ? » Ils répondent : « Nous les avons laissés en train de prier, et nous les avons trouvés en train de prier. »
+v1chtp0d5b	Créés de lumière. Aïcha, la femme du Prophète, a rapporté qu'il a dit : les anges ont été créés de lumière, les djinns d'une flamme de feu, et Adam de ce qu'Allah nous a décrit dans le Coran.
+vnjxm1u1q	De quoi sont créés les anges ? De lumière ? De terre ? D'eau ?
+v1lby7r92s	Où les anges se retrouvent-ils ? Au marché ? À la prière de l'aube et de l'après-midi ? À la plage ?
+vdmtox324	Que disent les anges à Allah ? Ils dormaient ? Ils priaient ? Ils jouaient ?
+v13089p01w	À moi de jouer ! Je fais de belles actions : les anges les écrivent.
+v9khjyd4r	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, fais la prière de l'aube ou de l'après-midi, au moment où les anges se retrouvent.
+vmnbt5m12	Oui ! Les anges sont créés de lumière.
+v1d4bcqy1l	Presque ! Les anges sont créés de lumière. Essaie encore.
+v11sf1ad25	Oui ! Ils se retrouvent à la prière de l'aube et à la prière de l'après-midi.
+vbo8chh2o	Presque ! Ils se retrouvent à la prière de l'aube et à la prière de l'après-midi. Essaie encore.
+vff45tr2i	Oui ! Ils disent : nous les avons laissés en train de prier, et trouvés en train de prier.
+vjedzm731	Presque ! Ils disent : nous les avons laissés en train de prier, et trouvés en train de prier. Essaie encore.
+v1bl7lao1t	Bravo ! Les anges obéissent à Allah, et ils écrivent nos actions.
+vy5c43sw	Les anges sont créés de lumière.
+vids6dm11	Les anges obéissent toujours à Allah.
+v182jhw9p	On peut dessiner un ange.
+v1rjahv413	Des anges écrivent ce que nous faisons.
+vi681l7v	Les anges désobéissent à Allah.
+v88x7d73u	Croire au Jour dernier. Un jour, cette vie finira, et une autre vie commencera. Allah récompensera chaque belle action, même toute petite.
+vyso84a24	Celui qui fait un bien, même aussi petit qu'un grain de poussière, le verra…
+vd3avmx1n	…et celui qui fait un mal, même tout petit, le verra aussi.
+v1ksa9qr34	Personne ne sait quelles belles surprises sont gardées pour les croyants, en récompense de leurs bonnes actions.
+vnzp84m6c	Ce qu'aucun œil n'a vu. Le Prophète, paix et bénédiction sur lui, a dit qu'Allah a dit : « J'ai préparé pour Mes serviteurs pieux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu, et ce que personne n'a jamais imaginé. »
+v3o65ls9c	Avec ceux qu'on aime. Un homme a demandé au Prophète : « Quand viendra l'Heure ? » Le Prophète a demandé : « Qu'as-tu préparé pour elle ? » L'homme a dit : « Rien, sauf que j'aime Allah et Son messager. » Le Prophète a dit : « Tu seras avec ceux que tu aimes. » Anas a raconté : « Rien ne nous a rendus aussi heureux que cette parole. »
+vxbiqv24x	Petit portrait : Anas ibn Malik. Anas ibn Malik était un compagnon du Prophète. Il a dit : « J'aime le Prophète, Abu Bakr et Umar, et j'espère être avec eux grâce à cet amour. »
+vet8fny1u	Une toute petite bonne action, est-ce qu'elle compte ? Oui ? Non ?
+v1kcwwb333	Qu'avait préparé l'homme pour l'Heure ? Beaucoup d'argent ? L'amour d'Allah et de Son messager ? Rien du tout ?
+vjr7bhv2u	Qu'a dit le Prophète à cet homme ? Tu seras avec ceux que tu aimes ? Tu dois partir ? Reviens demain ?
+voari6u2v	À moi de jouer ! Je fais de petites bonnes actions chaque jour : un sourire, un merci, un coup de main.
+v15nexd148	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, compte ce soir toutes les petites bonnes actions de ta journée.
+vxx63em23	Oui ! Oui ! Même un bien aussi petit qu'un grain de poussière, on le verra.
+v16t84q62m	Presque ! Oui ! Même un bien aussi petit qu'un grain de poussière, on le verra. Essaie encore.
+v2kx4yf12	Oui ! Il aimait Allah et Son messager.
+v49pqp31l	Presque ! Il aimait Allah et Son messager. Essaie encore.
+v1vhz2o01d	Oui ! Il a dit : tu seras avec ceux que tu aimes.
+vn3xt3k1w	Presque ! Il a dit : tu seras avec ceux que tu aimes. Essaie encore.
+v1ez70421k	Bravo ! Chaque bonne action compte, même la plus petite.
+vxcs1k61a	Allah voit même une toute petite bonne action.
+v1psf4z712	Une petite bonne action ne compte pas.
+vitxmym1n	Au Paradis, il y a des choses que personne n'a jamais vues.
+v1h0qwwr1r	Celui qui aime Allah et Son messager sera avec ceux qu'il aime.
+vjbdugs3v	Croire au destin. Allah sait tout ce qui s'est passé et tout ce qui va se passer. Chaque chose arrive à son moment. C'est croire au destin.
+vkcnlcl1b	Allah a créé toute chose avec une juste mesure.
+v1tz7kgz3y	Dis : rien ne nous arrivera, sauf ce qu'Allah a écrit pour nous. Il est notre Maître, et c'est en Lui que les croyants mettent leur confiance.
+vwyw72tb4	Le croyant fort. Le Prophète, paix et bénédiction sur lui, a dit : le croyant fort est meilleur et plus aimé d'Allah que le croyant faible, et il y a du bien en chacun. Cherche ce qui t'est utile, demande l'aide d'Allah, et ne baisse pas les bras. Si quelque chose t'arrive, ne dis pas : « Si j'avais fait ça, ce serait arrivé autrement. » Dis plutôt : « Allah l'a décidé, et Il fait ce qu'Il veut. »
+v14nfe2dc4	Umar et la maladie. Umar voyageait vers le pays de Sham. On lui a dit qu'une maladie s'y répandait. Il a demandé conseil, puis il a décidé de rentrer. Abu Ubayda lui a dit : « Tu fuis le destin d'Allah ? » Umar a répondu : « Oui, nous passons du destin d'Allah au destin d'Allah. » Il a expliqué : si tes chameaux arrivent dans une vallée avec un côté vert et un côté sec, que tu choisisses l'un ou l'autre, c'est par le destin d'Allah.
+vocih2f1t	Qui sait tout ce qui va arriver ? Personne ? Allah ? Les devins ?
+v1txqc9i2y	Pourquoi Umar est-il rentré ? Il avait peur du noir ? Une maladie se répandait là-bas ? Il était fatigué ?
+vqvv2gm3l	Que dire quand quelque chose de triste arrive ? Si seulement… ? Allah l'a décidé, et Il fait ce qu'Il veut ? Ce n'est pas juste ?
+vb5wbes2n	À moi de jouer ! Je fais de mon mieux, je demande l'aide d'Allah, et je garde confiance en Lui.
+v4ej3bf5c	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : La prochaine fois que quelque chose ne marche pas, dis avec un parent : « Allah l'a décidé, et Il fait ce qu'Il veut. »
+v12hamwu19	Oui ! Seul Allah sait tout ce qui va arriver.
+vf5306m1s	Presque ! Seul Allah sait tout ce qui va arriver. Essaie encore.
+vppiebh1b	Oui ! Une maladie se répandait au pays de Sham.
+vzwx43x1u	Presque ! Une maladie se répandait au pays de Sham. Essaie encore.
+v5rpi5f1m	Oui ! On dit : Allah l'a décidé, et Il fait ce qu'Il veut.
+v19nkj25	Presque ! On dit : Allah l'a décidé, et Il fait ce qu'Il veut. Essaie encore.
+vkui0j323	Bravo ! On fait des efforts, on fait attention, et on a confiance en Allah.
+vy943qby	Allah sait tout ce qui va arriver.
+vqh7a4s17	Croire au destin, c'est ne plus rien faire.
+v1pnadrh1e	Je fais des efforts, et je demande l'aide d'Allah.
+v1rnuqspz	Umar a fait attention à la maladie.
+vaqidrg1h	Quand ça ne va pas, je dis toujours « si seulement ».
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !
