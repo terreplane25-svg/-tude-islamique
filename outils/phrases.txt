@@ -3,14 +3,20 @@ v1ydis8n1w	Bonjour Graine de star ! Choisis un thème dans le jardin des signes.
 v18q5e7c22	Bonjour Graine de star ! Choisis un thème dans la maison aux cinq piliers.
 vqaxof424	Bonjour Graine de star ! Choisis un thème dans la montagne du bon caractère.
 v1gl41sg1w	Bonjour Graine de star ! Choisis un thème dans le village des cœurs.
+v10v97co1x	Bonjour Graine de star ! Choisis un thème dans une journée lumineuse.
+v1h1v5z61z	Bonjour Graine de star ! Choisis un thème dans sur les pas du prophète.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
 v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
 v1qpwmlw1r	Bonjour L'Artiste ! Choisis un thème dans le village des cœurs.
+v19p8acc1s	Bonjour L'Artiste ! Choisis un thème dans une journée lumineuse.
+v1ld6axy1u	Bonjour L'Artiste ! Choisis un thème dans sur les pas du prophète.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
 v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
 v3etudy1v	Bonjour Le Tempétueux ! Choisis un thème dans le village des cœurs.
+v1pcfhz21w	Bonjour Le Tempétueux ! Choisis un thème dans une journée lumineuse.
+vm2bcuc1y	Bonjour Le Tempétueux ! Choisis un thème dans sur les pas du prophète.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -576,6 +582,284 @@ v9t0se2u	Pour notre invité : de l'eau !
 v1oh0ie512	Pour notre invité : une soupe chaude !
 vta1fiet	Pour notre invité : du pain !
 v172gzngw	Pour notre invité : des fruits !
+v1u4gk4r2t	À table. Manger, c'est un cadeau d'Allah. Le Prophète nous a appris de jolis gestes pour bien manger.
+v1b8a31j3b	Allah nous dit : mangez et buvez, mais sans exagérer. On mange à sa faim, sans gaspiller, car Allah n'aime pas l'excès.
+v17et98a67	Il ne critiquait jamais un plat. Abu Hurayra raconte que le Prophète, paix et bénédiction sur lui, n'a jamais critiqué un plat. S'il l'aimait, il le mangeait. S'il ne l'aimait pas, il le laissait, sans rien dire de méchant.
+v1pqsrb25c	Dire merci à Allah. Le Prophète a dit qu'Allah est content de Son serviteur qui mange, puis Le remercie en disant : Al-hamdu lillah ; et qui boit, puis Le remercie en disant : Al-hamdu lillah.
+v10fg5ui8y	La leçon d'Umar, enfant. Umar ibn Abi Salama était un petit garçon qui vivait chez le Prophète. À table, sa main allait partout dans le plat. Le Prophète lui a dit doucement : « Mon garçon, dis Bismillah, mange avec ta main droite, et mange ce qui est devant toi. » Umar a dit : depuis ce jour, je mange toujours comme ça.
+v1rd3wp5u	Petit portrait : Umar ibn Abi Salama. Umar ibn Abi Salama était le fils d'Umm Salama, une épouse du Prophète. Il a grandi chez le Prophète. Il a retenu ses conseils toute sa vie, et il les a transmis pour nous.
+vgqeo9v14	Remets les gestes du repas dans l'ordre.
+v17kmhu21n	Que dit-on avant de manger ? Bismillah ? Au revoir ? Rien ?
+vmyt6fe33	Si le Prophète n'aimait pas un plat… il le laissait sans critiquer ? il disait : c'est mauvais ? il le jetait ?
+v1i6asqr23	Avec quelle main mange-t-on ? La main droite ? La main gauche ? Les pieds ?
+vs2wmev2h	À moi de jouer ! Au prochain repas, je dis Bismillah, et je dis Al-hamdu lillah à la fin.
+v1jsy68b47	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Aujourd'hui, ne critique aucun plat. Et dis merci à la personne qui a cuisiné.
+v1wwg3fh16	Oui ! Avant de manger, on dit : Bismillah.
+vq58ru51p	Presque ! Avant de manger, on dit : Bismillah. Essaie encore.
+vggo5t1c	Oui ! Il le laissait, sans rien dire de méchant.
+vi4p9gh1v	Presque ! Il le laissait, sans rien dire de méchant. Essaie encore.
+v1x5vv7yz	Oui ! On mange avec la main droite.
+v122ew2m1i	Presque ! On mange avec la main droite. Essaie encore.
+v1c4h0qi25	Bravo ! Bismillah, la main droite, ce qui est devant moi, et Al-hamdu lillah.
+vs0eznn45	Dormir et se réveiller. Le sommeil est un cadeau d'Allah pour nous reposer. Le Prophète disait de belles paroles avant de dormir et en se réveillant.
+vvaqgs231	Allah a fait le sommeil pour que nous nous reposions. Après une bonne nuit, nous avons de nouveau des forces.
+vzzgirj8a	Le soir et le matin. Quand le Prophète, paix et bénédiction sur lui, se couchait, il disait : « Bismika Allahumma amutu wa ahya » : c'est en Ton nom, ô Allah, que je m'endors et que je me réveille. Et le matin, il disait : « Al-hamdu lillahi alladhi ahyana » : louange à Allah qui nous a réveillés.
+v1lftjb7r	Les trois sourates. Aïcha raconte que chaque soir, en se couchant, le Prophète joignait les mains, soufflait dedans, et récitait les sourates Al-Ikhlas, Al-Falaq et An-Nas. Puis il passait ses mains sur son corps, en commençant par la tête et le visage. Il le faisait trois fois.
+v1q0iubuab	Mieux qu'un serviteur. Fatima, la fille du Prophète, travaillait beaucoup à la maison. Elle est venue demander un serviteur. Le soir, le Prophète est venu la voir avec Ali, et il a dit : « Je vais vous apprendre quelque chose de mieux. Quand vous vous couchez, dites trente-trois fois Subhan Allah, trente-trois fois Al-hamdu lillah, et trente-quatre fois Allahu akbar. »
+vwzh9ow6n	Petit portrait : Fatima et Ali. Fatima était la fille du Prophète, et Ali était son mari et le cousin du Prophète. Ils vivaient simplement et travaillaient dur. Le Prophète les aimait beaucoup, et il leur a appris ces paroles pour le soir.
+vbui8zf19	Allume une étoile pour chaque parole du soir.
+vp996vh2p	Pourquoi Allah nous a-t-Il donné le sommeil ? Pour nous reposer ? Pour nous ennuyer ? Pour rien ?
+vos7ra83a	Quelles sourates le Prophète récitait-il le soir ? Al-Ikhlas, Al-Falaq et An-Nas ? Aucune ? Seulement la plus longue ?
+ve1wxxp2h	Combien de fois dit-on Allahu akbar le soir ? Trente-quatre fois ? Une fois ? Cent fois ?
+v1d2acwf1y	À moi de jouer ! Ce soir, avant de dormir, je dis les paroles du soir.
+v1duqa7a4b	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Ce soir, dis les paroles du soir avec tes parents, puis Al-hamdu lillah au réveil.
+v1o40y6mu	Oui ! Le sommeil est un repos.
+vyzux3y1d	Presque ! Le sommeil est un repos. Essaie encore.
+vczyngp1c	Oui ! Il récitait Al-Ikhlas, Al-Falaq et An-Nas.
+vi2frnd1v	Presque ! Il récitait Al-Ikhlas, Al-Falaq et An-Nas. Essaie encore.
+vrb52wz19	Oui ! On dit trente-quatre fois Allahu akbar.
+vie60ab1s	Presque ! On dit trente-quatre fois Allahu akbar. Essaie encore.
+v120kjjt1d	Bravo ! Le ciel est plein d'étoiles. Bonne nuit !
+v1nzfpc0l	Une étoile s'allume !
+v1altj80v	Bismika Allahumma amutu wa ahya
+v10vgtm21h	Je récite les sourates Al-Ikhlas, Al-Falaq et An-Nas.
+vapapnyc	Subhan Allah
+v1g2tod8f	Al-hamdu lillah
+vomtdojc	Allahu akbar
+vt685g33d	Se souvenir d'Allah. Se souvenir d'Allah, c'est penser à Lui et dire de belles paroles. Ça rend le cœur calme et heureux.
+viy0jua39	Quand on se souvient d'Allah, le cœur devient calme et tranquille. C'est en pensant à Allah que les cœurs s'apaisent.
+v1at2pya75	Le vivant et le mort. Le Prophète, paix et bénédiction sur lui, a dit : celui qui se souvient de son Seigneur, et celui qui ne s'en souvient pas, c'est comme la différence entre quelqu'un de vivant et quelqu'un de mort. Le rappel d'Allah fait vivre le cœur.
+v10ap1uo8n	Quatre paroles très lourdes. Juwayriya, une épouse du Prophète, est restée assise le matin à invoquer Allah. Le Prophète est revenu plus tard et l'a trouvée au même endroit. Il lui a appris des paroles qui pèsent très lourd, comme : « Subhan Allah wa bi hamdihi, autant de fois que le nombre de Ses créatures ».
+v1oiwytu5t	Petit portrait : Juwayriya. Juwayriya était une épouse du Prophète. Elle aimait beaucoup se souvenir d'Allah, surtout le matin. Grâce à elle, nous connaissons ces belles paroles que le Prophète lui a apprises.
+v1ms984i1a	Plante une fleur pour chaque parole du rappel.
+vbq8ypb23	Qu'est-ce qui apaise les cœurs ? Le souvenir d'Allah ? Crier ? Les écrans ?
+v1hcc8mk2o	Celui qui se souvient d'Allah est comme… quelqu'un de vivant ? une pierre ? quelqu'un qui dort ?
+v1147l2f2w	Où peut-on dire Subhan Allah ? Partout, sur le chemin ou à la maison ? Seulement à la mosquée ? Jamais ?
+v9z0vin2e	À moi de jouer ! Je dis Subhan Allah, Al-hamdu lillah et Allahu akbar quand je marche.
+v1i3k5rt3v	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Sur le chemin de l'école, dis dix fois une belle parole du rappel.
+vf4eaig1p	Oui ! C'est en se souvenant d'Allah que les cœurs s'apaisent.
+vgkwdt428	Presque ! C'est en se souvenant d'Allah que les cœurs s'apaisent. Essaie encore.
+v1t1m4vl13	Oui ! Il est comme quelqu'un de vivant.
+vamahvl1m	Presque ! Il est comme quelqu'un de vivant. Essaie encore.
+v1rvpslj16	Oui ! On peut se souvenir d'Allah partout.
+vutdxfb1p	Presque ! On peut se souvenir d'Allah partout. Essaie encore.
+v1atmzwq27	Bravo ! Ton jardin est plein de fleurs. Le rappel d'Allah fait fleurir le cœur.
+vkt2ujhi	Une fleur pousse !
+vrs4sorq	Subhan Allah wa bi hamdihi
+v1s4fu833g	Les animaux et la nature. Les animaux et les plantes sont des créatures d'Allah. Être doux avec eux, c'est une bonne action.
+v1vwii423e	Les animaux qui marchent sur la terre et les oiseaux qui volent vivent en groupes, comme nous. Allah connaît chacun d'eux.
+v1trn4w2cm	Le chien qui avait soif. Le Prophète, paix et bénédiction sur lui, a raconté : un homme avait très soif. Il est descendu dans un puits pour boire. En remontant, il a vu un chien qui avait tellement soif qu'il léchait la terre mouillée. Il est redescendu, a rempli sa chaussure d'eau, et l'a donnée au chien. Allah l'a remercié et lui a pardonné. On a demandé : « Même pour les animaux, il y a une récompense ? » Il a dit : « Oui, pour tout être vivant. »
+v1s6wk3y4r	Planter un arbre. Le Prophète a dit : quand un musulman plante un arbre ou sème une graine, et qu'un oiseau, une personne ou un animal en mange, c'est une aumône pour lui.
+v13kqe3b7s	Ibn Umar protège l'oiseau. Ibn Umar est passé devant des jeunes qui avaient attaché un oiseau pour tirer dessus avec des flèches. Quand ils l'ont vu, ils sont partis. Ibn Umar a dit : « Qui a fait ça ? Le Prophète a condamné très fort celui qui prend un être vivant comme cible. »
+v16pynhc5y	Sa'id était là. C'est Sa'id ibn Jubayr qui a raconté cette histoire. Il était avec Ibn Umar ce jour-là. Il a retenu la leçon, et il l'a transmise pour que tout le monde sache qu'on ne fait pas souffrir les animaux.
+v3utf3h54	Petit portrait : Sa'id ibn Jubayr. Sa'id ibn Jubayr a vécu après les compagnons. Il accompagnait Ibn Umar, il regardait et il écoutait. Puis il a transmis ce qu'il avait vu et entendu.
+vmrbs7vu	Donne à boire à chaque animal.
+v161cw7z32	Pourquoi Allah a-t-Il remercié l'homme du puits ? Il a donné à boire au chien ? Il a couru vite ? Il a dormi ?
+vuo87ne2t	Si un oiseau mange les fruits de mon arbre… c'est une aumône pour moi ? je me fâche ? ce n'est rien ?
+vr16ttt1g	Avec les animaux, je suis… doux ? méchant ? brutal ?
+v6loswa26	À moi de jouer ! Je suis doux avec les animaux, et je prends soin des plantes.
+v10gew7s3i	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Arrose une plante, ou mets de l'eau pour les oiseaux.
+v1xngyys1d	Oui ! Il a donné à boire au chien qui avait soif.
+vwavems1w	Presque ! Il a donné à boire au chien qui avait soif. Essaie encore.
+v1ss22x21j	Oui ! C'est une aumône pour celui qui a planté l'arbre.
+vajzqhi22	Presque ! C'est une aumône pour celui qui a planté l'arbre. Essaie encore.
+vmpptcgz	Oui ! On est doux avec les animaux.
+vgwms8w1i	Presque ! On est doux avec les animaux. Essaie encore.
+v5tskai1x	Bravo ! Tous les animaux ont bu. Allah aime qu'on soit doux avec eux.
+v1y8ftqpx	Il boit ! C'est une bonne action.
+v1a3es6mf	Le chat a soif.
+vdwhdfsn	Le petit oiseau a soif.
+v17rr5rtg	Le chien a soif.
+v14vv636h	Le mouton a soif.
+vrszsih3b	Mon temps et mon savoir. Le temps est un trésor. On l'utilise pour apprendre, aider, prier et jouer, sans le gaspiller.
+vihatc93g	Allah apprend au Prophète cette belle invocation : « Mon Seigneur, augmente mon savoir ! » Nous aussi, nous pouvons la dire.
+v15cv6901h	Allah jure par le temps : le temps est très précieux.
+vy3oqau1a	L'homme perd beaucoup s'il gaspille son temps…
+v1trnt4r2g	…sauf ceux qui croient, font de bonnes actions, se conseillent la vérité et la patience.
+v1h9yc0u41	Deux trésors. Le Prophète, paix et bénédiction sur lui, a dit : il y a deux cadeaux que beaucoup de gens gaspillent : la santé et le temps libre.
+v1odw8dw7n	Comme un voyageur. Le Prophète a pris Ibn Umar par l'épaule et lui a dit : « Sois dans ce monde comme un étranger, ou comme un voyageur. » Ibn Umar disait ensuite : « Le soir, n'attends pas le matin. Le matin, n'attends pas le soir. Profite de ta santé avant d'être malade. »
+v1l1zk6c5l	Petit portrait : Abdullah ibn Umar. Abdullah ibn Umar était le fils d'Umar. Tout jeune, il a appris beaucoup auprès du Prophète. Il a retenu ce conseil : ne pas remettre les bonnes actions à plus tard.
+v1cx4pjm1k	Remplis le sablier : choisis comment utiliser ton temps.
+v11j85wu3j	Quels sont les deux trésors que beaucoup gaspillent ? La santé et le temps libre ? Les jouets et les bonbons ? Les chaussures ?
+v56hhhd31	Quelle invocation dit-on pour apprendre ? Mon Seigneur, augmente mon savoir ? Je ne veux rien savoir ? Rien ?
+vxvjjvt2a	Ibn Umar disait : le matin… n'attends pas le soir ? dors encore ? attends demain ?
+v11k4qyn25	À moi de jouer ! J'apprends une chose nouvelle, et je l'enseigne à quelqu'un.
+vbyqdz442	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Apprends une chose aujourd'hui, et enseigne-la à quelqu'un de ta famille.
+vnwp3tux	Oui ! La santé et le temps libre.
+vsvpho21g	Presque ! La santé et le temps libre. Essaie encore.
+v133f2bc1e	Oui ! On dit : Mon Seigneur, augmente mon savoir !
+v1ujfmaw1x	Presque ! On dit : Mon Seigneur, augmente mon savoir ! Essaie encore.
+v7izisz1l	Oui ! Le matin, n'attends pas le soir pour faire le bien.
+vtl7h1f24	Presque ! Le matin, n'attends pas le soir pour faire le bien. Essaie encore.
+v10tdwda1c	Bravo ! Ton sablier est plein de bonnes actions.
+va8l6vl16	Ce choix gaspille le temps. Essaie encore.
+vv69vz5z	Oui ! Du bon sable dans le sablier.
+vg6p4k43u	Tu as une heure de temps libre. Je lis un livre, puis je joue dehors. Ou bien : Je regarde l'écran jusqu'à ne plus avoir les yeux ouverts.
+vyynved3a	Tu as appris quelque chose de nouveau à l'école. Je l'oublie tout de suite. Ou bien : Je l'explique à mon petit frère.
+vtmxqpc2g	C'est l'heure de la prière. Je prie maintenant. Ou bien : Je dis : plus tard, plus tard…
+v1y6t3bi2i	Tu as fini tes devoirs en avance. J'aide Maman à ranger. Ou bien : Je m'ennuie et je râle.
+vmf8pld34	L'équilibre. L'islam est une religion facile. On prie, on apprend, on joue et on dort : chaque chose à sa place.
+vpl81ln46	Allah nous dit : cherche le Paradis avec ce qu'Allah t'a donné, mais n'oublie pas ta part de cette vie. Et fais le bien, comme Allah est bon avec toi.
+vgmsq6v6e	La religion est facile. Le Prophète, paix et bénédiction sur lui, a dit : la religion est facile. Celui qui veut trop en faire, en se fatiguant, n'y arrivera pas. Alors faites de votre mieux, avancez doucement, et réjouissez-vous.
+v1sthhvy9f	Salman et Abu ad-Darda. Salman est allé voir son ami Abu ad-Darda. Celui-ci jeûnait tous les jours et priait toute la nuit, sans s'occuper de sa famille. Salman lui a dit : « Ton Seigneur a un droit sur toi, ton corps a un droit sur toi, ta famille a un droit sur toi. Donne à chacun son droit. » Le Prophète a dit : « Salman a dit vrai. »
+vuq3xlx6x	Pour ne pas vous lasser. Ibn Mas'ud faisait un rappel aux gens une fois par semaine, le jeudi. Quelqu'un a demandé : « Pourquoi pas tous les jours ? » Il a répondu : « Je ne veux pas vous lasser. Le Prophète faisait attention à ne pas nous lasser. »
+v1x20vm54z	Petit portrait : Salman. Salman était un compagnon du Prophète. Il était sage, et il donnait de bons conseils à ses amis. Le Prophète a dit de son conseil : « Salman a dit vrai. »
+v14wmnf620	Est-ce que cette journée est bien équilibrée ? Allume la bonne lanterne.
+v1i7xp0w1e	La religion est… facile ? impossible ? fatigante ?
+vswtbqj2c	Salman a dit : ton corps a… un droit sur toi ? aucune importance ? trop de sommeil ?
+v1aybh9k32	Ibn Mas'ud faisait le rappel une fois par semaine pour… ne pas lasser les gens ? se reposer seulement ? rien ?
+v1m6t4g22l	À moi de jouer ! Je fais chaque chose à son heure : la prière, l'école, le jeu et le sommeil.
+vl0p0jc3z	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Ce soir, couche-toi à l'heure, sans qu'on ait besoin de te le répéter.
+v9wauyw1d	Oui ! Le Prophète a dit : la religion est facile.
+vlc22qg1w	Presque ! Le Prophète a dit : la religion est facile. Essaie encore.
+vsdovks1q	Oui ! Ton corps a un droit sur toi : il faut manger et dormir.
+vyl1ymk29	Presque ! Ton corps a un droit sur toi : il faut manger et dormir. Essaie encore.
+v1f1hgc614	Oui ! Il ne voulait pas lasser les gens.
+v1gotrl21n	Presque ! Il ne voulait pas lasser les gens. Essaie encore.
+v1wap4e012	Bravo ! Tu sais équilibrer ta journée.
+v1qsqkp31o	Je prie, je vais à l'école, je joue, puis je dors à l'heure.
+v1oagz5i17	Je joue toute la nuit et je dors à l'école.
+v1wrpfgp18	Je travaille bien, puis je me repose un peu.
+vif6i261e	Je ne mange pas et je ne dors pas pour prier plus.
+vzypmn9y	Je passe du temps avec ma famille.
+v1161rutr	Oui, c'est bien équilibré !
+vywbpurs	Oui, ce n'est pas équilibré.
+vfhopy942	L'orphelin protégé. Le Prophète a perdu ses parents quand il était petit. Allah a pris soin de lui, et il nous a appris à prendre soin des autres.
+v1dvm29tz	Allah jure par la lumière du matin…
+v1ijwtkim	…et par la nuit calme.
+vti8r672d	Allah dit au Prophète : ton Seigneur ne t'a pas abandonné, et Il ne t'a pas délaissé.
+v1lnmbeu2i	Il t'a trouvé orphelin, sans papa ni maman, et Il t'a donné une famille pour t'accueillir.
+voyidlk1b	Alors l'orphelin, on ne lui fait jamais de mal.
+v186enfo1f	Celui qui demande de l'aide, on ne le repousse pas.
+v284y151i	Et les cadeaux d'Allah, on en parle pour Le remercier.
+v1mlvfui6z	Il gardait les moutons. Le Prophète, paix et bénédiction sur lui, a dit : Allah n'a envoyé aucun prophète sans qu'il ait gardé des moutons. Les compagnons ont demandé : « Et toi ? » Il a répondu : « Oui, je gardais les moutons des gens de La Mecque. »
+v179snqd5i	Comme deux doigts. Le Prophète a dit : « Moi et celui qui prend soin d'un orphelin, nous serons au Paradis comme ceci. » Et il a montré deux doigts serrés l'un contre l'autre : l'index et le majeur.
+vmzwatc7u	Le salut pour Khadija. Khadija, l'épouse du Prophète, prenait soin de lui. Un jour, elle lui apportait un plat à manger. L'ange Gabriel a dit au Prophète : « Transmets-lui le salut de son Seigneur, et le mien. Et annonce-lui une maison au Paradis, où il n'y a ni bruit ni fatigue. »
+v1fi4jlw4s	Petit portrait : Khadija. Khadija était la première épouse du Prophète. Elle prenait soin de lui, et Allah lui a envoyé Son salut, avec la promesse d'une maison au Paradis.
+v1cdxnnr1s	Ramène les moutons : choisis le geste qui prend soin des autres.
+v14sm5r62b	Quand il était jeune, le Prophète gardait… des moutons ? des voitures ? des lions ?
+v1pzgu8s2e	Celui qui prend soin d'un orphelin sera… proche du Prophète au Paradis ? puni ? seul ?
+viw4r0x2b	Celui qui demande de l'aide, on… ne le repousse pas ? le chasse ? se moque de lui ?
+v18qacxp1q	À moi de jouer ! Je fais attention aux enfants qui sont seuls.
+v1j7za2143	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Aide quelqu'un qui est seul : invite-le à jouer, ou dis-lui un mot gentil.
+vik9nkg1f	Oui ! Il gardait les moutons des gens de La Mecque.
+vguz7eo1y	Presque ! Il gardait les moutons des gens de La Mecque. Essaie encore.
+v116v4as1r	Oui ! Il sera proche du Prophète au Paradis, comme deux doigts.
+v1joiez82a	Presque ! Il sera proche du Prophète au Paradis, comme deux doigts. Essaie encore.
+vrmpftc17	Oui ! On ne repousse pas celui qui demande.
+v1ghn281q	Presque ! On ne repousse pas celui qui demande. Essaie encore.
+v8tg5tz1z	Bravo ! Tous les moutons sont rentrés. Tu sais prendre soin des autres.
+v1yor4r91d	Ce geste ne prend pas soin de lui. Essaie encore.
+vx843ssy	Oui ! Un mouton rentre au bercail.
+v1axulg43o	Un enfant de ta classe est tout seul à la récréation. Je l'invite à jouer avec nous. Ou bien : Je fais comme si je ne le voyais pas.
+vwrqmz22r	Un enfant n'a pas de goûter. Je mange le mien devant lui. Ou bien : Je partage mon goûter avec lui.
+vbbds942s	Quelqu'un te demande de l'aide. Je l'aide, ou je cherche un adulte. Ou bien : Je lui dis : va-t'en !
+vft9ygn2p	Un nouveau arrive dans ton école. Je lui montre où sont les choses. Ou bien : Je me moque de lui.
+vgds2y73x	La première révélation. Le Prophète aimait prier seul dans une grotte, sur une montagne. C'est là qu'il a reçu les premiers versets du Coran.
+v7xe00k1z	Le premier mot du Coran : « Lis ! Au nom de ton Seigneur, qui a créé. »
+vio4swt1z	Plus tard, Allah appelle le Prophète, qui s'était couvert d'un manteau…
+v1vpw44jz	…« Lève-toi, et avertis les gens. »
+vwwxe9c1d	« Et ton Seigneur, dis qu'Il est le plus grand. »
+v1hlsywxap	La grotte de Hira. Avant d'être prophète, Muhammad, paix et bénédiction sur lui, aimait aller seul dans la grotte de Hira, sur une montagne près de La Mecque, pour adorer Allah pendant plusieurs nuits. Un jour, l'ange est venu et lui a dit : « Lis ! » Il a reçu les premiers versets de la sourate Al-Alaq. Puis il est rentré chez lui, le cœur tremblant, et il a dit : « Couvrez-moi ! »
+vttzpa37k	Khadija le rassure. Khadija l'a couvert et l'a rassuré. Elle lui a dit : « Non, par Allah, Allah ne t'abandonnera jamais ! Tu es bon avec ta famille, tu aides les faibles, tu donnes à ceux qui n'ont rien, tu reçois bien tes invités, et tu aides les gens dans le malheur. »
+vws9iz64k	Petit portrait : Khadija. Khadija était l'épouse du Prophète. Quand il avait peur, elle l'a rassuré avec des mots doux, en lui rappelant tout le bien qu'il faisait.
+v10o1laqv	Remets l'histoire dans l'ordre.
+vj7ssvb2a	Quel est le premier mot du Coran reçu par le Prophète ? Lis ! ? Dors ! ? Cours ! ?
+vzsa4gm1f	Comment s'appelle la grotte ? Hira ? Paris ? Uhud ?
+vz5m5ms1l	Qui a rassuré le Prophète ? Khadija ? Personne ? Un roi ?
+v66xi3922	À moi de jouer ! Quand quelqu'un a peur, je le rassure avec des mots doux.
+v108kngh44	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Rassure quelqu'un aujourd'hui, en lui rappelant une belle chose qu'il fait.
+vedc5z2u	Oui ! C'est la grotte de Hira.
+v4ndf8u1d	Presque ! C'est la grotte de Hira. Essaie encore.
+vpriliiq	Oui ! Khadija l'a rassuré.
+v1xj8rqy19	Presque ! Khadija l'a rassuré. Essaie encore.
+v1kfrmoz27	Bravo ! La grotte, « Lis ! », le retour à la maison, et Khadija qui le rassure.
+v15x8n5a4a	L'hégire et la confiance. À La Mecque, on voulait faire du mal au Prophète. Avec son ami Abu Bakr, il est parti pour Médine, en faisant confiance à Allah.
+vztcc6y3k	Dans la grotte, le Prophète dit à son ami Abu Bakr : « Ne sois pas triste, Allah est avec nous. » Et Allah leur envoie le calme.
+vve7rum90	Deux, et Allah est le troisième. Abu Bakr raconte : j'étais avec le Prophète, paix et bénédiction sur lui, dans la grotte. Je voyais les pieds des gens qui nous cherchaient. J'ai dit : « S'ils regardent en bas, ils vont nous voir ! » Le Prophète a répondu : « Que penses-tu de deux personnes, dont Allah est le troisième ? »
+vacmo657t	La ceinture d'Asma. Asma, la fille d'Abu Bakr, a préparé à manger et à boire pour le voyage. Mais elle n'avait rien pour attacher le sac. Alors elle a coupé sa ceinture en deux : une moitié pour le sac, l'autre pour l'outre d'eau. Depuis, on l'appelle « celle aux deux ceintures ».
+va57mu45m	Petit portrait : Asma bint Abi Bakr. Asma était la fille d'Abu Bakr. Elle était pleine d'idées. Pendant l'hégire, elle a aidé en préparant les provisions, et elle a trouvé une solution avec sa ceinture.
+v1j74m3q1x	Suis la route jusqu'à Médine : touche l'oasis suivante sur le chemin.
+v17cbuqr2y	Qu'a dit le Prophète dans la grotte ? Ne sois pas triste, Allah est avec nous ? Courons vite ? J'ai peur ?
+v1plhiti38	Qu'a fait Asma avec sa ceinture ? Elle l'a coupée pour attacher les provisions ? Elle l'a perdue ? Elle l'a vendue ?
+v1jb1pqu20	Vers quelle ville le Prophète est-il parti ? Médine ? Paris ? Le Caire ?
+v6lhfys1z	À moi de jouer ! Quand j'ai peur, je me rappelle qu'Allah est avec moi.
+vzrkkog41	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Prépare avec tes parents un repas à emporter, comme Asma pour le voyage.
+vkgs6fg1l	Oui ! Il a dit : Ne sois pas triste, Allah est avec nous.
+vbbb3rw24	Presque ! Il a dit : Ne sois pas triste, Allah est avec nous. Essaie encore.
+vn8xhji1q	Oui ! Elle l'a coupée en deux pour attacher le sac et l'outre.
+v1cqkc6629	Presque ! Elle l'a coupée en deux pour attacher le sac et l'outre. Essaie encore.
+v1n8r38av	Oui ! Il est parti pour Médine.
+vxc8b7u1e	Presque ! Il est parti pour Médine. Essaie encore.
+vauclp41d	Bravo ! Le voyage est fini : bienvenue à Médine !
+vb0rp8h4b	Pardonner. Pardonner, c'est difficile, mais c'est très beau. Le prophète Yusuf et notre Prophète Muhammad ont pardonné à ceux qui leur avaient fait du mal.
+v1oq12tc3v	Les frères de Yusuf l'avaient jeté dans un puits. Des années plus tard, ils le retrouvent, et ils le reconnaissent : « C'est toi, Yusuf ! »
+vaac0uf1d	Ils ont honte et disent : « Nous avons mal agi. »
+vw0qg5v26	Yusuf leur répond : « Aujourd'hui, pas de reproches. Qu'Allah vous pardonne. »
+vz7cqy73r	Le bien et le mal, ce n'est pas pareil. Réponds au mal par quelque chose de bien, et celui qui était fâché contre toi deviendra un ami.
+v1nhvbf38q	À Ta'if. Le Prophète, paix et bénédiction sur lui, est allé appeler les gens à Allah, et ils l'ont très mal reçu. Il est reparti très triste. L'ange des montagnes est venu lui proposer de les punir. Mais le Prophète a dit : « Non. J'espère qu'Allah fera naître de leurs enfants des gens qui adoreront Allah seul. »
+v19mfqwy7e	Le sourire au bédouin. Anas raconte : un homme du désert a tiré très fort sur le manteau du Prophète, au point de laisser une marque sur son épaule, et lui a demandé de l'argent. Le Prophète s'est tourné vers lui, a souri, et a demandé qu'on lui donne quelque chose.
+v1y0lksr8h	Umar s'arrête. Un homme est venu dire des choses injustes à Umar, qui était le chef des croyants. Umar s'est mis très en colère. Alors un savant lui a rappelé un verset : « Pardonne, ordonne le bien, et éloigne-toi des ignorants. » Umar s'est arrêté tout de suite : il obéissait toujours au Livre d'Allah.
+via5huz6a	Petit portrait : Yusuf (récit du Coran). Yusuf est un prophète dont le Coran raconte toute l'histoire. Ses frères lui avaient fait beaucoup de mal. Quand il est devenu puissant, il aurait pu se venger. Mais il leur a pardonné.
+vhkf14v19	Allume les lampes : choisis comment répondre.
+v42qes02v	Qu'a dit Yusuf à ses frères ? Pas de reproches, qu'Allah vous pardonne ? Je vais me venger ? Partez ! ?
+v1iug9qw2h	À Ta'if, le Prophète a espéré que leurs enfants… adorent Allah ? soient punis ? partent ?
+v1vz4omt1f	On répond au mal par… le bien ? le mal ? les cris ?
+vkzvw0u1t	À moi de jouer ! Quand on me fait du mal, je réponds par le bien.
+v18em5kn3u	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Pardonne une dispute aujourd'hui, et dis à l'autre un mot gentil.
+vzlx9av1b	Oui ! Il a dit : Aujourd'hui, pas de reproches.
+v1lmhezr1u	Presque ! Il a dit : Aujourd'hui, pas de reproches. Essaie encore.
+v1t442n31e	Oui ! Il a espéré que leurs enfants adorent Allah.
+vu8cskv1x	Presque ! Il a espéré que leurs enfants adorent Allah. Essaie encore.
+v1n92oawz	Oui ! On répond au mal par le bien.
+v1dr5zyw1i	Presque ! On répond au mal par le bien. Essaie encore.
+v40hp1o18	Bravo ! Tu sais répondre au mal par le bien.
+v1afhnto1d	Cette réponse ne fait pas la paix. Essaie encore.
+v1i8qjpbu	Oui ! C'est une belle réponse.
+v6hvys133	Ton frère a cassé ton jouet sans faire exprès. Ce n'est pas grave, je te pardonne. Ou bien : Je casse le sien !
+v7l3c0732	Un camarade s'est moqué de toi, puis il s'excuse. Jamais je ne te pardonnerai ! Ou bien : D'accord, on oublie.
+vkja9zr2o	Quelqu'un te bouscule. Je reste calme et je parle gentiment. Ou bien : Je le bouscule plus fort.
+vaofab62q	Ta sœur a pris ton crayon. Je lui demande calmement de me le rendre. Ou bien : Je crie et je tape.
+v1wcplkl33	Le meilleur modèle. Le Prophète est le meilleur exemple. En faisant comme lui, on devient meilleur chaque jour.
+v1q9gejg29	Allah nous dit : vous avez dans le Messager d'Allah un très bel exemple à suivre.
+vcz02452t	Allah a envoyé le Prophète comme une miséricorde pour tous les mondes : une bonté pour tout le monde.
+vqrq8us6b	Jamais « Ouf ! ». Anas raconte : j'ai servi le Prophète, paix et bénédiction sur lui, pendant dix ans. Il ne m'a jamais dit « Ouf ! ». Et il ne m'a jamais dit : « Pourquoi as-tu fait ça ? » ou « Pourquoi tu ne l'as pas fait ? »
+v5cuwdm5f	Au service de sa famille. On a demandé à Aïcha : « Que faisait le Prophète à la maison ? » Elle a répondu : « Il aidait sa famille. Et quand c'était l'heure de la prière, il sortait pour prier. »
+v10cajwt4e	La meilleure guidance. Abdullah ibn Mas'ud disait : « La plus belle parole, c'est le Livre d'Allah. Et la meilleure façon de vivre, c'est celle de Muhammad. »
+varccip6a	Petit portrait : Abdullah ibn Mas'ud. Abdullah ibn Mas'ud était un compagnon du Prophète. Il enseignait aux gens, une fois par semaine pour ne pas les lasser. Et il disait que la meilleure façon de vivre est celle de Muhammad.
+v8vtxez1b	Relie chaque situation à l'exemple du Prophète.
+vx3rih02p	Que faisait le Prophète à la maison ? Il aidait sa famille ? Il ne faisait rien ? Il se fâchait ?
+vwuob5821	Le Prophète a été envoyé comme… une miséricorde ? une punition ? un roi ?
+v2oxw5x24	À moi de jouer ! Je fais comme le Prophète : j'aide à la maison, sans râler.
+v1kbhti3v	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Aide à la maison aujourd'hui, comme le Prophète aidait sa famille.
+v1h2q15k11	Oui ! Anas l'a servi pendant dix ans.
+vc2yebs1k	Presque ! Anas l'a servi pendant dix ans. Essaie encore.
+va8u3tkr	Oui ! Il aidait sa famille.
+v18z3v601a	Presque ! Il aidait sa famille. Essaie encore.
+v1n81tev1t	Oui ! Il a été envoyé comme une miséricorde pour tous les mondes.
+v1g4jj9z2c	Presque ! Il a été envoyé comme une miséricorde pour tous les mondes. Essaie encore.
+vod21wf19	Bravo ! Tu sais suivre l'exemple du Prophète.
+v17hi2dx54	À mon tour de transmettre. Le Coran et la Sunna sont arrivés jusqu'à nous de génération en génération, comme une lumière qui passe de lanterne en lanterne. Maintenant, c'est ton tour !
+vg0tbnt3n	Allah nous dit : que quelques personnes partent apprendre la religion, puis reviennent l'enseigner à leur famille et à leur peuple.
+v12ugel36	Même un verset. Le Prophète, paix et bénédiction sur lui, a dit : « Transmettez de ma part, même un seul verset. »
+v1wz6t7d4m	Les meilleures générations. Le Prophète a dit : les meilleurs des gens sont ceux de ma génération, puis ceux qui viennent après eux, puis ceux qui viennent après eux.
+v1gc7qqfbt	Zayd rassemble le Coran. Après le Prophète, beaucoup de personnes qui connaissaient le Coran par cœur étaient mortes dans une bataille. Abu Bakr a demandé à Zayd ibn Thabit de rassembler tout le Coran. Zayd a dit : « Si on m'avait demandé de déplacer une montagne, ça aurait été moins lourd ! » Il a cherché chaque verset, écrit sur des feuilles de palmier, sur des pierres, et dans le cœur des gens, avec un très grand soin.
+v1ojzak05o	Regarde de qui tu apprends. Muhammad ibn Sirin, un grand savant de la génération après les compagnons, disait : « Cette science, c'est la religion. Alors regardez bien de qui vous prenez votre religion. »
+v6hrpyi76	La chaîne des transmetteurs. Abdullah ibn al-Mubarak, un savant venu ensuite, disait : « La chaîne de ceux qui transmettent fait partie de la religion. Sans elle, n'importe qui dirait n'importe quoi. » C'est pour ça qu'on vérifie qui a raconté chaque hadith.
+vza61v155	Petit portrait : Muhammad ibn Sirin. Muhammad ibn Sirin a vécu après les compagnons. Il faisait très attention à prendre la religion seulement auprès de personnes sérieuses et honnêtes.
+vtyfov51t	Reconstitue la chaîne : de qui à qui la lumière est-elle passée ?
+v10ab7vn2f	Le Prophète a dit : transmettez de ma part, même… un seul verset ? rien ? cent livres ?
+v7ixdzx2g	Qui a rassemblé le Coran à la demande d'Abu Bakr ? Zayd ibn Thabit ? Personne ? Un roi ?
+vyfqsne2o	Ibn Sirin disait : regarde bien… de qui tu prends ta religion ? la télévision ? tes chaussures ?
+vc8vcwr2l	À moi de jouer ! J'enseigne à ma famille une chose que j'ai apprise dans le jardin de la foi.
+v1iidhch4e	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Grande soirée quiz en famille : pose à tes parents les questions que tu as apprises !
+v1935co013	Oui ! Transmettez, même un seul verset.
+v4k2kvk1m	Presque ! Transmettez, même un seul verset. Essaie encore.
+vqc9ums	Oui ! C'est Zayd ibn Thabit.
+v16c6a8e1b	Presque ! C'est Zayd ibn Thabit. Essaie encore.
+v1mvo2g01c	Oui ! Regarde bien de qui tu prends ta religion.
+vdcyf1s1v	Presque ! Regarde bien de qui tu prends ta religion. Essaie encore.
+v1lqzwld22	Bravo ! La lumière est arrivée jusqu'à toi. À ton tour de la transmettre !
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !

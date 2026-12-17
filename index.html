@@ -53,6 +53,7 @@ p{font-size:42px;line-height:1.35}
 /* jeux du monde 2 */
 .pil{display:flex;align-items:center;justify-content:center}
 .pil svg{width:520px;height:560px;flex:none}
+.alluD{width:860px;margin-left:40px}.alluD .phrase{font-size:54px;min-height:140px}.alluD .grand{margin-left:0}
 .pchoix{display:flex;flex-wrap:wrap;width:1040px;justify-content:center}
 .pchoix .b{width:480px;margin:8px 12px;min-height:84px}
 .pchoix .b.pris{background:#bdeec6;border-color:#7cc98a}
@@ -182,12 +183,14 @@ p{font-size:42px;line-height:1.35}
 <div id="fete"></div><div id="ecran"></div>
 </div>
 <script>var MONDES=[];</script>
-<script src="data/versets.js?v=4"></script>
-<script src="data/monde1.js?v=4"></script>
-<script src="data/monde2.js?v=4"></script>
-<script src="data/monde3.js?v=4"></script>
-<script src="data/monde4.js?v=4"></script>
-<script src="data/voix.js?v=4"></script>
+<script src="data/versets.js?v=5"></script>
+<script src="data/monde1.js?v=5"></script>
+<script src="data/monde2.js?v=5"></script>
+<script src="data/monde3.js?v=5"></script>
+<script src="data/monde4.js?v=5"></script>
+<script src="data/monde5.js?v=5"></script>
+<script src="data/monde6.js?v=5"></script>
+<script src="data/voix.js?v=5"></script>
 <script>
 /* Le jardin de la foi : programme d'enseignement islamique pour la TV. Code simple (ES5) pour le navigateur de la TV.
    Construit à partir de la leçon pilote v2. Contenu dans data/ : ne pas écrire de verset ou de hadith ici.
@@ -201,6 +204,7 @@ function palmier(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ')
 function etoiles(n) { var s = ""; for (var k = 0; k < n; k++) { var x = (k * 137 + 50) % 600 + 20, y = (k * 89 + 40) % 330 + 20; s += '<circle class="brille" style="animation-delay:' + (k % 7) * .35 + 's" cx="' + x + '" cy="' + y + '" r="' + (3 + k % 4) + '" fill="#fff3b8"/>'; } return s; }
 function etoile(x, y, r, c, cl) { return '<path class="' + (cl || "") + '" d="M' + x + ' ' + (y - r) + 'Q' + (x + r * .18) + ' ' + (y - r * .18) + ' ' + (x + r) + ' ' + y + 'Q' + (x + r * .18) + ' ' + (y + r * .18) + ' ' + x + ' ' + (y + r) + 'Q' + (x - r * .18) + ' ' + (y + r * .18) + ' ' + (x - r) + ' ' + y + 'Q' + (x - r * .18) + ' ' + (y - r * .18) + ' ' + x + ' ' + (y - r) + 'z" fill="' + c + '"/>'; }
 function rayons() { var s = ""; for (var k = 0; k < 12; k++) s += '<path d="M-16-130L0-300 16-130z" fill="#ffe9a0" transform="rotate(' + k * 30 + ')"/>'; return s; }
+function livreMini(x, y) { return '<g transform="translate(' + x + ' ' + y + ')"><path d="M0-20C-20-34-48-34-64-26v50c16-8 44-8 64 6 20-14 48-14 64-6v-50C48-34 20-34 0-20z" fill="#fffaf0" stroke="#1d8a86" stroke-width="6"/><path d="M0-20v50" stroke="#1d8a86" stroke-width="5"/></g>'; }
 function lanterne(x, d, y, c) { y = y || 0; return '<g transform="translate(' + x + ' ' + y + ')"><g class="balance" style="animation-delay:-' + d * 2 + 's"><path d="M0 0V90" stroke="#ffc52e" stroke-width="6"/><path d="M-26 110L0 84l26 26z" fill="#ffc52e"/><path d="M-30 112h60l-10 84h-40z" fill="' + (c || "#ff7a59") + '"/><path class="brille" d="M-14 124h28l-5 58H-9z" fill="#fff3b8"/><path d="M-26 196h52v12h-52z" fill="#ffc52e"/></g></g>'; }
 function roche(x, y, t, c) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-150 0Q-170-90-110-150-40-210 40-190 130-170 160-80 175 0 150 0z" fill="' + (c || "#8d8a99") + '"/><path d="M-110-30Q-90-120-30-150" fill="none" stroke="#a9a6b6" stroke-width="16" stroke-linecap="round"/><path d="M20-180l-10 60 30 40-20 60" fill="none" stroke="#6f6c7c" stroke-width="8"/></g>'; }
 function graine(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><circle class="brille" r="34" fill="#fff3b8"/><ellipse rx="13" ry="18" fill="#c98a2c"/><path d="M0-18q6 14 0 34" stroke="#8a5a1a" stroke-width="3" fill="none"/></g>'; }
@@ -263,6 +267,12 @@ function dessin(n) {
   else if (n === "marche") { s += F("#ffe0a0") + '<path d="M0 560h640v172H0z" fill="#e8c48e"/>'; var MC = ["#e5484d", "#3a8fd0", "#2f9e62", "#ffb04a"]; for (k = 0; k < 4; k++) s += '<g transform="translate(' + (30 + k * 150) + ' 380)"><path d="M0 0h130l-10 50H10z" fill="' + MC[k] + '"/><path d="M0 0h130" stroke="#fffaf0" stroke-width="8" stroke-dasharray="20 12"/><path d="M14 50v150M116 50v150" stroke="#8a4b2a" stroke-width="8"/><path d="M6 160h118v30H6z" fill="#a8683a"/>' + (k % 2 ? datte(45, 150) + datte(80, 150) : '<circle cx="45" cy="146" r="14" fill="#e5484d"/><circle cx="80" cy="146" r="14" fill="#ffb04a"/>') + '</g>'; s += lanterne(320, .2, 60); }
   else if (n === "lampe") s += F("#2b3a7a") + etoiles(26) + '<path d="M0 560h640v172H0z" fill="#4a3e86"/><path d="M200 560h240v30H200z" fill="#a8683a"/><g class="brille"><circle cx="320" cy="470" r="110" fill="#fff3b8" opacity=".35"/></g><path d="M280 540h80l-10 20h-60z" fill="#d4a62a"/><path d="M300 540q20-60 20-80 0 20 20 80z" fill="#ffc52e"/><path class="flotte" d="M320 470q-18-30 0-60 18 30 0 60z" fill="#ff7a3a"/>' + datte(250, 550) + datte(390, 550);
   else if (n === "lanternes") s += F("#5b4b9a") + etoiles(30) + lanterne(140, 0, 80, "#ff7a59") + lanterne(320, .5, 40, "#2f9e62") + lanterne(500, 1, 100, "#3aa5c9") + '<path d="M0 600Q320 540 640 600V732H0z" fill="#3d3270"/>';
+  else if (n === "table") { s += F("#ffe7cf") + '<path d="M0 470h640v262H0z" fill="#e8c48e"/><path d="M60 420h520v40H60z" fill="#a8683a"/><path d="M90 460v220M550 460v220" stroke="#8a4b2a" stroke-width="26"/><path d="M50 400h540v26H50z" fill="#fffaf0"/>'; var TB = ['<path d="M90 400h120q-6 -60-60-60t-60 60z" fill="#c9413b"/><ellipse cx="150" cy="350" rx="56" ry="10" fill="#ffb04a"/>', '<ellipse cx="320" cy="390" rx="90" ry="20" fill="#1d8a86"/>' + datte(290, 372) + datte(330, 368) + datte(360, 378), '<ellipse cx="490" cy="384" rx="70" ry="30" fill="#d99a4a"/><ellipse cx="490" cy="378" rx="60" ry="22" fill="#f0bd78"/>']; for (k = 0; k < 3; k++) s += '<g class="pousse" style="transform-origin:' + (150 + k * 170) + 'px 400px;animation-delay:' + (.3 + k * .5) + 's">' + TB[k] + '</g>'; s += '<g class="flotte" fill="none" stroke="#c8b8a8" stroke-width="7" stroke-linecap="round"><path d="M130 320q-10-14 0-28t0-28M170 320q-10-14 0-28t0-28"/></g>'; }
+  else if (n === "sablier") { s += F("#d9c3ff") + '<g transform="translate(320 360) scale(3.4)">' + sablier(.5) + '</g><g class="flotte">' + livreMini(110, 620) + livreMini(530, 600) + '</g>'; }
+  else if (n === "moutons") { s += F("#ffc9a8") + '<g class="flotte"><circle cx="320" cy="300" r="90" fill="#ffd23f"/></g><path d="M0 420Q320 340 640 420V732H0z" fill="#8fd694"/><path d="M0 560Q320 500 640 560V732H0z" fill="#57b86b"/>' + mouton(140, 520, 2) + mouton(360, 600, 2.2) + mouton(520, 480, 1.6) + '<path d="M40 680h200M40 640h200M60 620v90M140 620v90M220 620v90" stroke="#a8683a" stroke-width="10" stroke-linecap="round"/>'; }
+  else if (n === "puits") s += allumeSvg("eau", 4, 6).replace('<rect width="640" height="610" rx="30" fill="#ffe0a0"/>', F("#ffe0a0")) + palmier(560, 380, .8) + '<path d="M0 610h640v122H0z" fill="#e8c48e"/>';
+  else if (n === "grotte") { s += F("#22306b") + etoiles(30) + '<path d="M0 732V420L180 160l140 120 120-180 200 300v312z" fill="#5a4a7a"/><path d="M0 732V520L180 300l140 100 120-140 200 240v232z" fill="#6d5b8f"/><path d="M380 330q30-40 60 0v40h-60z" fill="#1a1838"/><g class="brille"><circle cx="410" cy="350" r="60" fill="#fff3b8" opacity=".35"/></g><path d="M0 660Q320 610 640 660V732H0z" fill="#3d3270"/>'; }
+  else if (n === "pas") { s += F("#2f3f86") + etoiles(24) + '<path d="M0 420Q320 360 640 420V732H0z" fill="#e0a35c"/>'; var PS = [[120, 680], [200, 620], [260, 560], [340, 520], [400, 470], [480, 440]]; for (k = 0; k < PS.length; k++) s += '<g class="pousse" style="transform-origin:' + PS[k][0] + 'px ' + PS[k][1] + 'px;animation-delay:' + k * .4 + 's"><ellipse cx="' + PS[k][0] + '" cy="' + PS[k][1] + '" rx="16" ry="26" fill="#fff3b8" transform="rotate(30 ' + PS[k][0] + ' ' + PS[k][1] + ')"/></g>'; s += '<g class="brille"><circle cx="560" cy="380" r="40" fill="#fff3b8"/></g>'; }
   else s += F("#ffd9d0") + '<g transform="translate(320 330)"><g class="tourne">' + rayons() + '</g></g><g class="flotte"><path d="M320 300C250 240 150 240 90 270v220c60-30 160-30 230 30 70-60 170-60 230-30V270c-60-30-160-30-230 30z" fill="#fffaf0" stroke="#1d8a86" stroke-width="14"/><path d="M320 300v220" stroke="#1d8a86" stroke-width="10"/><path d="M130 320q80-16 150 22M130 370q80-16 150 22M130 420q80-16 150 22M510 320q-80-16-150 22M510 370q-80-16-150 22M510 420q-80-16-150 22" fill="none" stroke="#e2cfa4" stroke-width="10"/></g><path d="M170 732l100-170h100l100 170z" fill="#a8683a"/>';
   return s + '</svg>';
 }
@@ -306,6 +316,8 @@ function icone(n) {
     else if (n === "p-assis") s += '<path d="M60 70v60h80" ' + FL + '/><circle cx="60" cy="58" r="10" ' + PT + '/>';
     else s += lanterne(100, 0, -10).replace('translate(100 -10)', 'translate(100 -6) scale(.6)');
   }
+  else if (n === "i-bism" || n === "i-hamd") s += '<circle cx="100" cy="100" r="92" fill="#fff1c2"/><path d="M30 56h140q12 0 12 12v52q0 12-12 12H96l-28 24v-24H30q-12 0-12-12V68q0-12 12-12z" fill="#fffaf0" stroke="#c98a2c" stroke-width="7"/><text x="100" y="106" text-anchor="middle" font-family="AmiriQuran,serif" font-size="34" fill="#8a4b2a">' + (n === "i-bism" ? "بِسْمِ اللَّه" : "الْحَمْدُ لِلَّه") + '</text>';
+  else if (n === "i-mouton") s += '<circle cx="100" cy="100" r="92" fill="#e2f6e2"/>' + mouton(92, 104, 1.7);
   else s += '<circle cx="100" cy="100" r="92" fill="#eee"/>';
   return s + '</svg>';
 }
@@ -400,7 +412,7 @@ function toutesLesPhrases() {
     if (x.type === "vraifaux") for (k = 0; k < x.items.length; k++) add(x.items[k].t);
     if (x.type === "piliers") for (k = 0; k < x.items.length; k++) if (x.items[k].v) add("Oui ! " + x.items[k].t + " : un pilier de l'islam.");
     add(x.trop); add(x.okv); add(x.okf); add(x.oui); add(x.encore);
-    if (x.type === "portes") for (k = 0; k < x.items.length; k++) add(x.items[k].t);
+    if (x.type === "portes" || x.type === "allumer") for (k = 0; k < x.items.length; k++) add(x.items[k].t);
     if (x.type === "histoire") for (k = 0; k < x.items.length; k++) add(phraseHist(x.items[k]));
   }
   for (k = 0; k < FIXES.length; k++) add(FIXES[k]);
@@ -565,7 +577,9 @@ function jeuDebut() {
     for (k = 0; k < j.bols; k++) h += btn("bol" + k, bolSvg(0), "bol");
     h += '</div>'; G.premier = "bol0";
   } else if (j.type === "histoire") {
-    G.i = 0; h += '<svg viewBox="0 0 1200 ' + (j.vue === "pont" ? 150 : 90) + '" style="width:1200px;height:' + (j.vue === "pont" ? 150 : 90) + 'px;display:block;margin:0 auto" id="lampes">' + (j.vue === "pont" ? pontSvg(0, j.items.length) : lampes(0, j.items.length)) + '</svg><div class="phrase" id="phrase" style="font-size:46px;margin:10px 0"></div><div class="choix" id="hch"></div>'; G.premier = "hc0";
+    G.i = 0; var hh = j.vue ? 150 : 90; h += '<svg viewBox="0 0 1200 ' + hh + '" style="width:1200px;height:' + hh + 'px;display:block;margin:0 auto" id="lampes">' + histVue(j, 0) + '</svg><div class="phrase" id="phrase" style="font-size:46px;margin:10px 0"></div><div class="choix" id="hch"></div>'; G.premier = "hc0";
+  } else if (j.type === "allumer") {
+    G.i = 0; h += '<div class="pil"><svg viewBox="0 0 640 610" id="allu" style="width:560px;height:534px">' + allumeSvg(j.vue, 0, j.items.length) + '</svg><div class="alluD"><div class="phrase" id="phrase"></div>' + btn("allume", j.bouton, "grand") + '</div></div>'; G.premier = "allume";
   } else if (j.type === "volcan") {
     G.r = j.n; h += '<div class="pil"><svg viewBox="0 60 640 610" id="volc" style="width:490px;height:467px">' + volcanSvg(j.n, j.n) + '</svg><div>' + btn("souffle", "Respire", "grand") + '</div></div>'; G.premier = "souffle";
   } else if (j.type === "patience") {
@@ -582,7 +596,7 @@ function jeuDebut() {
     var pts = j.points, ch = [j.depart], d2 = "M" + j.depart.join(" ");
     for (k = 0; k < j.route.length; k++) { ch.push(pts[j.route[k]]); d2 += "L" + pts[j.route[k]].join(" "); }
     h += '<div class="route2"><svg viewBox="0 0 1500 560"><path d="M0 420Q400 330 800 420T1500 380V560H0z" fill="#e0a35c"/><path d="' + d2 + '" fill="none" stroke="#8a4b2a" stroke-width="10" stroke-dasharray="24 22" stroke-linecap="round"/></svg>';
-    for (k = 0; k < pts.length; k++) h += '<button class="b" data-a="car' + k + '" style="left:' + pts[k][0] + 'px;top:' + pts[k][1] + 'px">' + icone(k === j.route[j.route.length - 1] ? "i-kaaba" : "i-oasis") + '</button>';
+    for (k = 0; k < pts.length; k++) h += '<button class="b" data-a="car' + k + '" style="left:' + pts[k][0] + 'px;top:' + pts[k][1] + 'px">' + icone(k === j.route[j.route.length - 1] ? (j.fin || "i-kaaba") : "i-oasis") + '</button>';
     h += '<svg id="chameau" viewBox="-110 -200 220 220" style="left:' + j.depart[0] + 'px;top:' + j.depart[1] + 'px">' + chameau(0, 0, 1) + '</svg></div>'; G.premier = "car0";
   }
   z.innerHTML = h + '<div class="retour" id="retour"></div>';
@@ -590,8 +604,39 @@ function jeuDebut() {
   if (j.type === "cache") cacheTour();
   if (j.type === "histoire") histMontre();
   if (j.type === "portes") platMontre();
+  if (j.type === "allumer") alluMontre();
   if (j.type === "patience") murir(G);
 }
+function histVue(j, n) { var t = j.items.length; return j.vue === "pont" ? pontSvg(n, t) : j.vue === "sablier" ? sablierSvg(n, t) : j.vue === "moutons" ? moutonsSvg(n, t) : lampes(n, t); }
+function sablier(f) {
+  var s = '<path d="M-70 -67h140M-70 67h140" stroke="#a8683a" stroke-width="12" stroke-linecap="round"/><path d="M-56 -61h112q0 40-48 61 48 21 48 61H-56q0-40 48-61-48-21-48-61z" fill="#fffaf0" stroke="#c98a2c" stroke-width="6"/>';
+  if (f < 1) s += '<path d="M' + (-46 + 42 * f) + ' ' + (-55 + 50 * f) + 'h' + (92 - 84 * f) + 'L4 -3h-8z" fill="#ffc52e"/>';
+  if (f > 0) s += '<path d="M-48 61h96q-6-' + (48 * f) + '-48-' + (54 * f) + 'q-42 6-48 ' + (54 * f) + 'z" fill="#ffc52e"/>' + (f < 1 ? '<path d="M0 0v' + (60 - 50 * f) + '" stroke="#ffc52e" stroke-width="4"/>' : '');
+  return s;
+}
+function sablierSvg(n, tot) {
+  var f = n / tot, s = '<path d="M40 130H1160" stroke="#e2cfa4" stroke-width="8" stroke-dasharray="20 16"/><g transform="translate(600 75)">' + sablier(f) + '</g>';
+  for (var k = 0; k < tot; k++) { var x = k < tot / 2 ? 140 + k * 140 : 780 + (k - Math.ceil(tot / 2)) * 140; s += k < n ? '<g class="pousse" style="transform-origin:' + x + 'px 80px">' + etoile(x, 80, 34, "#ffd23f") + '</g>' : '<circle cx="' + x + '" cy="80" r="14" fill="#c8c0b0"/>'; }
+  return s;
+}
+function mouton(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-22 10v26M18 10v26" stroke="#5f5c6c" stroke-width="8" stroke-linecap="round"/><g fill="#fffaf0"><circle cx="-20" cy="-4" r="20"/><circle cx="0" cy="-12" r="22"/><circle cx="20" cy="-4" r="20"/><circle cx="0" cy="8" r="20"/></g><ellipse cx="36" cy="-12" rx="13" ry="16" fill="#5f5c6c"/><circle cx="40" cy="-16" r="3" fill="#fff"/></g>'; }
+function moutonsSvg(n, tot) {
+  var s = '<path d="M0 150V110Q600 70 1200 110V150z" fill="#8fd694"/><path d="M760 40h400M760 90h400M760 30v100M860 30v100M960 30v100M1060 30v100M1160 30v100" stroke="#a8683a" stroke-width="9" stroke-linecap="round"/>';
+  for (var k = 0; k < tot; k++) s += k < n ? '<g class="pousse" style="transform-origin:' + (820 + k * 80) + 'px 100px">' + mouton(820 + k * 80, 92, .9) + '</g>' : mouton(100 + k * 120, 100 - (k % 2) * 30, .9);
+  return s;
+}
+/* jeu « allumer » : une étoile, une fleur ou un bol d'eau par phrase */
+function allumeSvg(v, n, tot) {
+  var s = "", k, P;
+  if (v === "etoiles") { s = '<rect width="640" height="610" rx="30" fill="#22306b"/>' + etoiles(16) + '<path d="M540 60a46 46 0 1 0 42 66A38 38 0 1 1 540 60z" fill="#fff3b8"/><path d="M0 520Q320 470 640 520V610H0z" fill="#3d3270"/>'; P = [[120, 150], [300, 110], [470, 230], [200, 330], [400, 400], [110, 470]];
+    for (k = 0; k < tot; k++) s += k < n ? '<g class="pousse" style="transform-origin:' + P[k][0] + 'px ' + P[k][1] + 'px">' + etoile(P[k][0], P[k][1], 62, "#ffd23f", "brille") + '</g>' : etoile(P[k][0], P[k][1], 22, "#6d7a99"); }
+  else if (v === "fleurs") { s = '<rect width="640" height="610" rx="30" fill="#c9f1ef"/><circle cx="530" cy="100" r="56" fill="#ffd23f"/><path d="M0 330Q320 270 640 330V610H0z" fill="#8fd694"/>'; P = [[120, 450], [260, 520], [400, 450], [530, 530], [330, 380], [170, 570]]; var C = ["#ff7a59", "#ff6f9f", "#a37bea", "#ffb04a", "#3aa5c9", "#e5484d"];
+    for (k = 0; k < tot; k++) s += k < n ? fleur(P[k][0], P[k][1], C[k], 0, 1.3) : graine(P[k][0], P[k][1] - 10, .6); }
+  else { s = '<rect width="640" height="610" rx="30" fill="#ffe0a0"/><path d="M0 330Q320 280 640 330V610H0z" fill="#e8c48e"/><path d="M250 250h140v90H250z" fill="#9b8f7a"/><path d="M240 240h160v20H240z" fill="#7f6f5a"/><path d="M270 240V120M370 240V120M260 120h120" stroke="#a8683a" stroke-width="10"/><path d="M320 120v70" stroke="#5f5c6c" stroke-width="4"/><path d="M302 190h36l-4 30h-28z" fill="#a8683a"/>'; P = [[110, 430], [250, 520], [390, 520], [530, 430], [320, 420], [180, 580]];
+    for (k = 0; k < tot; k++) s += '<g transform="translate(' + P[k][0] + ' ' + P[k][1] + ')"><path d="M-60 -10h120q-8 50-60 50t-60-50z" fill="#c9502c"/>' + (k < n ? '<ellipse class="pousse" cy="-8" rx="56" ry="12" fill="#3a8fd0"/>' : '<ellipse cy="-8" rx="56" ry="12" fill="#8a4b2a"/>') + '</g>'; }
+  return s;
+}
+function alluMontre() { document.getElementById("phrase").textContent = T().jeu.items[G.i].t; }
 function lampes(n, tot) { var s = '<path d="M40 70H1160" stroke="#e2cfa4" stroke-width="10" stroke-dasharray="26 18"/>'; for (var k = 0; k < tot; k++) { var x = 200 + k * (800 / Math.max(1, tot - 1)); s += (k < n ? '<circle cx="' + x + '" cy="44" r="40" fill="#fff3b8"/><circle class="brille" cx="' + x + '" cy="44" r="20" fill="#ffd23f"/>' : '<circle cx="' + x + '" cy="44" r="20" fill="#c8c0b0"/>') + '<path d="M' + (x - 4) + ' 64h8v20h-8z" fill="#8a4b2a"/>'; } return s; }
 function histMontre() { var it = T().jeu.items[G.i], z = document.getElementById("hch"); document.getElementById("phrase").textContent = it.s; var h = ""; for (var k = 0; k < it.c.length; k++) h += btn("hc" + k, it.c[k]); z.innerHTML = h; focusSur("hc0"); }
 function arbreSvg(st) { var c = ["#fff3b8", "#9ccf5a", "#e5484d"][st], r = [14, 26, 40][st]; return '<path d="M180 420V250h40v170z" fill="#a8683a"/><circle cx="200" cy="170" r="130" fill="#2f9e62"/><circle cx="120" cy="210" r="70" fill="#3aa864"/><circle cx="280" cy="210" r="70" fill="#3aa864"/><circle class="pousse" cx="200" cy="230" r="' + r + '" fill="' + c + '"/>' + (st === 2 ? '<path d="M200 192q4-20 18-28" stroke="#8a4b2a" stroke-width="6" fill="none"/>' : ""); }
@@ -599,7 +644,7 @@ function murir(g) { setTimeout(function () { var a = document.getElementById("ar
 var PORTES = ["#e5484d", "#3a8fd0", "#ffc52e", "#2f9e62"];
 function maisonCouleur(c) { return '<path d="M30 210V100l70-60 70 60v110z" fill="#fffaf0"/><path d="M16 108l84-74 84 74" fill="none" stroke="' + c + '" stroke-width="16" stroke-linejoin="round"/><path d="M76 210v-70q24-22 48 0v70z" fill="' + c + '"/><circle cx="114" cy="178" r="5" fill="#fffaf0"/><rect x="44" y="118" width="26" height="26" rx="4" fill="#bfe6f5"/><rect x="130" y="118" width="26" height="26" rx="4" fill="#bfe6f5"/>'; }
 function platMontre() { var it = T().jeu.items[G.i]; document.getElementById("plat").innerHTML = icone(it.d) + '<span>' + it.t + '</span>'; }
-function lireJeu() { var j = T().jeu; if (j.type === "histoire" && G.type === "histoire" && !G.fini) { var g = G; parler(j.q, function () { if (G === g) parler(phraseHist(j.items[G.i])); }); } else if (j.type === "portes" && G.type === "portes" && !G.fini) { var g3 = G; parler(j.q, function () { if (G === g3) parler(j.items[G.i].t); }); } else parler(j.q); }
+function lireJeu() { var j = T().jeu; if (j.type === "histoire" && G.type === "histoire" && !G.fini) { var g = G; parler(j.q, function () { if (G === g) parler(phraseHist(j.items[G.i])); }); } else if ((j.type === "portes" || j.type === "allumer") && G.type === j.type && !G.fini) { var g3 = G; parler(j.q, function () { if (G === g3) parler(j.items[G.i].t); }); } else parler(j.q); }
 function jeuFini() { G.fini = true; verdict(1, T().jeu.bravo); }
 function vfMontre() { var it = T().jeu.items[G.i]; document.getElementById("phrase").textContent = "« " + it.t + " »"; }
 function cacheTour() {
@@ -619,10 +664,15 @@ function jeuAction(a) {
   if (/^hc/.test(a)) {
     var ih = j.items[G.i]; if (G.fini) return;
     if (+a.slice(2) === ih.r) {
-      G.i++; document.getElementById("lampes").innerHTML = j.vue === "pont" ? pontSvg(G.i, j.items.length) : lampes(G.i, j.items.length);
+      G.i++; document.getElementById("lampes").innerHTML = histVue(j, G.i);
       if (G.i >= j.items.length) jeuFini();
       else { r.style.color = "#1d6b45"; r.textContent = j.oui || "Oui ! C'est la vérité."; var gh = G; parler(r.textContent, function () { if (G === gh) { r.textContent = ""; histMontre(); parler(phraseHist(j.items[G.i])); } }); }
     } else verdict(0, j.rate);
+    return;
+  }
+  if (a === "allume") {
+    if (G.fini || G.i >= j.items.length) return; G.i++; document.getElementById("allu").innerHTML = allumeSvg(j.vue, G.i, j.items.length);
+    if (G.i >= j.items.length) jeuFini(); else { alluMontre(); r.style.color = "#1d6b45"; r.textContent = j.oui; var ga = G; parler(j.oui, function () { if (G === ga) { r.textContent = ""; parler(j.items[G.i].t); } }); }
     return;
   }
   if (a === "souffle") {

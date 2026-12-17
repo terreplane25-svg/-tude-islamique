@@ -324,5 +324,203 @@ var CORAN={
 "ar": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلۡإِيمَٰنَ مِن قَبۡلِهِمۡ يُحِبُّونَ مَنۡ هَاجَرَ إِلَيۡهِمۡ وَلَا يَجِدُونَ فِي صُدُورِهِمۡ حَاجَةٗ مِّمَّآ أُوتُواْ وَيُؤۡثِرُونَ عَلَىٰٓ أَنفُسِهِمۡ وَلَوۡ كَانَ بِهِمۡ خَصَاصَةٞۚ وَمَن يُوقَ شُحَّ نَفۡسِهِۦ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
 "fr": "Il [appartient également] à ceux qui, avant eux, se sont installés dans le pays[1] et dans la foi, qui aiment ceux qui émigrent vers eux, et ne ressentent dans leurs cœurs aucune envie pour ce que [ces immigrés] ont reçu, et qui [les] préfèrent à eux-mêmes, même s’il y a pénurie chez eux. Quiconque se prémunit contre sa propre avarice, ceux-là sont ceux qui réussissent.",
 "notes": "[1] Dans le pays: en terre d’Islam. Il s’agit ici de Médine."
+},
+"7:31": {
+"n": 985,
+"ar": "۞ يَٰبَنِيٓ ءَادَمَ خُذُواْ زِينَتَكُمۡ عِندَ كُلِّ مَسۡجِدٖ وَكُلُواْ وَٱشۡرَبُواْ وَلَا تُسۡرِفُوٓاْۚ إِنَّهُۥ لَا يُحِبُّ ٱلۡمُسۡرِفِينَ",
+"fr": "Ô enfants d’Adam ! Portez votre parure (vos habits) dans chaque lieu de prière ! Et mangez et buvez; et ne commettez pas d’excès, car Il [Allah] n’aime pas ceux qui commettent des excès[1].",
+"notes": "[1] Des excès: L’Islam combat tout excès en matière de nourriture et de boisson, de nature à exposer l’individu à toutes sortes de maladies. La médecine préventive actuelle ne fait que confirmer les enseignements de l’Islam, soucieux de préserver la santé de l’homme."
+},
+"78:9": {
+"n": 5681,
+"ar": "وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتٗا",
+"fr": "et désigné votre sommeil pour votre repos,",
+"notes": ""
+},
+"13:28": {
+"n": 1735,
+"ar": "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+"fr": "ceux qui ont cru, et dont les cœurs se tranquillisent à l’évocation d’Allah.\" N’est ce point par l’évocation d’Allah que se tranquillisent les cœurs ?",
+"notes": ""
+},
+"6:38": {
+"n": 827,
+"ar": "وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ وَلَا طَٰٓئِرٖ يَطِيرُ بِجَنَاحَيۡهِ إِلَّآ أُمَمٌ أَمۡثَالُكُمۚ مَّا فَرَّطۡنَا فِي ٱلۡكِتَٰبِ مِن شَيۡءٖۚ ثُمَّ إِلَىٰ رَبِّهِمۡ يُحۡشَرُونَ",
+"fr": "Nulle bête ne marche sur terre, nul oiseau volant de ses ailes, qui ne soit comme vous en communauté. Nous n’avons rien omis d’écrire dans le Livre. Puis, c’est vers leur Seigneur qu’ils seront rassemblés.",
+"notes": ""
+},
+"20:114": {
+"n": 2462,
+"ar": "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا",
+"fr": "Que soit exalté Allah, le Vrai Souverain ! Ne te hâte pas [de réciter] le Coran avant que ne te soit achevée sa révélation[1]. Et dis: “Mon Seigneur! Accroît mon savoir ! ”",
+"notes": "[1] Conseil au Prophète de ne pas se presser quand l’Ange Gabriel lui apporte des révélations, mais de l’écouter attentivement jusqu’à la fin."
+},
+"103:1": {
+"n": 6177,
+"ar": "وَٱلۡعَصۡرِ",
+"fr": "Par le Temps !",
+"notes": ""
+},
+"103:2": {
+"n": 6178,
+"ar": "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+"fr": "L’homme est certes, en perdition,",
+"notes": ""
+},
+"103:3": {
+"n": 6179,
+"ar": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+"fr": "sauf ceux qui croient et accomplissent les bonnes œuvres, s’enjoignent mutuellement la vérité et s’enjoignent mutuellement l’endurance.",
+"notes": ""
+},
+"28:77": {
+"n": 3329,
+"ar": "وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ",
+"fr": "Et recherche à travers ce qu’Allah t’a donné, la Demeure dernière. Et n’oublie pas ta part[1] en cette vie. Et sois bienfaisant comme Allah a été bienfaisant envers toi. Et ne recherche pas la corruption sur Terre. Car Allah n’aime point les corrupteurs.\"",
+"notes": "[1] N’oublie pas ta part...: verset souvent cité en Islam pour inviter le croyant à ne pas déserter ses intérêts matériels au profit d’une piété exagérée."
+},
+"93:1": {
+"n": 6080,
+"ar": "وَٱلضُّحَىٰ",
+"fr": "Par le Jour Montant !",
+"notes": ""
+},
+"93:2": {
+"n": 6081,
+"ar": "وَٱلَّيۡلِ إِذَا سَجَىٰ",
+"fr": "Et par la nuit quand elle couvre tout !",
+"notes": ""
+},
+"93:3": {
+"n": 6082,
+"ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+"fr": "Ton Seigneur ne t’a ni abandonné, ni détesté.",
+"notes": ""
+},
+"93:4": {
+"n": 6083,
+"ar": "وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ",
+"fr": "La vie dernière t’est, certes, meilleure que la vie présente.",
+"notes": ""
+},
+"93:5": {
+"n": 6084,
+"ar": "وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ",
+"fr": "Ton Seigneur t’accordera certes [Ses faveurs], et alors tu seras satisfait.",
+"notes": ""
+},
+"93:6": {
+"n": 6085,
+"ar": "أَلَمۡ يَجِدۡكَ يَتِيمٗا فَـَٔاوَىٰ",
+"fr": "Ne t’a-t-Il pas trouvé orphelin ? Alors Il t’a accueilli !",
+"notes": ""
+},
+"93:7": {
+"n": 6086,
+"ar": "وَوَجَدَكَ ضَآلّٗا فَهَدَىٰ",
+"fr": "Ne t’a-t-Il pas trouvé égaré ? Alors Il t’a guidé.",
+"notes": ""
+},
+"93:8": {
+"n": 6087,
+"ar": "وَوَجَدَكَ عَآئِلٗا فَأَغۡنَىٰ",
+"fr": "Ne t’a-t-Il pas trouvé pauvre ? Alors Il t’a enrichi.",
+"notes": ""
+},
+"93:9": {
+"n": 6088,
+"ar": "فَأَمَّا ٱلۡيَتِيمَ فَلَا تَقۡهَرۡ",
+"fr": "Quant à l’orphelin, donc, ne le maltraite pas.",
+"notes": ""
+},
+"93:10": {
+"n": 6089,
+"ar": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنۡهَرۡ",
+"fr": "Quant au demandeur[1], ne le repousse pas.",
+"notes": "[1] Au demandeur: de la connaissance ou de l’aide, n’importe quelle aide."
+},
+"93:11": {
+"n": 6090,
+"ar": "وَأَمَّا بِنِعۡمَةِ رَبِّكَ فَحَدِّثۡ",
+"fr": "Et quant au bienfait de ton Seigneur, proclame-le.",
+"notes": ""
+},
+"74:1": {
+"n": 5496,
+"ar": "يَٰٓأَيُّهَا ٱلۡمُدَّثِّرُ",
+"fr": "Ô, toi (Mohammed) ! Le revêtu d’un manteau !",
+"notes": ""
+},
+"74:2": {
+"n": 5497,
+"ar": "قُمۡ فَأَنذِرۡ",
+"fr": "Lève-toi et avertis.",
+"notes": ""
+},
+"74:3": {
+"n": 5498,
+"ar": "وَرَبَّكَ فَكَبِّرۡ",
+"fr": "Et de ton Seigneur, célèbre la grandeur.",
+"notes": ""
+},
+"74:4": {
+"n": 5499,
+"ar": "وَثِيَابَكَ فَطَهِّرۡ",
+"fr": "Et tes vêtements, purifie-les.",
+"notes": ""
+},
+"74:5": {
+"n": 5500,
+"ar": "وَٱلرُّجۡزَ فَٱهۡجُرۡ",
+"fr": "Et de tout péché, écarte-toi[1].",
+"notes": "[1] De tout péché: (autre sens) fuis les idoles."
+},
+"9:40": {
+"n": 1275,
+"ar": "إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودٖ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+"fr": "Si vous ne lui portez pas secours... Allah l’a déjà secouru, lorsque ceux qui avaient mécru l’avaient banni, deuxième de deux. Quand ils étaient dans la grotte et qu’il disait à son compagnon : “Ne t’afflige pas, car Allah est avec nous.” Allah fit alors descendre sur lui Sa sérénité (As-Sakînah) et le soutint de soldats (Anges) que vous ne voyiez pas, et Il abaissa ainsi la parole des mécréants, tandis que la parole d’Allah eut le dessus. Et Allah est Puissant et Sage[1].",
+"notes": "[1] Si vous ne lui portez pas secours(ô Muḥammad) ﷺ. Deuxième de deux: le Prophète s’était réfugié dans la grotte de Ṯawr avec Abū Bakr, lors de l’émigration de Médine."
+},
+"12:90": {
+"n": 1686,
+"ar": "قَالُوٓاْ أَءِنَّكَ لَأَنتَ يُوسُفُۖ قَالَ أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِيۖ قَدۡ مَنَّ ٱللَّهُ عَلَيۡنَآۖ إِنَّهُۥ مَن يَتَّقِ وَيَصۡبِرۡ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجۡرَ ٱلۡمُحۡسِنِينَ",
+"fr": "- Ils dirent : “Est-ce que tu es... Certes, tu es Joseph! ” - Il dit: “Je suis Joseph, et voici mon frère. Certes, Allah nous a favorisés. Quiconque craint et patiente… Alors très certainement, Allah ne fait pas perdre la récompense des bienfaisants.”",
+"notes": ""
+},
+"12:91": {
+"n": 1687,
+"ar": "قَالُواْ تَٱللَّهِ لَقَدۡ ءَاثَرَكَ ٱللَّهُ عَلَيۡنَا وَإِن كُنَّا لَخَٰطِـِٔينَ",
+"fr": "- Ils dirent : \"Par Allah ! Vraiment Allah t’a préféré à nous et nous avons été fautifs.\"",
+"notes": ""
+},
+"12:92": {
+"n": 1688,
+"ar": "قَالَ لَا تَثۡرِيبَ عَلَيۡكُمُ ٱلۡيَوۡمَۖ يَغۡفِرُ ٱللَّهُ لَكُمۡۖ وَهُوَ أَرۡحَمُ ٱلرَّٰحِمِينَ",
+"fr": "- Il dit : “Pas de récrimination contre vous aujourd’hui ! Qu’Allah vous pardonne. C’est Lui Le plus Miséricordieux des Miséricordieux.",
+"notes": ""
+},
+"41:34": {
+"n": 4252,
+"ar": "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+"fr": "La bonne action et la mauvaise ne sont pas pareilles. Repousse (le mal) par ce qui est meilleur; et voilà que celui avec qui tu avais une animosité devient tel un ami chaleureux.",
+"notes": ""
+},
+"33:21": {
+"n": 3554,
+"ar": "لَّقَدۡ كَانَ لَكُمۡ فِي رَسُولِ ٱللَّهِ أُسۡوَةٌ حَسَنَةٞ لِّمَن كَانَ يَرۡجُواْ ٱللَّهَ وَٱلۡيَوۡمَ ٱلۡأٓخِرَ وَذَكَرَ ٱللَّهَ كَثِيرٗا",
+"fr": "En effet, vous avez dans le Messager d’Allah un excellent modèle [à suivre], pour quiconque espère en Allah et au Jour Dernier et évoque Allah fréquemment.",
+"notes": ""
+},
+"21:107": {
+"n": 2590,
+"ar": "وَمَآ أَرۡسَلۡنَٰكَ إِلَّا رَحۡمَةٗ لِّلۡعَٰلَمِينَ",
+"fr": "Et Nous ne t’avons envoyé qu’en miséricorde pour l’Univers[1].",
+"notes": "[1] Tout ce qu’Allah nous attribue relève de Sa miséricorde pour nous. Et Il nous a envoyé le Prophète Muḥammad ﷺ comme représentant de cette miséricorde."
+},
+"9:122": {
+"n": 1357,
+"ar": "۞ وَمَا كَانَ ٱلۡمُؤۡمِنُونَ لِيَنفِرُواْ كَآفَّةٗۚ فَلَوۡلَا نَفَرَ مِن كُلِّ فِرۡقَةٖ مِّنۡهُمۡ طَآئِفَةٞ لِّيَتَفَقَّهُواْ فِي ٱلدِّينِ وَلِيُنذِرُواْ قَوۡمَهُمۡ إِذَا رَجَعُوٓاْ إِلَيۡهِمۡ لَعَلَّهُمۡ يَحۡذَرُونَ",
+"fr": "Les croyants n’ont pas à quitter tous leurs foyers. Pourquoi de chaque clan quelques hommes ne viendraient-il pas s’instruire dans la religion, pour pouvoir à leur retour, avertir leur peuple afin qu’ils soient sur leur garde[1].",
+"notes": "[1] Après la guerre de Tabūk - et suite à la révélation des versets précédents - tous les Musulmans voulaient accompagner le Prophète au combat."
 }
 };
