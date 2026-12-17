@@ -282,5 +282,47 @@ var CORAN={
 "ar": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٖ",
 "fr": "Et tu es certes, d’une moralité éminente.",
 "notes": ""
+},
+"17:23": {
+"n": 2052,
+"ar": "۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
+"fr": "Et ton Seigneur a décrété : “N’adorez que Lui ! Et (marquez) de la bonté envers les père et mère: si l’un d’eux ou tous deux doivent atteindre la vieillesse auprès de toi, alors ne leur dis point : “Fi ! ” Et ne les brusque pas, mais adresse-leur des paroles affectueuses.",
+"notes": ""
+},
+"17:24": {
+"n": 2053,
+"ar": "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+"fr": "Et par miséricorde, abaisse pour eux l’aile de l’humilité et dis : “Seigneur ! Fais-leur, à tous deux, miséricorde comme ils m’ont élevé tout petit !”",
+"notes": ""
+},
+"31:14": {
+"n": 3483,
+"ar": "وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ حَمَلَتۡهُ أُمُّهُۥ وَهۡنًا عَلَىٰ وَهۡنٖ وَفِصَٰلُهُۥ فِي عَامَيۡنِ أَنِ ٱشۡكُرۡ لِي وَلِوَٰلِدَيۡكَ إِلَيَّ ٱلۡمَصِيرُ",
+"fr": "Nous avons commandé à l’homme [la bienfaisance envers] ses père et mère ; sa mère l’a porté [subissant pour lui] peine sur peine : son sevrage a lieu à deux ans.\" Sois reconnaissant envers Moi ainsi qu’envers tes parents. Vers Moi est la destination.",
+"notes": ""
+},
+"49:10": {
+"n": 4622,
+"ar": "إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ",
+"fr": "Les croyants ne sont que des frères. Etablissez la concorde entre vos frères, et craignez Allah, afin qu’on vous fasse miséricorde.",
+"notes": ""
+},
+"4:36": {
+"n": 529,
+"ar": "۞ وَٱعۡبُدُواْ ٱللَّهَ وَلَا تُشۡرِكُواْ بِهِۦ شَيۡـٔٗاۖ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخۡتَالٗا فَخُورًا",
+"fr": "Adorez Allah et ne Lui donnez aucun associé. Agissez avec bonté envers (vos) père et mère, les proches, les orphelins, les pauvres, le proche voisin[1], le voisin lointain, le collègue et le voyageur, et les esclaves en votre possession, car Allah n’aime pas, en vérité, le présomptueux, l’arrogant,",
+"notes": "[1] Le proche voisin: par la parenté, le voisinage ou la religion. Collègue: compagnon de voyage, collègue au travail, ou épouse."
+},
+"4:86": {
+"n": 579,
+"ar": "وَإِذَا حُيِّيتُم بِتَحِيَّةٖ فَحَيُّواْ بِأَحۡسَنَ مِنۡهَآ أَوۡ رُدُّوهَآۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا",
+"fr": "Et si on vous fait une salutation, alors rendez-la d’une façon meilleure; ou bien rendez-la (simplement[1]). Certes, Allah tient compte de tout.",
+"notes": "[1] Avant l’Islam, les arabes se saluaient de différentes manières en usant de formules diverses. L’Islam recommande la formule de salutation: «Assalāmu ˒alaykum». (Que la paix soit sur vous) et ce, que l’on s’adresse à une seule personne ou à plusieurs. En guise de réponse on dit: «Wa˒alaykumus-salām wa raḥmatul-lāhi wa barakātuhu». (Que la paix soit sur vous ainsi que la miséricorde d’Allah et Ses bénédictions)."
+},
+"59:9": {
+"n": 5135,
+"ar": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلۡإِيمَٰنَ مِن قَبۡلِهِمۡ يُحِبُّونَ مَنۡ هَاجَرَ إِلَيۡهِمۡ وَلَا يَجِدُونَ فِي صُدُورِهِمۡ حَاجَةٗ مِّمَّآ أُوتُواْ وَيُؤۡثِرُونَ عَلَىٰٓ أَنفُسِهِمۡ وَلَوۡ كَانَ بِهِمۡ خَصَاصَةٞۚ وَمَن يُوقَ شُحَّ نَفۡسِهِۦ فَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+"fr": "Il [appartient également] à ceux qui, avant eux, se sont installés dans le pays[1] et dans la foi, qui aiment ceux qui émigrent vers eux, et ne ressentent dans leurs cœurs aucune envie pour ce que [ces immigrés] ont reçu, et qui [les] préfèrent à eux-mêmes, même s’il y a pénurie chez eux. Quiconque se prémunit contre sa propre avarice, ceux-là sont ceux qui réussissent.",
+"notes": "[1] Dans le pays: en terre d’Islam. Il s’agit ici de Médine."
 }
 };

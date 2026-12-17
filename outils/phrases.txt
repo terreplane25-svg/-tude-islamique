@@ -2,12 +2,15 @@ v1txi3ogz	Qui part à l'aventure aujourd'hui ?
 v1ydis8n1w	Bonjour Graine de star ! Choisis un thème dans le jardin des signes.
 v18q5e7c22	Bonjour Graine de star ! Choisis un thème dans la maison aux cinq piliers.
 vqaxof424	Bonjour Graine de star ! Choisis un thème dans la montagne du bon caractère.
+v1gl41sg1w	Bonjour Graine de star ! Choisis un thème dans le village des cœurs.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
 v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
+v1qpwmlw1r	Bonjour L'Artiste ! Choisis un thème dans le village des cœurs.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
 v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
+v3etudy1v	Bonjour Le Tempétueux ! Choisis un thème dans le village des cœurs.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -424,6 +427,155 @@ vjwkr1h1t	Presque ! Les meilleurs ont le meilleur caractère. Essaie encore.
 v139rmit1g	Oui ! Aïcha a dit : son caractère, c'était le Coran.
 vj6vs6t1z	Presque ! Aïcha a dit : son caractère, c'était le Coran. Essaie encore.
 v2yzyc21b	Bravo ! Tu as trouvé toutes les bonnes actions.
+vd716pf3k	Mes parents. Nos parents prennent soin de nous depuis que nous sommes tout petits. Allah nous demande d'être très bons avec eux.
+vkvtbzx3u	Allah nous demande d'être bons avec nos parents. On ne leur dit pas « Ouf ! », on ne les brusque pas, et on leur parle avec des mots doux.
+v15wjecc3h	On est doux avec eux, et on demande à Allah : « Seigneur, fais-leur miséricorde, comme ils m'ont élevé quand j'étais petit. »
+v1eshztu3w	Une maman se donne beaucoup de peine pour porter et nourrir son bébé. Allah nous demande de Le remercier, et de remercier aussi nos parents.
+vl7shix75	Ta mère, ta mère, ta mère. Un homme a demandé au Prophète, paix et bénédiction sur lui : « Qui mérite le plus que je sois bon avec lui ? » Il a répondu : « Ta mère. » « Et ensuite ? » « Ta mère. » « Et ensuite ? » « Ta mère. » « Et ensuite ? » « Ton père. »
+vgxx4ve86	L'âne et le turban. En voyage, Ibn Umar a rencontré un homme du désert. Il lui a donné son âne et son turban. Les gens se sont étonnés. Il a expliqué : le père de cet homme était un ami de son père, Umar. Et le Prophète a dit que la plus belle bonté, c'est d'être bon avec les amis de son père.
+v187ox644p	L'invocation de l'enfant. Sa'id ibn al-Musayyib disait que l'invocation d'un enfant élève son parent, même après sa mort. En le disant, il levait les mains vers le ciel.
+v180nkus7z	Uways et sa mère. Le Prophète avait annoncé qu'un homme du Yémen, appelé Uways, viendrait un jour. Il était très bon avec sa mère. Le Prophète a dit à Umar : « Si tu le rencontres, demande-lui de prier Allah pour toi. » Des années plus tard, Umar l'a rencontré, et Uways a prié pour lui.
+vwzmfd673	Petit portrait : Uways al-Qarani. Uways al-Qarani vivait au Yémen avec sa mère, et il prenait très bien soin d'elle. Le Prophète a dit qu'il serait parmi les meilleurs de ceux qui viendraient après les compagnons, et il a parlé de sa bonté envers sa mère.
+v1kasgrn1w	Est-ce que ça fait plaisir à tes parents ? Allume la bonne lanterne.
+v1k7necl1z	Qui le Prophète a-t-il cité trois fois ? La mère ? Le voisin ? Le roi ?
+vdrqsp329	Que demande-t-on à Allah pour nos parents ? Sa miséricorde ? Des bonbons ? Rien ?
+vetfpbs21	Uways était connu pour… sa bonté envers sa mère ? sa force ? ses jouets ?
+v1511uba25	À moi de jouer ! Je rends un service à mes parents, sans qu'on me le demande.
+v1vaq1jb4h	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Rends un service à tes parents sans qu'on te le demande, puis dis-leur une phrase douce.
+vmygvpm1h	Oui ! Il a dit trois fois : ta mère, puis : ton père.
+vbfyrdm20	Presque ! Il a dit trois fois : ta mère, puis : ton père. Essaie encore.
+v1n9wyyv1b	Oui ! On dit : Seigneur, fais-leur miséricorde.
+v1igg1vb1u	Presque ! On dit : Seigneur, fais-leur miséricorde. Essaie encore.
+v1h29kym14	Oui ! Uways était très bon avec sa mère.
+v1nrh8i61n	Presque ! Uways était très bon avec sa mère. Essaie encore.
+v1be04v718	Bravo ! Tu sais faire plaisir à tes parents.
+v9fhqwq17	Je mets la table, sans qu'on me le demande.
+v1uumahy1c	Je claque la porte quand je ne suis pas content.
+vpmxp5yp	Je fais un câlin à Maman.
+v1yrliuk1h	Je dis « Ouf ! » quand Papa me demande quelque chose.
+vx4pyjyv	Je prie Allah pour mes parents.
+v3ulvejm	Oui, ça fait plaisir !
+v1bo8aibp	Oui, ça fait de la peine.
+vtyz2ta32	Se réconcilier. Une dispute, c'est comme un pont cassé entre deux amis. Faire la paix, c'est réparer le pont !
+v10slzij2i	Les croyants sont des frères. Quand deux frères se disputent, on les aide à faire la paix.
+vo2x9hf4n	Comme pour soi. Le Prophète, paix et bénédiction sur lui, a dit : aucun de vous n'a vraiment la foi, tant qu'il ne veut pas pour son frère ce qu'il veut pour lui-même.
+vssh8hx51	Mieux que le jeûne. Le Prophète a demandé : « Voulez-vous que je vous dise ce qui est meilleur que le jeûne, la prière et l'aumône ? » Il a répondu : « C'est réconcilier les gens. »
+vfsgb8w5e	Demander pardon en premier. Abu Bakr s'était disputé avec Umar. C'est lui qui est allé demander pardon en premier. Ensuite, Umar aussi a regretté, et il est parti le chercher pour faire la paix.
+vkve1hr6h	Ce qui vaut mieux. Sa'id ibn al-Musayyib a demandé : « Voulez-vous que je vous dise ce qui vaut mieux que beaucoup de prières et d'aumônes ? » Il a répondu : « Réconcilier les gens. Et attention à la haine : elle abîme la religion. »
+v12t919a6y	Petit portrait : Sa'id ibn al-Musayyib. Sa'id ibn al-Musayyib a vécu après les compagnons. C'était un grand savant. Il enseignait que faire la paix entre les gens est une très belle action, et que l'enfant qui prie pour ses parents leur fait du bien.
+v1kzcc5k1f	Répare le pont : choisis les mots qui font la paix.
+v1jx0asf1o	Les croyants sont… des frères ? des ennemis ? des inconnus ?
+vljs2ok2n	Qu'est-ce qui vaut mieux que beaucoup d'aumônes ? Réconcilier les gens ? Se disputer ? Bouder ?
+v1b5q29z21	Après une dispute, je… fais la paix ? boude toute la semaine ? me venge ?
+v47l9ve1u	À moi de jouer ! Après une dispute, je fais la paix avant le soir.
+v1lonhrn3v	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Si tu t'es disputé aujourd'hui, fais la paix avant d'aller dormir.
+v5omjz4z	Oui ! Les croyants sont des frères.
+vinkqk01i	Presque ! Les croyants sont des frères. Essaie encore.
+vsvajbe1p	Oui ! Réconcilier les gens vaut mieux que beaucoup d'aumônes.
+vh8x9ay28	Presque ! Réconcilier les gens vaut mieux que beaucoup d'aumônes. Essaie encore.
+v1wsl9gm15	Oui ! Après une dispute, je fais la paix.
+v10izkmu1o	Presque ! Après une dispute, je fais la paix. Essaie encore.
+vqhqrwq1m	Bravo ! Le pont est réparé. Les amis peuvent se retrouver.
+v1td4ndh18	Ce mot ne répare pas le pont. Essaie encore.
+v1sgtfc1q	Oui ! Une planche de plus.
+vk1vq652w	Tu t'es disputé avec ta sœur. Pardon, je ne voulais pas te faire de peine. Ou bien : C'est de ta faute !
+vzs6bkj2n	Ton ami est fâché contre toi. Je ne te parle plus ! Ou bien : On fait la paix ? Je t'aime bien.
+v7p0pot2r	Deux amis se disputent devant toi. Je les aide à faire la paix. Ou bien : Je crie plus fort qu'eux.
+v1ica2ri3b	Mes voisins. Les voisins habitent tout près de nous. Allah et Son Prophète nous demandent d'être très gentils avec eux.
+v1hylf924l	Allah nous demande d'être bons avec nos parents, notre famille, les pauvres, et aussi avec nos voisins : ceux qui habitent tout près, et ceux qui habitent plus loin.
+vv9f70b6c	Gabriel et le voisin. Le Prophète, paix et bénédiction sur lui, a dit que l'ange Gabriel lui a tellement recommandé d'être bon avec le voisin, qu'il a pensé que le voisin allait recevoir une part de l'héritage, comme la famille.
+v149xtau6c	Le voisin d'Abdullah. Abdullah ibn Amr avait fait préparer de la viande pour sa famille. En rentrant, il a demandé deux fois : « Avez-vous donné une part à notre voisin juif ? » Car il avait entendu le Prophète parler du voisin.
+v1t8aig34s	Mujahid raconte. Cette histoire, c'est Mujahid qui l'a vue et racontée. Grâce à lui, on sait qu'Abdullah prenait soin de son voisin, même s'il n'avait pas la même religion.
+v1y5i7o24h	Petit portrait : Mujahid. Mujahid a vécu après les compagnons. Il a appris auprès d'eux, et il a raconté ce qu'il avait vu, pour que les autres apprennent aussi.
+vvp6i8cz	Porte chaque plat à la bonne porte.
+v1g7r6k42j	Qui a beaucoup recommandé le voisin au Prophète ? L'ange Gabriel ? Un marchand ? Personne ?
+v2x85cl3g	Qu'a demandé Abdullah en rentrant ? Si on avait donné une part au voisin ? Où était son jouet ? Ce qu'il y avait à la télé ?
+vhcw3w726	Un bon voisin… partage et aide ? fait du bruit la nuit ? se moque des autres ?
+v11ggel927	À moi de jouer ! Je dis bonjour à mes voisins, et je ne fais pas trop de bruit.
+v1hnwolw42	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Offrez quelque chose à un voisin : un gâteau, un dessin, ou un petit mot.
+vgamgsvr	Oui ! C'est l'ange Gabriel.
+v1k3mb5r1a	Presque ! C'est l'ange Gabriel. Essaie encore.
+vzzxcyg1k	Oui ! Il a demandé si on avait donné une part au voisin.
+v94ngg823	Presque ! Il a demandé si on avait donné une part au voisin. Essaie encore.
+v1bmx9s910	Oui ! Un bon voisin partage et aide.
+vl9i8c91j	Presque ! Un bon voisin partage et aide. Essaie encore.
+vwyezk518	Bravo ! Tous les voisins ont reçu leur plat.
+v16qfmv41i	Ce n'est pas la bonne maison. Regarde bien la couleur.
+vgwwrocu	Merci ! Le voisin est content.
+vy7s807x	Porte la soupe à la maison bleue.
+v1cl0u29z	Porte les dattes à la maison jaune.
+vcbg6rcw	Porte le pain à la maison rouge.
+vnicv5y3e	Petits et grands. Le Prophète était tendre avec les petits, et il respectait les grands. Il jouait même avec les enfants !
+vfx8gen21	On est doux et humble avec ceux qui nous ont élevés, et on prie pour eux.
+v8kua1u7z	Un bisou pour al-Hasan. Le Prophète, paix et bénédiction sur lui, a fait un bisou à son petit-fils, al-Hasan. Un homme a dit : « J'ai dix enfants, et je n'en ai jamais embrassé un seul. » Le Prophète a dit : « Celui qui n'est pas tendre avec les autres, on ne sera pas tendre avec lui. »
+v1rl969q45	Les petits et les grands. Le Prophète a dit : il n'est pas des nôtres, celui qui n'est pas tendre avec nos petits, et qui ne respecte pas nos grands.
+v33163545	Abu Umayr et son oiseau. Le Prophète parlait avec les enfants. Il demandait au petit frère d'Anas : « Ô Abu Umayr, qu'est devenu ton petit oiseau ? »
+v1xn6xcw3o	Anas salue les enfants. Un jour, Anas est passé devant des enfants, et il les a salués. Il a dit : « Le Prophète faisait comme ça. »
+v1j23hw646	Petit portrait : Anas ibn Malik. Anas ibn Malik avait vu le Prophète saluer les enfants. Alors lui aussi saluait les enfants, pour suivre son exemple.
+v13981bd1d	Où se cache le petit oiseau ? Choisis un buisson.
+v1ib471p31	Avec qui le Prophète parlait-il et jouait-il ? Avec les enfants ? Avec personne ? Seulement avec les grands ?
+v177pd9m2o	Comment se comporte-t-on avec les grands ? On les respecte ? On se moque d'eux ? On les ignore ?
+vauebyr1x	Comment s'appelait le petit frère d'Anas ? Abu Umayr ? Bilal ? Umar ?
+v1m4nhgw21	À moi de jouer ! Je suis doux avec les petits, et je respecte les grands.
+vqg1sjv3v	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Demande à un grand-parent ou à un aîné de te raconter son enfance.
+vju4noc1h	Oui ! Le Prophète parlait et jouait avec les enfants.
+vewkqmk20	Presque ! Le Prophète parlait et jouait avec les enfants. Essaie encore.
+vynih2kt	Oui ! On respecte les grands.
+vfke1to1c	Presque ! On respecte les grands. Essaie encore.
+v9xflig1n	Oui ! Il s'appelait Abu Umayr, et il avait un petit oiseau.
+vv5br7c26	Presque ! Il s'appelait Abu Umayr, et il avait un petit oiseau. Essaie encore.
+v1vk4ogz11	Bravo ! Tu as trouvé le petit oiseau.
+v1ln4dhlp	Pas ici. Cherche encore !
+v1ypcfzd1a	Encore une fois : où est l'oiseau maintenant ?
+v1k9j8w33p	Le salam. « As-salamu alaykum » veut dire : que la paix soit sur vous. C'est la salutation des musulmans. Elle fait grandir l'amour !
+vmn2u6v2k	Quand quelqu'un nous salue, on répond avec une salutation aussi belle, ou encore plus belle.
+v1g2plex7m	Répandez le salam. Le Prophète, paix et bénédiction sur lui, a dit : vous n'entrerez pas au Paradis tant que vous n'aurez pas la foi, et vous n'aurez pas la foi tant que vous ne vous aimerez pas. Voulez-vous savoir ce qui fait grandir l'amour ? Répandez le salam entre vous.
+vr19bl44i	Qui salue en premier ?. Le Prophète a dit : le plus jeune salue le plus âgé, celui qui marche salue celui qui est assis, et le petit groupe salue le grand groupe.
+v1afb1gg52	Au marché pour saluer. Le matin, Ibn Umar allait au marché. Il n'achetait rien et ne vendait rien. Il saluait tous ceux qu'il rencontrait : les marchands, les pauvres, tout le monde.
+v1gw1ybp5z	At-Tufayl s'étonne. At-Tufayl accompagnait Ibn Umar. Il lui a demandé : « Pourquoi aller au marché, si tu n'achètes rien ? » Ibn Umar a répondu : « Nous sortons seulement pour saluer les gens que nous rencontrons. »
+v15a7u6252	Petit portrait : Abdullah ibn Umar. Abdullah ibn Umar, le fils d'Umar, était un compagnon du Prophète. Il aimait tellement le salam qu'il allait au marché juste pour saluer les gens.
+v1uo6x0x15	Quelle est la bonne salutation ? Choisis.
+v12z95dw28	Que répond-on à « As-salamu alaykum » ? Wa alaykum as-salam ? Au revoir ? Rien ?
+vilynoa1r	Qui salue en premier ? Le plus jeune ? Le plus âgé ? Personne ?
+v1srffe82v	Pourquoi Ibn Umar allait-il au marché ? Pour saluer les gens ? Pour acheter des bonbons ? Pour courir ?
+vka254n2m	À moi de jouer ! Je dis « As-salamu alaykum » quand j'arrive, et je réponds toujours au salam.
+v11qrm2f46	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Demain matin, salue chaque personne de la famille avec « As-salamu alaykum ».
+v1dmlq0h12	Oui ! On répond : Wa alaykum as-salam.
+v1golk011l	Presque ! On répond : Wa alaykum as-salam. Essaie encore.
+v13mdoq12	Oui ! Le plus jeune salue le plus âgé.
+vvixvfe1l	Presque ! Le plus jeune salue le plus âgé. Essaie encore.
+v1276f5t1d	Oui ! Il y allait seulement pour saluer les gens.
+vojnctt1w	Presque ! Il y allait seulement pour saluer les gens. Essaie encore.
+v1lzp72fy	Bravo ! Tu sais répandre le salam.
+vxf6gzm1g	Hmm… est-ce la meilleure salutation ? Essaie encore.
+v4zbn0hx	Oui ! C'est une belle salutation.
+vm6svam31	Quelqu'un te dit : « As-salamu alaykum ». Je réponds : « Wa alaykum as-salam ». Ou bien : Je ne réponds rien.
+vvljtgy2i	Tu arrives à la maison. J'entre sans rien dire. Ou bien : Je dis : « As-salamu alaykum » !
+v13vu35u2v	Tu passes devant Grand-père, qui est assis. Je le salue en premier. Ou bien : J'attends qu'il me salue.
+vz3xzbu44	L'invité et le partage. Quand un invité arrive, on l'accueille bien, et on partage avec lui. Les gens de Médine étaient les champions de l'accueil !
+v54heh13e	Les gens de Médine aimaient ceux qui venaient chez eux. Ils leur donnaient même avant eux-mêmes, alors qu'ils avaient peu.
+v965r0b49	Bien accueillir l'invité. Le Prophète, paix et bénédiction sur lui, a dit : celui qui croit en Allah et au Jour dernier, qu'il accueille bien son invité.
+v186xvesaw	La lampe éteinte. Un homme pauvre est venu voir le Prophète. Un homme de Médine l'a invité chez lui, mais il n'y avait que le repas des enfants. Sa femme a fait dormir les enfants. Puis elle a éteint la lampe, en faisant semblant de la réparer. Dans le noir, l'invité a mangé, et eux ont fait semblant de manger. Le lendemain, le Prophète leur a dit qu'Allah s'était émerveillé de leur geste.
+v1litz6m7f	Sa'd partage. Quand Abd ar-Rahman est arrivé à Médine sans rien, le Prophète l'a fait frère de Sa'd. Sa'd lui a proposé de partager tous ses biens. Abd ar-Rahman l'a remercié, et il a demandé : « Où est le marché ? » Il est allé travailler, et il a vite gagné sa vie.
+v1bx18qt67	Petit portrait : Les Auxiliaires de Médine. Les Auxiliaires, ce sont les habitants de Médine qui ont accueilli les musulmans venus de La Mecque. Ils ont partagé leurs maisons et leurs biens. Allah parle d'eux dans le Coran.
+vhampv71n	Prépare le plateau de l'invité : touche chaque bonne chose.
+vut0kho2h	Qu'a fait la femme avec la lampe ? Elle l'a éteinte ? Elle l'a cassée ? Elle l'a vendue ?
+v1d4low127	Qu'a demandé Abd ar-Rahman ? Où est le marché ? Donne-moi tout ? Rien du tout ?
+v15m6o052k	Quand un invité arrive, je… l'accueille avec le sourire ? me cache ? lui demande de partir ?
+v13hea8k2f	À moi de jouer ! Quand un invité arrive, je lui dis bonjour, et je lui propose à boire.
+v10yvlgx3v	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Prépare un goûter pour quelqu'un de la famille, ou pour un invité.
+vwbg7eh1s	Oui ! Elle a éteint la lampe, pour que l'invité mange sans gêne.
+vlkrgax2b	Presque ! Elle a éteint la lampe, pour que l'invité mange sans gêne. Essaie encore.
+v1qavid91p	Oui ! Il a demandé où était le marché, pour aller travailler.
+vh95zh28	Presque ! Il a demandé où était le marché, pour aller travailler. Essaie encore.
+v14bhx1617	Oui ! J'accueille l'invité avec le sourire.
+vv5uvsa1q	Presque ! J'accueille l'invité avec le sourire. Essaie encore.
+v1o2fg3q1j	Bravo ! Le plateau est prêt. Bienvenue à notre invité !
+v1f4ar8gw	Pour notre invité : des dattes !
+v9t0se2u	Pour notre invité : de l'eau !
+v1oh0ie512	Pour notre invité : une soupe chaude !
+vta1fiet	Pour notre invité : du pain !
+v172gzngw	Pour notre invité : des fruits !
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !
