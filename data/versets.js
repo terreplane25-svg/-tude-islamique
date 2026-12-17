@@ -666,5 +666,65 @@ var CORAN={
 "ar": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
 "fr": "qu’il (le conseiller) soit un djinn, ou un être humain\".",
 "notes": ""
+},
+"2:1": {
+"n": 8,
+"ar": "الٓمٓ",
+"fr": "Alif, Lām, Mîm.[1]",
+"notes": "[1] Les sourates 2, 3, 7, 10, 11, 12, 13, 14, 15, 19, 20, 26, 27, 28, 29, 30, 31, 32, 36, 38, 40, 41, 42, 43, 44, 45, 46, 50 et 68 commencent non pas par des mots, mais par des lettres de l’alphabet, détachées en n’ayant pas de sens particulier. Le Prophète lui-même ne semble pas avoir précisé leur signification, d’où d’innombrables interprétations suggérées par les exégètes anciens et modernes. Laissons-les, alors telles quelles."
+},
+"40:1": {
+"n": 4134,
+"ar": "حمٓ",
+"fr": "Hâ, Mîm[1].",
+"notes": "[1] Ḥ’ā Mīm: deux lettres de l’alphabet. Cf. note à S. 2, v. 1."
+},
+"10:1": {
+"n": 1365,
+"ar": "الٓرۚ تِلۡكَ ءَايَٰتُ ٱلۡكِتَٰبِ ٱلۡحَكِيمِ",
+"fr": "Alif, Lâm, Râ[1]. Voici les versets du Livre plein de sagesse.",
+"notes": "[1] Alif Lām Rā: voir la note à S. 2, v. 1."
+},
+"38:1": {
+"n": 3971,
+"ar": "صٓۚ وَٱلۡقُرۡءَانِ ذِي ٱلذِّكۡرِ",
+"fr": "Ṣād. Par le Coran, au renom glorieux (Dhikr[1]) !",
+"notes": "[1] Ḏikr: signifie également: ce qu’on doit se rappeler pour suivre le chemin droit."
+},
+"20:1": {
+"n": 2349,
+"ar": "طه",
+"fr": "Ṭâ-Hâ.[1]",
+"notes": "[1] Cf. note S. 2, v. 1."
+},
+"50:1": {
+"n": 4631,
+"ar": "قٓۚ وَٱلۡقُرۡءَانِ ٱلۡمَجِيدِ",
+"fr": "Qâf.[1] Par le Coran glorieux !",
+"notes": "[1] Cf. note à S. 2, v. 1 pour l’initiale qāf."
+},
+"68:1": {
+"n": 5272,
+"ar": "نٓۚ وَٱلۡقَلَمِ وَمَا يَسۡطُرُونَ",
+"fr": "Noun[1]. Par la plume et ce qu’ils écrivent !",
+"notes": "[1] Nūn: cf. note à S. 2, v. 1."
+},
+"54:17": {
+"n": 4863,
+"ar": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+"fr": "En effet, Nous avons rendu le Coran facile pour la médiation[1]. Y a-t-il quelqu’un pour réfléchir?",
+"notes": "[1] La méditation: (autres sens) pour la récitation, ou la compréhension ou l’exhortation, ou pour l’apprendre par cœur."
+},
+"12:2": {
+"n": 1598,
+"ar": "إِنَّآ أَنزَلۡنَٰهُ قُرۡءَٰنًا عَرَبِيّٗا لَّعَلَّكُمۡ تَعۡقِلُونَ",
+"fr": "Nous l’avons fait descendre, un Coran en [langue] arabe, afin que vous raisonniez.",
+"notes": ""
+},
+"73:4": {
+"n": 5479,
+"ar": "أَوۡ زِدۡ عَلَيۡهِ وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا",
+"fr": "ou un peu plus. Et récite le Coran, lentement et clairement.",
+"notes": ""
 }
 };

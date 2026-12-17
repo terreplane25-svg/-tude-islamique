@@ -7,6 +7,7 @@ v10v97co1x	Bonjour Graine de star ! Choisis un thème dans une journée lumineus
 v1h1v5z61z	Bonjour Graine de star ! Choisis un thème dans sur les pas du prophète.
 vvxumei1v	Bonjour Graine de star ! Choisis un thème dans la prière pas à pas.
 v175j7l31k	Bonjour Graine de star ! Choisis un thème dans par cœur.
+v1ffqwea1u	Bonjour Graine de star ! Choisis un thème dans les lettres arabes.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
 v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
@@ -15,6 +16,7 @@ v19p8acc1s	Bonjour L'Artiste ! Choisis un thème dans une journée lumineuse.
 v1ld6axy1u	Bonjour L'Artiste ! Choisis un thème dans sur les pas du prophète.
 v182bnta1q	Bonjour L'Artiste ! Choisis un thème dans la prière pas à pas.
 v10lspab1f	Bonjour L'Artiste ! Choisis un thème dans par cœur.
+v19qdgo61p	Bonjour L'Artiste ! Choisis un thème dans les lettres arabes.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
 v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
@@ -23,6 +25,7 @@ v1pcfhz21w	Bonjour Le Tempétueux ! Choisis un thème dans une journée lumineus
 vm2bcuc1y	Bonjour Le Tempétueux ! Choisis un thème dans sur les pas du prophète.
 v13wyuuk1u	Bonjour Le Tempétueux ! Choisis un thème dans la prière pas à pas.
 v18bpd411j	Bonjour Le Tempétueux ! Choisis un thème dans par cœur.
+vyqqw3o1t	Bonjour Le Tempétueux ! Choisis un thème dans les lettres arabes.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -1120,6 +1123,274 @@ v1n6ijw51k	Presque ! Il a récité Al-Falaq et An-Nas. Essaie encore.
 vjnl7jar	Oui ! Al-Falaq a 5 versets.
 vsabwl21a	Presque ! Al-Falaq a 5 versets. Essaie encore.
 v1xrgskt1y	Bravo ! Al-Falaq est dans le bon ordre. Tu as fini le monde Par cœur !
+v1izo96h4c	Alif, Ba, Ta, Tha. Le Coran est écrit en arabe. En arabe, on lit de droite à gauche, dans l'autre sens que le français ! Voici les quatre premières lettres.
+v1ajlqfu59	Alif, Lam, Mim : la grande sourate Al-Baqara commence par des lettres ! Alif, c'est la première lettre que tu apprends aujourd'hui. Seul Allah sait vraiment ce que ces lettres veulent dire.
+vl3ultr35	Alif. Alif ne fait presque pas de son tout seul : il porte la voyelle. C'est un simple trait, tout droit, debout.
+v1u9xvjf2g	Ba. Ba se lit « b », comme dans « bateau ». Une petite barque, avec un point en dessous.
+vzr5eoo2e	Ta. Ta se lit « t », comme dans « tapis ». La même barque, avec deux points au-dessus.
+v1lwwwat4j	Tha. Tha est un « t » très doux : on met le bout de la langue entre les dents, comme le « th » de l'anglais « think ». La même barque, avec trois points au-dessus.
+v1hp2rt38h	Dix bonnes actions par lettre. Le Prophète, paix et bénédiction sur lui, a dit : celui qui lit une lettre du Livre d'Allah reçoit une bonne action, et chaque bonne action en vaut dix. Je ne dis pas que « Alif Lam Mim » est une seule lettre : Alif est une lettre, Lam est une lettre, et Mim est une lettre.
+vkezc3sa4	L'enfant qui écoutait les caravanes. Amr ibn Salama était un enfant. Sa famille vivait près d'une route où passaient les caravanes. Il apprenait par cœur les versets que récitaient les voyageurs. Quand sa tribu est devenue musulmane, le Prophète leur a dit : « Que celui qui connaît le plus de Coran guide la prière. » C'était Amr ! Il n'avait que six ou sept ans.
+v1c2yr2u5k	Petit portrait : Amr ibn Salama. Amr ibn Salama était un petit garçon qui aimait apprendre le Coran. À six ou sept ans, c'est lui qui guidait la prière de sa tribu, parce qu'il en connaissait le plus.
+vzgut2b13	Écoute bien, et trouve la bonne lettre.
+vqnt8fe2i	Dans quel sens lit-on l'arabe ? De droite à gauche ? De gauche à droite ? De haut en bas ?
+v153fzvl1h	Quelle lettre a un point en dessous ? Ba ? Ta ? Tha ?
+vwaoyw51b	Combien de points a la lettre Tha ? 3 ? 1 ? 2 ?
+v16viwgv24	À moi de jouer ! Je montre du doigt le sens de lecture : de droite à gauche.
+vwmzwsh44	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Dessine les lettres Ba, Ta et Tha avec tes parents, et compte leurs points.
+vkjv8q214	Oui ! On lit l'arabe de droite à gauche.
+vv7hzsq1n	Presque ! On lit l'arabe de droite à gauche. Essaie encore.
+v1klgb0vv	Oui ! Ba a un point en dessous.
+v111r7jz1e	Presque ! Ba a un point en dessous. Essaie encore.
+vp62mk7z	Oui ! Tha a trois points au-dessus.
+vjj0hmv1i	Presque ! Tha a trois points au-dessus. Essaie encore.
+vk7c7fw13	Bravo ! Tu connais Alif, Ba, Ta et Tha.
+vjf09z41y	Pas celle-ci. Regarde bien la forme et les points, puis essaie encore.
+v5xgqe2n	Trouve la lettre Alif !
+v1pciimgt	Oui ! Trouve la lettre Alif !
+vktcuajl	Trouve la lettre Ba !
+vubeyvdr	Oui ! Trouve la lettre Ba !
+vksz2j1l	Trouve la lettre Ta !
+vubywgvr	Oui ! Trouve la lettre Ta !
+v1b9zgatm	Trouve la lettre Tha !
+v6j9mfrs	Oui ! Trouve la lettre Tha !
+v1sjcw2u45	Les voyelles. Les lettres arabes ont des petits signes au-dessus ou en dessous : ce sont les voyelles. Elles disent si on lit « a », « i » ou « ou ».
+v1b2hzob2g	Allah a rendu le Coran facile à apprendre. Alors courage : toi aussi, tu vas y arriver !
+vb16tww2q	La fatha. Un petit trait au-dessus de la lettre : on ajoute le son « a ». On lit : a, ba, ta, tha.
+v5bg1052r	La kasra. Un petit trait en dessous de la lettre : on ajoute le son « i ». On lit : i, bi, ti, thi.
+v9wa1el2y	La damma. Une petite boucle au-dessus de la lettre : on ajoute le son « ou ». On lit : ou, bou, tou, thou.
+v1d2lt4l36	Deux lettres ensemble. Maintenant, on lit deux lettres à la suite, de droite à gauche. On lit : bata, taba, thaba.
+v87lqyk7e	Deux récompenses. Le Prophète, paix et bénédiction sur lui, a dit : celui qui récite le Coran facilement sera avec les anges nobles. Et celui qui a du mal, qui hésite en lisant, reçoit deux récompenses ! Alors, si c'est difficile pour toi, c'est encore plus de bien.
+v1ta8ifb5y	De la bouche du Prophète. Abdullah ibn Mas'ud a dit : j'ai appris plus de soixante-dix sourates directement de la bouche du Prophète. Il les a apprises en l'écoutant, une par une, comme toi tu apprends tes lettres.
+v1phs8cx14	Écoute bien, et trouve la bonne syllabe.
+vqa9lgm2i	Le petit trait au-dessus, c'est… la fatha : « a » ? la kasra : « i » ? la damma : « ou » ?
+v19ptz5e26	Le petit trait en dessous, c'est… la kasra : « i » ? la fatha : « a » ? rien ?
+vs6462x2o	Celui qui a du mal à lire le Coran reçoit… deux récompenses ? aucune récompense ? une punition ?
+v1gl5rff2c	À moi de jouer ! Quand c'est difficile, je n'abandonne pas : j'ai deux récompenses !
+v19s4bj83f	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Lis à tes parents : ba, bi, bou, puis ta, ti, tou.
+vibzzw21k	Oui ! Le trait au-dessus, c'est la fatha : on lit « a ».
+v192de5e23	Presque ! Le trait au-dessus, c'est la fatha : on lit « a ». Essaie encore.
+v14sgy7r1l	Oui ! Le trait en dessous, c'est la kasra : on lit « i ».
+v1vhebif24	Presque ! Le trait en dessous, c'est la kasra : on lit « i ». Essaie encore.
+v1y22chk1v	Oui ! Il reçoit deux récompenses : il ne faut jamais se décourager.
+vaplyaw2e	Presque ! Il reçoit deux récompenses : il ne faut jamais se décourager. Essaie encore.
+viz0hab14	Bravo ! Tu sais lire les trois voyelles.
+v1ja7aze24	Pas celle-ci. Regarde bien où est le petit signe : au-dessus ou en dessous ?
+vi9f5ugf	Trouve « ba » !
+v17crbbel	Oui ! Trouve « ba » !
+vif24wgf	Trouve « bi » !
+v17ieadel	Oui ! Trouve « bi » !
+v13yprtvg	Trouve « bou » !
+vhh312pm	Oui ! Trouve « bou » !
+vrelgjyf	Trouve « ta » !
+v13dzh3wl	Oui ! Trouve « ta » !
+vrk8flyf	Trouve « ti » !
+v13jmg5wl	Oui ! Trouve « ti » !
+v1iir8xph	Trouve « thou » !
+vycta5rn	Oui ! Trouve « thou » !
+v1fjhfi72x	Jim, Ha, Kha. Trois lettres qui se ressemblent beaucoup ! Ce sont les points qui les rendent différentes.
+v1i88lyl24	Ha, Mim : ce verset commence par la lettre Ha, que tu apprends aujourd'hui !
+v1mnvxug3a	Jim. Jim se lit « dj », comme au début de « djinn ». Un ventre arrondi, avec un point dedans. On lit : dja, dji, djou.
+v1j3vatg4p	Ha. Ha est un « h » soufflé fort, du fond de la gorge, comme quand on souffle sur une vitre pour faire de la buée. La même forme, sans aucun point. On lit : ha, hi, hou.
+v4jexjy46	Kha. Kha est un son qui gratte au fond de la gorge, comme quand on se racle la gorge. La même forme, avec un point au-dessus. On lit : kha, khi, khou.
+v13i9fvl4p	Lisez le Coran !. Le Prophète, paix et bénédiction sur lui, a dit : « Lisez le Coran ! Au Jour de la Résurrection, il viendra parler en faveur de ceux qui le lisaient. »
+v16dsgtj7w	Une écriture en quinze jours. Le Prophète a demandé à Zayd ibn Thabit d'apprendre l'écriture des juifs de Médine, pour pouvoir lire et écrire les lettres qu'il échangeait avec eux. En moins de quinze jours, Zayd l'avait apprise ! Ensuite, c'est lui qui écrivait et lisait ces lettres.
+v19b7w1i5d	Petit portrait : Zayd ibn Thabit. Zayd ibn Thabit était un jeune compagnon très doué pour lire et écrire. Quand un verset était révélé, c'est souvent lui que le Prophète appelait pour l'écrire.
+vsowlfr1q	Écoute bien, et trouve la bonne lettre. Attention aux points !
+v18c33al1v	Quelle lettre a un point dedans, dans son ventre ? Jim ? Ha ? Kha ?
+v1scnclu1c	Quelle lettre n'a aucun point ? Ha ? Jim ? Kha ?
+vxsurpd2e	Zayd a appris une nouvelle écriture en… moins de quinze jours ? dix ans ? une minute ?
+v1td3zwh23	À moi de jouer ! Quand je lis, je regarde bien les points de chaque lettre.
+v943zic3t	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Trace Jim, Ha et Kha dans l'air avec ton doigt, et dis leur nom.
+vsnn6hh11	Oui ! Jim a un point dans son ventre.
+v12eenol1k	Presque ! Jim a un point dans son ventre. Essaie encore.
+vfpvec8p	Oui ! Ha n'a aucun point.
+vi1e7wo18	Presque ! Ha n'a aucun point. Essaie encore.
+v1gb6fnr1d	Oui ! Zayd l'a apprise en moins de quinze jours !
+v19dnkaf1w	Presque ! Zayd l'a apprise en moins de quinze jours ! Essaie encore.
+v1gjdonv10	Bravo ! Tu reconnais Jim, Ha et Kha.
+v1bhbk3am	Trouve la lettre Jim !
+v5vphb8s	Oui ! Trouve la lettre Jim !
+v13vmsgt13	Trouve la lettre Ha, celle sans point !
+vuyxo3z19	Oui ! Trouve la lettre Ha, celle sans point !
+v1bhyrbum	Trouve la lettre Kha !
+v5wcojss	Oui ! Trouve la lettre Kha !
+v1dp3g8w3p	Dal, Dhal, Ra, Zay. Quatre petites lettres, deux par deux : Dal et Dhal, puis Ra et Zay. À chaque fois, un point fait la différence !
+vx330yw3j	Alif, Lam, Ra : regarde, la lettre Ra est au début de ce verset ! Puis Allah dit : voici les versets du Livre plein de sagesse.
+v1gtokny2t	Dal. Dal se lit « d », comme dans « dent ». Une petite forme pliée, sans point. On lit : da, di, dou.
+v49y61y4s	Dhal. Dhal est un « z » très doux, avec la langue entre les dents, comme le « th » de l'anglais « this ». La forme de Dal, avec un point au-dessus. On lit : dha, dhi, dhou.
+vsatpjs3a	Ra. Ra est un « r » roulé avec le bout de la langue. Une petite virgule qui descend, sans point. On lit : ra, ri, rou.
+v1bbuoo2z	Zay. Zay se lit « z », comme dans « zèbre ». La forme de Ra, avec un point au-dessus. On lit : za, zi, zou.
+v36piz75n	Comme un chameau qui s'échappe. Le Prophète, paix et bénédiction sur lui, a dit : prenez bien soin du Coran, révisez-le souvent ! Sinon, il s'échappe de la mémoire plus vite qu'un chameau qui se détache.
+v1bkbu2y5h	La planchette et l'encrier. Quand un verset était révélé, le Prophète disait : « Appelez Zayd, qu'il apporte la planchette et l'encrier ! » Et Zayd ibn Thabit écrivait le verset, lettre par lettre.
+v7lgzpx2g	Quelle est la différence entre Ra et Zay ? Zay a un point ? Ra est plus grand ? Aucune ?
+vjrcs1g39	Pourquoi faut-il réviser le Coran souvent ? Pour ne pas l'oublier ? Pour rien ? Pour aller plus vite que les autres ?
+v1o98lir2o	Qui écrivait les versets avec la planchette et l'encrier ? Zayd ibn Thabit ? Personne ? Un roi ?
+vjoy1lb2b	À moi de jouer ! Je révise chaque jour une lettre ou un verset que je connais déjà.
+v1fr61dq44	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Montre à tes parents la différence entre Dal et Dhal, puis entre Ra et Zay.
+vyeiiod1a	Oui ! Zay a un point au-dessus, Ra n'en a pas.
+v17iyk711t	Presque ! Zay a un point au-dessus, Ra n'en a pas. Essaie encore.
+v10dyjn91u	Oui ! Pour ne pas l'oublier : sinon il s'échappe comme un chameau.
+vcy4vk52d	Presque ! Pour ne pas l'oublier : sinon il s'échappe comme un chameau. Essaie encore.
+v13tfnp9u	Oui ! C'était Zayd ibn Thabit.
+v1jtoa6l1d	Presque ! C'était Zayd ibn Thabit. Essaie encore.
+v14vk4411n	Bravo ! Dal, Dhal, Ra et Zay n'ont plus de secret pour toi.
+v1blgqcxm	Trouve la lettre Dal !
+v685ihvs	Oui ! Trouve la lettre Dal !
+v7ts915n	Trouve la lettre Dhal !
+v1r8u4mjt	Oui ! Trouve la lettre Dhal !
+vkt0imjl	Trouve la lettre Ra !
+vubrajdr	Oui ! Trouve la lettre Ra !
+v1b5vcsam	Trouve la lettre Zay !
+v66tx48s	Oui ! Trouve la lettre Zay !
+vowu6qr4o	Sin, Chin, Sad, Dad. Deux lettres avec des petites dents, et deux lettres avec une grande boucle. Sad et Dad sont des sons épais : on les dit avec la bouche bien ronde.
+vw6y44o2u	Sad : cette sourate commence par la lettre Sad ! Puis Allah parle du Coran, qui nous rappelle le bien.
+v1paw5l52s	Sin. Sin se lit « s », comme dans « soleil ». Trois petites dents, sans point. On lit : sa, si, sou.
+vzw7avb3d	Chin. Chin se lit « ch », comme dans « chat ». Trois petites dents, avec trois points au-dessus. On lit : cha, chi, chou.
+vvoq7ub3l	Sad. Sad est un « s » épais et fort : on le dit avec la bouche bien ronde. Une boucle allongée, sans point. On lit : sa, si, sou.
+vbyk7o74w	Dad. Dad est un « d » épais et fort. C'est un son si spécial qu'on appelle parfois l'arabe « la langue du Dad ». La forme de Sad, avec un point au-dessus. On lit : da, di, dou.
+vjrl4bt8r	Un chemin vers le Paradis. Le Prophète, paix et bénédiction sur lui, a dit : celui qui prend un chemin pour apprendre, Allah lui rend facile un chemin vers le Paradis. Et quand des gens se réunissent dans une mosquée pour lire le Coran et l'apprendre ensemble, la paix descend sur eux et la miséricorde les entoure.
+vj89tur7e	Les premiers maîtres de Médine. Avant même l'arrivée du Prophète à Médine, deux compagnons y sont venus : Mus'ab ibn Umayr et Ibn Umm Maktum. Ils apprenaient le Coran aux gens. Al-Bara, qui était jeune, raconte qu'il avait déjà appris la sourate Al-A'la grâce à eux.
+v1gvevhy1s	Quelle lettre a trois dents et trois points ? Chin ? Sin ? Sad ?
+vnhiwa42l	Sad et Dad se disent… avec la bouche bien ronde, un son épais ? en chuchotant ? en chantant ?
+vl5z6jk3h	Qui apprenait le Coran aux gens de Médine avant l'arrivée du Prophète ? Mus'ab et Ibn Umm Maktum ? Personne ? Les marchands ?
+v64qgup2d	À moi de jouer ! J'apprends le Coran avec d'autres : ma famille, mes frères et sœurs.
+vs0qwm04a	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Dis à tes parents « sa » avec Sin, puis « sa » avec Sad : sens-tu la différence ?
+v1jfwt8215	Oui ! Chin a trois dents et trois points.
+vuou34y1o	Presque ! Chin a trois dents et trois points. Essaie encore.
+v1ww79r01k	Oui ! Ce sont des sons épais, avec la bouche bien ronde.
+vs5al7023	Presque ! Ce sont des sons épais, avec la bouche bien ronde. Essaie encore.
+vp7xqzp1f	Oui ! C'étaient Mus'ab ibn Umayr et Ibn Umm Maktum.
+voi51911y	Presque ! C'étaient Mus'ab ibn Umayr et Ibn Umm Maktum. Essaie encore.
+vy54o6o17	Bravo ! Sin, Chin, Sad et Dad : bien joué !
+v1bbymcsm	Trouve la lettre Sin !
+v6cy0xqs	Oui ! Trouve la lettre Sin !
+v9np4gkn	Trouve la lettre Chin !
+v1lgms1yt	Oui ! Trouve la lettre Chin !
+v1bc4n5am	Trouve la lettre Sad !
+v6d3yd8s	Oui ! Trouve la lettre Sad !
+v1blgx2xm	Trouve la lettre Dad !
+v685p7vs	Oui ! Trouve la lettre Dad !
+v57392158	Ta, Dha, Ayn, Ghayn. Deux lettres épaisses avec un grand trait debout, et deux lettres qui viennent de la gorge. Ce sont des sons qui n'existent pas en français : écoute bien tes parents !
+vi74p3u2r	Ta-Ha : deux lettres ! Ta, que tu apprends aujourd'hui, et Ha. C'est aussi le nom de cette sourate.
+vekw5aj3l	Ta (épais). Ce Ta est un « t » épais et fort, la bouche bien ronde. Une boucle, avec un grand trait debout. On lit : ta, ti, tou.
+v1gc615n3o	Dha (épais). Dha est un son épais, avec la langue entre les dents. La forme de Ta, avec un point au-dessus. On lit : dha, dhi, dhou.
+v18cluzo5e	Ayn. Ayn est un son qui vient du milieu de la gorge. Il n'existe pas en français : demande à tes parents de te le faire entendre. Comme une petite tête ouverte, sans point. On lit : 'a, 'i, 'ou.
+v1m1snd53y	Ghayn. Ghayn ressemble au « r » français de « rat », qui vient de la gorge. La forme de Ayn, avec un point au-dessus. On lit : gha, ghi, ghou.
+v16n4lx261	Une voix magnifique. Le Prophète, paix et bénédiction sur lui, a dit à Abu Musa : « Tu as reçu une voix magnifique, comme celles de la famille du prophète Dawud ! » Abu Musa récitait le Coran avec une très belle voix.
+v1q23rbs8b	Le cheval et les lumières. Usayd ibn Hudayr récitait la sourate Al-Baqara, la nuit. À chaque fois qu'il récitait, son cheval s'agitait. Il a levé les yeux et a vu comme un nuage avec des lumières. Le lendemain, le Prophète lui a expliqué : c'étaient des anges, venus tout près pour écouter ta voix !
+v1sljhjz28	Quelle lettre a un grand trait debout et pas de point ? Ta (épais) ? Dha ? Ayn ?
+v19p95531r	Ayn et Ghayn sont des sons… de la gorge ? du nez ? des lèvres ?
+vwg9j0d21	Qui est venu écouter Usayd réciter ? Des anges ? Des voleurs ? Personne ?
+vxmuhh91o	À moi de jouer ! Je récite le Coran avec ma plus belle voix.
+vx4xs5740	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Demande à tes parents de te dire Ayn, puis essaie de le dire comme eux.
+vemg1el1m	Oui ! C'est Ta : une boucle et un grand trait, sans point.
+v1xqhmwd25	Presque ! C'est Ta : une boucle et un grand trait, sans point. Essaie encore.
+vgx7wgm14	Oui ! Ayn et Ghayn viennent de la gorge.
+v119ljnq1n	Presque ! Ayn et Ghayn viennent de la gorge. Essaie encore.
+v10a4vwi1x	Oui ! Le Prophète a dit : c'étaient des anges, venus écouter sa voix.
+v16acrte2g	Presque ! Le Prophète a dit : c'étaient des anges, venus écouter sa voix. Essaie encore.
+v79552h1k	Bravo ! Ta, Dha, Ayn et Ghayn : tu progresses très bien.
+vgsqr9916	Trouve la lettre Ta, avec le grand trait !
+v134ln1r1c	Oui ! Trouve la lettre Ta, avec le grand trait !
+vahe7kz1j	Trouve la lettre Dha, avec le grand trait et un point !
+v16071v51p	Oui ! Trouve la lettre Dha, avec le grand trait et un point !
+v1birnlam	Trouve la lettre Ayn !
+v664zp8s	Oui ! Trouve la lettre Ayn !
+v1cugdpdo	Trouve la lettre Ghayn !
+v1rpfgmru	Oui ! Trouve la lettre Ghayn !
+v1c7j0hy40	Fa, Qaf, Kaf, Lam. Fa et Qaf se ressemblent, mais pas le même nombre de points ! Kaf a un petit signe dedans, et Lam est grand comme un crochet.
+v12uph372c	Qaf : cette sourate commence par la lettre Qaf ! Puis Allah parle du Coran glorieux.
+v1ynkwoe30	Fa. Fa se lit « f », comme dans « fleur ». Une petite boucle, avec un point au-dessus. On lit : fa, fi, fou.
+vo3k3ip3h	Qaf. Qaf est un « k » qui vient du fond de la gorge. Une boucle plus ronde, avec deux points au-dessus. On lit : qa, qi, qou.
+vdvwlm839	Kaf. Kaf se lit « k », comme dans « kangourou ». Une forme couchée, avec un petit signe dedans. On lit : ka, ki, kou.
+vzu3jn12t	Lam. Lam se lit « l », comme dans « lune ». Un grand crochet, comme un hameçon. On lit : la, li, lou.
+v3o1ie067	Récite, et monte !. Le Prophète, paix et bénédiction sur lui, a dit : on dira à celui qui a appris le Coran : « Récite, et monte ! Récite comme tu récitais dans le monde : ta place sera au dernier verset que tu réciteras. »
+v1f05jww7e	Allah t'a dit mon nom ?. Le Prophète a dit à Ubayy ibn Ka'b : « Allah m'a ordonné de te réciter le Coran. » Ubayy a demandé : « Allah t'a dit mon nom ? » Le Prophète a répondu : « Oui, Allah m'a dit ton nom. » Alors Ubayy s'est mis à pleurer, tellement il était ému.
+venpgu511	Combien de points a Qaf ? 2 ? 1 ? 3 ?
+vpsm0ik1j	Quelle lettre ressemble à un hameçon ? Lam ? Kaf ? Fa ?
+v1hb371i2t	Pourquoi Ubayy a-t-il pleuré ? Allah avait dit son nom au Prophète ? Il était tombé ? Il avait faim ?
+v1k0c0eb1z	À moi de jouer ! Chaque verset que j'apprends me fait monter plus haut.
+v1lfp7ec4x	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Cherche la lettre Lam dans le mot « Allah », sur la première page du Coran, et montre-la à tes parents !
+v1ktzcis1g	Oui ! Qaf a deux points au-dessus ; Fa n'en a qu'un.
+v1jhyapg1z	Presque ! Qaf a deux points au-dessus ; Fa n'en a qu'un. Essaie encore.
+v1st2bcc13	Oui ! Lam ressemble à un grand crochet.
+vt8odh81m	Presque ! Lam ressemble à un grand crochet. Essaie encore.
+v1oh13rw18	Oui ! Il était ému qu'Allah ait dit son nom.
+vl3r7po1r	Presque ! Il était ému qu'Allah ait dit son nom. Essaie encore.
+v1by698j1k	Bravo ! Fa, Qaf, Kaf et Lam : encore un groupe de fini !
+vktfx7jl	Trouve la lettre Fa !
+vubi1sdr	Oui ! Trouve la lettre Fa !
+v1b7z9dam	Trouve la lettre Qaf !
+v6h9c58s	Oui ! Trouve la lettre Qaf !
+v1bhrxysm	Trouve la lettre Kaf !
+v5w5yjqs	Oui ! Trouve la lettre Kaf !
+v1bfttrsm	Trouve la lettre Lam !
+v62ilwqs	Oui ! Trouve la lettre Lam !
+v116jaag2y	Mim, Noun, Ha, Waw, Ya. Voici les dernières lettres de l'alphabet ! Après elles, tu les connaîtras toutes.
+v2x9kqd34	Noun : cette sourate commence par la lettre Noun ! Puis Allah parle de la plume, et de ce qu'on écrit avec elle.
+v14xcq6c2l	Allah a appris aux hommes à écrire avec la plume. Toi aussi, tu apprends à lire et à écrire !
+v17gxsry2t	Mim. Mim se lit « m », comme dans « maman ». Une petite boucle, avec une queue. On lit : ma, mi, mou.
+v8qh0uh31	Noun. Noun se lit « n », comme dans « nez ». Une petite coupe, avec un point au-dessus. On lit : na, ni, nou.
+vpehehm3f	Ha. Ce Ha est un « h » léger, un petit souffle, comme quand on rit : ha ha ! Une petite boucle ronde. On lit : ha, hi, hou.
+vozs2fh3d	Waw. Waw se lit « w », comme au début de « ouistiti ». Une petite tête, avec une queue qui descend. On lit : wa, wi, wou.
+v16sspzr38	Ya. Ya se lit « y », comme dans « yaourt ». Une forme qui ondule, avec deux points en dessous. On lit : ya, yi, you.
+v74a2fp4l	Une belle voix pour le Coran. Le Prophète, paix et bénédiction sur lui, a dit : Allah n'écoute rien comme Il écoute un prophète qui récite le Coran d'une belle voix.
+v15y6iy55s	Ibn Abbas, à dix ans. Abdullah ibn Abbas a dit : quand le Prophète est mort, j'avais dix ans, et j'avais déjà appris toutes les sourates courtes de la fin du Coran. Un enfant comme toi, qui aimait apprendre !
+vheojo75m	Petit portrait : Abdullah ibn Abbas. Ibn Abbas était le cousin du Prophète. Tout petit déjà, il apprenait le Coran par cœur. Plus tard, il est devenu un grand savant, qui expliquait le Coran aux autres.
+v65xu4t1m	Quelle lettre a deux points en dessous ? Ya ? Noun ? Waw ?
+v1j6zjaz1x	Quelle lettre est au début de la sourate Al-Qalam ? Noun ? Mim ? Ya ?
+v1m42xkw2r	Quel âge avait Ibn Abbas quand il connaissait déjà les sourates courtes ? 10 ans ? 40 ans ? 2 ans ?
+v16pj2kh2u	À moi de jouer ! Maintenant que je connais toutes les lettres, je les cherche dans mon livre de Coran.
+v17zjxpg43	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Récite tout l'alphabet arabe à tes parents, dans l'ordre que tu as appris.
+v1hutl9sy	Oui ! Ya a deux points en dessous.
+viwofj41h	Presque ! Ya a deux points en dessous. Essaie encore.
+vos13g718	Oui ! La sourate Al-Qalam commence par Noun.
+vbme07b1r	Presque ! La sourate Al-Qalam commence par Noun. Essaie encore.
+v1j62b9an	Oui ! Il avait dix ans.
+veafgfi16	Presque ! Il avait dix ans. Essaie encore.
+v1vm6trr1y	Bravo ! Tu connais maintenant toutes les lettres de l'alphabet arabe !
+v1bglycxm	Trouve la lettre Mim !
+v63aqhvs	Oui ! Trouve la lettre Mim !
+v6l4g4in	Trouve la lettre Noun !
+v1ihq7owt	Oui ! Trouve la lettre Noun !
+v1a8rko919	Trouve la lettre Ha, la petite boucle ronde !
+v18xnpob1f	Oui ! Trouve la lettre Ha, la petite boucle ronde !
+v1beydyxm	Trouve la lettre Waw !
+v6fx1nvs	Oui ! Trouve la lettre Waw !
+vksqlk0l	Trouve la lettre Ya !
+vubqfhur	Oui ! Trouve la lettre Ya !
+v1twbf904d	Lettres longues, sukun, shadda. Avec quelques signes en plus, tu pourras lire de vrais mots du Coran : les lettres longues, le sukun, la shadda et le tanwin.
+v1upxdqp30	Allah demande de réciter le Coran lentement et clairement : on prend son temps pour bien dire chaque lettre.
+v88xhod37	Allah a fait descendre le Coran en arabe, pour qu'on le comprenne. C'est pour ça qu'on apprend les lettres arabes !
+v1iej7by3y	Les lettres longues. Avec Alif, Waw ou Ya après la voyelle, on tient le son plus longtemps. On compte deux temps : bâ-â. On lit : bâ, bî, boû.
+v1b92vts4p	Le sukun. Un petit rond au-dessus : la lettre n'a pas de voyelle. Elle s'attache à la lettre d'avant. Par exemple, dans Al-Ikhlas, on lit « qoul ». On lit : ab, ib, oub.
+vqpxfjp4n	La shadda. Un petit signe comme un « w » au-dessus : la lettre est doublée, on la dit deux fois. Par exemple, dans Al-Falaq, on lit « rabbi ». On lit : rabbi, thoumma.
+vbtrpwq43	Le tanwin. La voyelle est écrite deux fois : on ajoute un « n » à la fin. Par exemple, dans Al-Ikhlas, on lit « ahadoun ». On lit : ban, bin, boun.
+v1lgza1f6y	Il allongeait les sons. On a demandé à Anas comment le Prophète, paix et bénédiction sur lui, récitait. Il a dit : il allongeait certains sons. Puis il a récité « Bismillahi r-Rahmani r-Rahim », en allongeant « Allah », « ar-Rahman » et « ar-Rahim ».
+vuu24v389	Récite-moi le Coran. Le Prophète a dit à Ibn Mas'ud : « Récite-moi le Coran. » Ibn Mas'ud a demandé : « Te le réciter, alors que c'est à toi qu'il a été révélé ? » « Oui. » Ibn Mas'ud a récité la sourate An-Nisa. Quand il a levé les yeux, il a vu que les yeux du Prophète étaient pleins de larmes.
+vanfs6y15	Écoute bien, et trouve la bonne écriture.
+vess2z32m	Le petit rond au-dessus d'une lettre, c'est… le sukun : pas de voyelle ? la fatha ? un point ?
+v1ujbij11o	Avec la shadda, la lettre est… doublée ? effacée ? chantée ?
+vkj5fx82t	Comment le Prophète récitait-il Bismillah ? En allongeant certains sons ? Très vite ? En chuchotant ?
+vyuc9dp1q	À moi de jouer ! Je lis lentement, en respectant chaque signe.
+v1gg0rls4g	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec tes parents, cherche une shadda dans « Bismillah », sur la première page du Coran.
+vq4lcy1g	Oui ! C'est le sukun : la lettre n'a pas de voyelle.
+v1wszc1e1z	Presque ! C'est le sukun : la lettre n'a pas de voyelle. Essaie encore.
+v1qaxzk61d	Oui ! Avec la shadda, on dit la lettre deux fois.
+v1ohjady1w	Presque ! Avec la shadda, on dit la lettre deux fois. Essaie encore.
+vc95azi1h	Oui ! Il allongeait certains sons, comme le dit Anas.
+v1jhvnke20	Presque ! Il allongeait certains sons, comme le dit Anas. Essaie encore.
+v1nla8j32w	Bravo ! Tu connais toutes les lettres et tous les signes. Tu es prêt pour lire le Coran avec un maître !
+v13eeire1t	Pas celle-ci. Regarde bien les petits signes, puis essaie encore.
+vdyy2c7x	Trouve « bâ », avec le son long !
+v10prpqd13	Oui ! Trouve « bâ », avec le son long !
+v1v26e1mu	Trouve « ab », avec le sukun !
+v1b13f9k10	Oui ! Trouve « ab », avec le sukun !
+v1jmi3uyy	Trouve « rabbi », avec la shadda !
+vduh0go14	Oui ! Trouve « rabbi », avec la shadda !
+v1ap5unmx	Trouve « boun », avec le tanwin !
+v1krcfxc13	Oui ! Trouve « boun », avec le tanwin !
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !
