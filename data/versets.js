@@ -522,5 +522,83 @@ var CORAN={
 "ar": "۞ وَمَا كَانَ ٱلۡمُؤۡمِنُونَ لِيَنفِرُواْ كَآفَّةٗۚ فَلَوۡلَا نَفَرَ مِن كُلِّ فِرۡقَةٖ مِّنۡهُمۡ طَآئِفَةٞ لِّيَتَفَقَّهُواْ فِي ٱلدِّينِ وَلِيُنذِرُواْ قَوۡمَهُمۡ إِذَا رَجَعُوٓاْ إِلَيۡهِمۡ لَعَلَّهُمۡ يَحۡذَرُونَ",
 "fr": "Les croyants n’ont pas à quitter tous leurs foyers. Pourquoi de chaque clan quelques hommes ne viendraient-il pas s’instruire dans la religion, pour pouvoir à leur retour, avertir leur peuple afin qu’ils soient sur leur garde[1].",
 "notes": "[1] Après la guerre de Tabūk - et suite à la révélation des versets précédents - tous les Musulmans voulaient accompagner le Prophète au combat."
+},
+"20:14": {
+"n": 2362,
+"ar": "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
+"fr": "Certes, c’est Moi Allah. Point de divinité (véritable) autre que Moi ! Adore-Moi et accomplis laprière (As-Salât) en souvenir de Moi.",
+"notes": ""
+},
+"2:238": {
+"n": 245,
+"ar": "حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ",
+"fr": "Soyez assidus aux prières (Aṣ-Ṣalawāt) et surtout la prière médiane (As-Salât Al Wustâ); et tenez-vous debout devant Allah, avec humilité.[1]",
+"notes": "[1] Parenthèse pour rappeler qu’au milieu des plus heureuses joies ou des luttes les plus âpres, il ne faut pas oublier Allah. La Salât médiane: la Salât al-˒Aṣr."
+},
+"29:45": {
+"n": 3385,
+"ar": "ٱتۡلُ مَآ أُوحِيَ إِلَيۡكَ مِنَ ٱلۡكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَۖ إِنَّ ٱلصَّلَوٰةَ تَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِۗ وَلَذِكۡرُ ٱللَّهِ أَكۡبَرُۗ وَٱللَّهُ يَعۡلَمُ مَا تَصۡنَعُونَ",
+"fr": "Récite ce qui t’est révélé du Livre et accomplis la prière (As-Salât). En vérité la prière (As-Salât) préserve de la turpitude et du blâmable. Et le rappel d’Allah est certes ce qu’il y a de plus grand. Et Allah sait ce que vous faites.",
+"notes": ""
+},
+"56:96": {
+"n": 5075,
+"ar": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+"fr": "Glorifie donc le nom de ton Seigneur, le Très Grand !",
+"notes": ""
+},
+"87:1": {
+"n": 5949,
+"ar": "سَبِّحِ ٱسۡمَ رَبِّكَ ٱلۡأَعۡلَى",
+"fr": "Glorifie le nom de ton Seigneur, le Très Haut,",
+"notes": ""
+},
+"2:201": {
+"n": 208,
+"ar": "وَمِنۡهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ",
+"fr": "Et il est des gens qui disent : \"Seigneur ! Accorde nous belle part ici-bas, et belle part aussi dans l’au-delà; et protège-nous du châtiment du Feu !\"",
+"notes": ""
+},
+"14:41": {
+"n": 1791,
+"ar": "رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ",
+"fr": "Notre Seigneur ! Pardonne-moi, ainsi qu’à mes père et mère et aux croyants, le Jour de la Reddition des Comptes !”",
+"notes": ""
+},
+"11:114": {
+"n": 1587,
+"ar": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَيِ ٱلنَّهَارِ وَزُلَفٗا مِّنَ ٱلَّيۡلِۚ إِنَّ ٱلۡحَسَنَٰتِ يُذۡهِبۡنَ ٱلسَّيِّـَٔاتِۚ ذَٰلِكَ ذِكۡرَىٰ لِلذَّٰكِرِينَ",
+"fr": "Et accomplis la prière (As-Salât) aux deux extrémités du jour et à certaines heures de nuit. Les bonnes œuvres dissipent les mauvaises. Cela est une exhortation pour ceux qui réfléchissent.",
+"notes": ""
+},
+"17:79": {
+"n": 2108,
+"ar": "وَمِنَ ٱلَّيۡلِ فَتَهَجَّدۡ بِهِۦ نَافِلَةٗ لَّكَ عَسَىٰٓ أَن يَبۡعَثَكَ رَبُّكَ مَقَامٗا مَّحۡمُودٗا",
+"fr": "Et de la nuit consacre une partie [avant l’aube] pour des prières surérogatoires[1] afin que ton Seigneur te ressuscite en une position de gloire.",
+"notes": "[1] Salât surérogatoire: pas obligatoire, excepté pour le Prophète. Tout musulman pieux essaie de la célébrer. Une position de gloire: la grande intercession au Jour du Jugement Dernier."
+},
+"108:1": {
+"n": 6205,
+"ar": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+"fr": "Nous t’avons certes, accordé l’Abondance.",
+"notes": ""
+},
+"108:2": {
+"n": 6206,
+"ar": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+"fr": "Accomplis la Salât pour ton Seigneur et sacrifie.",
+"notes": ""
+},
+"108:3": {
+"n": 6207,
+"ar": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+"fr": "Celui qui te hait sera certes, sans postérité.",
+"notes": ""
+},
+"16:98": {
+"n": 1999,
+"ar": "فَإِذَا قَرَأۡتَ ٱلۡقُرۡءَانَ فَٱسۡتَعِذۡ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ",
+"fr": "Lorsque tu lis le Coran, demande la protection (cherche refuge auprès) d’Allah contre le Diable (Satan) banni.",
+"notes": ""
 }
 };

@@ -72,6 +72,13 @@ p{font-size:42px;line-height:1.35}
 .trad{font-size:38px;line-height:1.25;font-weight:700;margin-top:20px}
 .trad.long{font-size:34px}
 .simple{font-size:38px;line-height:1.25;margin-top:16px;color:#1d6b45}
+.translit{font-style:italic;color:#8a4b2a}
+.tabl{border-collapse:collapse;margin:18px auto 0;font-size:40px;background:#fffaf0;border-radius:18px;overflow:hidden}
+.tabl th{background:#1d8a86;color:#fff;padding:12px 26px;font-size:36px}
+.tabl td{padding:12px 26px;border-top:3px solid #e2cfa4;text-align:center}
+.tabl td:first-child{text-align:left;font-weight:700}
+.tnote{font-size:34px;margin-top:16px;color:#1d6b45}
+.tabl.petit{font-size:32px;margin-top:10px}.tabl.petit th{font-size:30px;padding:8px 20px}.tabl.petit td{padding:8px 20px}
 .src{font-size:32px;margin-top:22px;color:#5b5f54}
 .qui{font-size:34px;font-weight:700;color:#a8401f;margin-bottom:10px}
 .plein{flex-direction:column;justify-content:center;text-align:center;padding:18px 60px}
@@ -183,20 +190,21 @@ p{font-size:42px;line-height:1.35}
 <div id="fete"></div><div id="ecran"></div>
 </div>
 <script>var MONDES=[];</script>
-<script src="data/versets.js?v=5"></script>
-<script src="data/monde1.js?v=5"></script>
-<script src="data/monde2.js?v=5"></script>
-<script src="data/monde3.js?v=5"></script>
-<script src="data/monde4.js?v=5"></script>
-<script src="data/monde5.js?v=5"></script>
-<script src="data/monde6.js?v=5"></script>
-<script src="data/voix.js?v=5"></script>
+<script src="data/versets.js?v=6"></script>
+<script src="data/monde1.js?v=6"></script>
+<script src="data/monde2.js?v=6"></script>
+<script src="data/monde3.js?v=6"></script>
+<script src="data/monde4.js?v=6"></script>
+<script src="data/monde5.js?v=6"></script>
+<script src="data/monde6.js?v=6"></script>
+<script src="data/monde7.js?v=6"></script>
+<script src="data/voix.js?v=6"></script>
 <script>
 /* Le jardin de la foi : programme d'enseignement islamique pour la TV. Code simple (ES5) pour le navigateur de la TV.
    Construit à partir de la leçon pilote v2. Contenu dans data/ : ne pas écrire de verset ou de hadith ici.
    Illustrations originales : paysages et objets, aucun personnage. Pas de musique. */
 var AUDIO = "https://cdn.islamic.network/quran/audio/64/ar.husary/";
-var NOMS_ETAPES = { coran: "Le Coran", prophete: "Le Prophète", compagnons: "Les compagnons", generations: "Les suivants", portrait: "Portrait", jeu: "Le jeu", quiz: "Le quiz" };
+var NOMS_ETAPES = { coran: "Le Coran", tableau: "Le tableau", paroles: "Les paroles", prophete: "Le Prophète", compagnons: "Les compagnons", generations: "Les suivants", portrait: "Portrait", jeu: "Le jeu", quiz: "Le quiz" };
 
 /* ---- Illustrations (pilote + nouvelles) ---- */
 function fleur(x, y, c, d, t) { t = t || 1; var s = '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><g class="pousse" style="animation-delay:' + d + 's"><path d="M0 0V-70" stroke="#2f9e62" stroke-width="9"/><path d="M0-22q30-26 40-4-22 18-40 4z" fill="#2f9e62"/>'; for (var k = 0; k < 6; k++) s += '<ellipse cx="0" cy="-94" rx="13" ry="22" fill="' + c + '" transform="rotate(' + k * 60 + ' 0 -72)"/>'; return s + '<circle cy="-72" r="13" fill="#ffc52e"/></g></g>'; }
@@ -204,6 +212,7 @@ function palmier(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ')
 function etoiles(n) { var s = ""; for (var k = 0; k < n; k++) { var x = (k * 137 + 50) % 600 + 20, y = (k * 89 + 40) % 330 + 20; s += '<circle class="brille" style="animation-delay:' + (k % 7) * .35 + 's" cx="' + x + '" cy="' + y + '" r="' + (3 + k % 4) + '" fill="#fff3b8"/>'; } return s; }
 function etoile(x, y, r, c, cl) { return '<path class="' + (cl || "") + '" d="M' + x + ' ' + (y - r) + 'Q' + (x + r * .18) + ' ' + (y - r * .18) + ' ' + (x + r) + ' ' + y + 'Q' + (x + r * .18) + ' ' + (y + r * .18) + ' ' + x + ' ' + (y + r) + 'Q' + (x - r * .18) + ' ' + (y + r * .18) + ' ' + (x - r) + ' ' + y + 'Q' + (x - r * .18) + ' ' + (y - r * .18) + ' ' + x + ' ' + (y - r) + 'z" fill="' + c + '"/>'; }
 function rayons() { var s = ""; for (var k = 0; k < 12; k++) s += '<path d="M-16-130L0-300 16-130z" fill="#ffe9a0" transform="rotate(' + k * 30 + ')"/>'; return s; }
+var BULLES = { "i-sub": "سُبْحَانَكَ", "i-tahiyyat": "اَلتَّحِيَّاتُ", "i-salli": "صَلِّ", "i-barik": "بَارِكْ", "i-rabbana": "رَبَّنَا", "i-azim": "الْعَظِيمِ", "i-ala": "الْأَعْلٰى", "i-qunut": "نَسْتَعِينُكَ" };
 function livreMini(x, y) { return '<g transform="translate(' + x + ' ' + y + ')"><path d="M0-20C-20-34-48-34-64-26v50c16-8 44-8 64 6 20-14 48-14 64-6v-50C48-34 20-34 0-20z" fill="#fffaf0" stroke="#1d8a86" stroke-width="6"/><path d="M0-20v50" stroke="#1d8a86" stroke-width="5"/></g>'; }
 function lanterne(x, d, y, c) { y = y || 0; return '<g transform="translate(' + x + ' ' + y + ')"><g class="balance" style="animation-delay:-' + d * 2 + 's"><path d="M0 0V90" stroke="#ffc52e" stroke-width="6"/><path d="M-26 110L0 84l26 26z" fill="#ffc52e"/><path d="M-30 112h60l-10 84h-40z" fill="' + (c || "#ff7a59") + '"/><path class="brille" d="M-14 124h28l-5 58H-9z" fill="#fff3b8"/><path d="M-26 196h52v12h-52z" fill="#ffc52e"/></g></g>'; }
 function roche(x, y, t, c) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-150 0Q-170-90-110-150-40-210 40-190 130-170 160-80 175 0 150 0z" fill="' + (c || "#8d8a99") + '"/><path d="M-110-30Q-90-120-30-150" fill="none" stroke="#a9a6b6" stroke-width="16" stroke-linecap="round"/><path d="M20-180l-10 60 30 40-20 60" fill="none" stroke="#6f6c7c" stroke-width="8"/></g>'; }
@@ -267,6 +276,7 @@ function dessin(n) {
   else if (n === "marche") { s += F("#ffe0a0") + '<path d="M0 560h640v172H0z" fill="#e8c48e"/>'; var MC = ["#e5484d", "#3a8fd0", "#2f9e62", "#ffb04a"]; for (k = 0; k < 4; k++) s += '<g transform="translate(' + (30 + k * 150) + ' 380)"><path d="M0 0h130l-10 50H10z" fill="' + MC[k] + '"/><path d="M0 0h130" stroke="#fffaf0" stroke-width="8" stroke-dasharray="20 12"/><path d="M14 50v150M116 50v150" stroke="#8a4b2a" stroke-width="8"/><path d="M6 160h118v30H6z" fill="#a8683a"/>' + (k % 2 ? datte(45, 150) + datte(80, 150) : '<circle cx="45" cy="146" r="14" fill="#e5484d"/><circle cx="80" cy="146" r="14" fill="#ffb04a"/>') + '</g>'; s += lanterne(320, .2, 60); }
   else if (n === "lampe") s += F("#2b3a7a") + etoiles(26) + '<path d="M0 560h640v172H0z" fill="#4a3e86"/><path d="M200 560h240v30H200z" fill="#a8683a"/><g class="brille"><circle cx="320" cy="470" r="110" fill="#fff3b8" opacity=".35"/></g><path d="M280 540h80l-10 20h-60z" fill="#d4a62a"/><path d="M300 540q20-60 20-80 0 20 20 80z" fill="#ffc52e"/><path class="flotte" d="M320 470q-18-30 0-60 18 30 0 60z" fill="#ff7a3a"/>' + datte(250, 550) + datte(390, 550);
   else if (n === "lanternes") s += F("#5b4b9a") + etoiles(30) + lanterne(140, 0, 80, "#ff7a59") + lanterne(320, .5, 40, "#2f9e62") + lanterne(500, 1, 100, "#3aa5c9") + '<path d="M0 600Q320 540 640 600V732H0z" fill="#3d3270"/>';
+  else if (/^p-|^i-/.test(n)) s += F("#fff1d6") + '<svg x="70" y="160" width="500" height="500" viewBox="0 0 200 200">' + icone(n).replace(/^<svg[^>]*>/, "").replace(/<\/svg>$/, "") + '</svg>';
   else if (n === "table") { s += F("#ffe7cf") + '<path d="M0 470h640v262H0z" fill="#e8c48e"/><path d="M60 420h520v40H60z" fill="#a8683a"/><path d="M90 460v220M550 460v220" stroke="#8a4b2a" stroke-width="26"/><path d="M50 400h540v26H50z" fill="#fffaf0"/>'; var TB = ['<path d="M90 400h120q-6 -60-60-60t-60 60z" fill="#c9413b"/><ellipse cx="150" cy="350" rx="56" ry="10" fill="#ffb04a"/>', '<ellipse cx="320" cy="390" rx="90" ry="20" fill="#1d8a86"/>' + datte(290, 372) + datte(330, 368) + datte(360, 378), '<ellipse cx="490" cy="384" rx="70" ry="30" fill="#d99a4a"/><ellipse cx="490" cy="378" rx="60" ry="22" fill="#f0bd78"/>']; for (k = 0; k < 3; k++) s += '<g class="pousse" style="transform-origin:' + (150 + k * 170) + 'px 400px;animation-delay:' + (.3 + k * .5) + 's">' + TB[k] + '</g>'; s += '<g class="flotte" fill="none" stroke="#c8b8a8" stroke-width="7" stroke-linecap="round"><path d="M130 320q-10-14 0-28t0-28M170 320q-10-14 0-28t0-28"/></g>'; }
   else if (n === "sablier") { s += F("#d9c3ff") + '<g transform="translate(320 360) scale(3.4)">' + sablier(.5) + '</g><g class="flotte">' + livreMini(110, 620) + livreMini(530, 600) + '</g>'; }
   else if (n === "moutons") { s += F("#ffc9a8") + '<g class="flotte"><circle cx="320" cy="300" r="90" fill="#ffd23f"/></g><path d="M0 420Q320 340 640 420V732H0z" fill="#8fd694"/><path d="M0 560Q320 500 640 560V732H0z" fill="#57b86b"/>' + mouton(140, 520, 2) + mouton(360, 600, 2.2) + mouton(520, 480, 1.6) + '<path d="M40 680h200M40 640h200M60 620v90M140 620v90M220 620v90" stroke="#a8683a" stroke-width="10" stroke-linecap="round"/>'; }
@@ -313,9 +323,11 @@ function icone(n) {
     else if (n === "p-debout") s += '<path d="M100 140V40" ' + FL + '/><path d="M76 60l24-28 24 28z" ' + PT + '/>';
     else if (n === "p-ruku") s += '<path d="M70 140V60h70" ' + FL + '/><path d="M136 40l26 20-26 20z" ' + PT + '/>';
     else if (n === "p-sujud") s += '<path d="M100 36v94" ' + FL + '/><path d="M76 112l24 30 24-30z" ' + PT + '/><circle cx="100" cy="158" r="8" fill="#ffd23f"/>';
+    else if (n === "p-salamd" || n === "p-salamg") s += '<circle cx="100" cy="78" r="26" ' + PT + '/><path d="' + (n === "p-salamd" ? 'M120 120h50m-16-16l16 16-16 16' : 'M80 120H30m16-16l-16 16 16 16') + '" ' + FL + '/>';
     else if (n === "p-assis") s += '<path d="M60 70v60h80" ' + FL + '/><circle cx="60" cy="58" r="10" ' + PT + '/>';
     else s += lanterne(100, 0, -10).replace('translate(100 -10)', 'translate(100 -6) scale(.6)');
   }
+  else if (BULLES[n]) s += '<circle cx="100" cy="100" r="92" fill="#fff1c2"/><path d="M30 56h140q12 0 12 12v52q0 12-12 12H96l-28 24v-24H30q-12 0-12-12V68q0-12 12-12z" fill="#fffaf0" stroke="#c98a2c" stroke-width="7"/><text x="100" y="106" text-anchor="middle" font-family="AmiriQuran,serif" font-size="34" fill="#8a4b2a">' + BULLES[n] + '</text>';
   else if (n === "i-bism" || n === "i-hamd") s += '<circle cx="100" cy="100" r="92" fill="#fff1c2"/><path d="M30 56h140q12 0 12 12v52q0 12-12 12H96l-28 24v-24H30q-12 0-12-12V68q0-12 12-12z" fill="#fffaf0" stroke="#c98a2c" stroke-width="7"/><text x="100" y="106" text-anchor="middle" font-family="AmiriQuran,serif" font-size="34" fill="#8a4b2a">' + (n === "i-bism" ? "بِسْمِ اللَّه" : "الْحَمْدُ لِلَّه") + '</text>';
   else if (n === "i-mouton") s += '<circle cx="100" cy="100" r="92" fill="#e2f6e2"/>' + mouton(92, 104, 1.7);
   else s += '<circle cx="100" cy="100" r="92" fill="#eee"/>';
@@ -359,7 +371,10 @@ function P() { return S.p[etat.p]; }
 function M() { return MONDES[etat.m]; }
 function T() { return M().themes[etat.t]; }
 function etapes(t) {
-  var l = [{ k: "intro", n: 1 }, { k: "coran", n: t.coran.length }, { k: "prophete", n: t.prophete.length }, { k: "compagnons", n: t.compagnons.length }];
+  var l = [{ k: "intro", n: 1 }, { k: "coran", n: t.coran.length }];
+  if (t.tableau && t.tableau.length) l.push({ k: "tableau", n: t.tableau.length });
+  if (t.paroles && t.paroles.length) l.push({ k: "paroles", n: t.paroles.length });
+  l.push({ k: "prophete", n: t.prophete.length }, { k: "compagnons", n: t.compagnons.length });
   if (t.generations && t.generations.length) l.push({ k: "generations", n: t.generations.length });
   if (t.portrait) l.push({ k: "portrait", n: 1 });
   l.push({ k: "jeu", n: 1 }, { k: "quiz", n: t.quiz.length }, { k: "applique", n: 1 }, { k: "fin", n: 1 });
@@ -390,6 +405,8 @@ function texte() {
   t = T(); e = E();
   if (e.k === "intro") return t.titre + ". " + t.but;
   if (e.k === "coran") return t.coran[etat.i].simple;
+  if (e.k === "tableau") return t.tableau[etat.i].titre + ". " + t.tableau[etat.i].lire;
+  if (e.k === "paroles") { var pa = t.paroles[etat.i]; return pa.titre + ". " + (pa.tr ? "On dit : " + pa.tr + ". Cela veut dire : " : "") + pa.fr; }
   if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations") { d = t[e.k][etat.i]; return d.titre + ". " + d.texte; }
   if (e.k === "portrait") return "Petit portrait : " + t.portrait.nom + ". " + t.portrait.texte;
   if (e.k === "jeu") return t.jeu.q;
@@ -464,6 +481,16 @@ function dessiner(garde) {
     } else if (e.k === "coran") {
       var c = t.coran[etat.i], V = CORAN[c.v], fr = propre(V.fr), lg = V.ar.length, xl = lg > 300 || fr.length > 260;
       h = route() + '<div class="page entre' + (xl ? " large" : "") + '">' + (xl ? "" : '<div class="vue">' + dessin(c.d) + '</div>') + '<div class="txt"><div class="num">Le Coran · ' + "sourate " + c.v.replace(":", ", verset ") + (t.coran.length > 1 ? " · " + (etat.i + 1) + " sur " + t.coran.length : "") + '</div><div class="ar' + (xl ? " xlong" : lg > 160 ? " tlong" : lg > 90 ? " long" : "") + '" lang="ar">' + V.ar + '</div><div class="trad' + (xl ? " xlong" : fr.length > 150 ? " long" : "") + '">' + fr + '</div><div class="simple">' + c.simple + '</div></div></div>' + bas([btn("prec", "Précédent"), btn("ecoute", "Écouter"), btn("explique", "Explication"), btn("suite", "Suivant")]);
+    } else if (e.k === "tableau") {
+      var tb = t.tableau[etat.i];
+      h = route() + '<div class="page plein entre"><h2>' + tb.titre + '</h2><table class="tabl' + (tb.lignes.join(" ").length > 220 ? " petit" : "") + '"><tr>';
+      for (k = 0; k < tb.cols.length; k++) h += '<th>' + tb.cols[k] + '</th>';
+      h += '</tr>';
+      for (k = 0; k < tb.lignes.length; k++) { h += '<tr>'; for (var c2 = 0; c2 < tb.lignes[k].length; c2++) h += '<td>' + tb.lignes[k][c2] + '</td>'; h += '</tr>'; }
+      h += '</table>' + (tb.note ? '<p class="tnote">' + tb.note + '</p>' : '') + '<div class="src">Source : ' + tb.ref + '</div></div>' + bas([btn("prec", "Précédent"), bLire(), btn("suite", "Suivant")]);
+    } else if (e.k === "paroles") {
+      var pa = t.paroles[etat.i], gx = pa.ar && pa.ar.length > 150;
+      h = route() + '<div class="page entre' + (gx ? " large" : "") + '">' + (gx ? "" : '<div class="vue">' + dessin(pa.d) + '</div>') + '<div class="txt"><div class="num">Dans la prière · ' + pa.moment + (t.paroles.length > 1 ? " · " + (etat.i + 1) + " sur " + t.paroles.length : "") + '</div><h2>' + pa.titre + '</h2>' + (pa.ar ? '<div class="ar' + (gx ? " tlong" : pa.ar.length > 60 ? " long" : "") + '" lang="ar">' + pa.ar + '</div>' : '') + (pa.tr ? '<div class="trad translit">' + pa.tr + '</div>' : '') + '<div class="simple">' + pa.fr + '</div><div class="src">Texte : ' + pa.ref + '</div></div></div>' + bas([btn("prec", "Précédent"), bLire(), btn("suite", "Suivant")]);
     } else if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations" || e.k === "portrait") {
       d = e.k === "portrait" ? { titre: t.portrait.nom, texte: t.portrait.texte, ref: t.portrait.ref, d: t.portrait.d } : t[e.k][etat.i];
       var qui = { prophete: "Ce qu'a enseigné le Prophète", compagnons: "Ce qu'ont fait les compagnons", generations: "Ceux qui ont suivi les compagnons", portrait: "Petit portrait" }[e.k];

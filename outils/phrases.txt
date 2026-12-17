@@ -5,18 +5,21 @@ vqaxof424	Bonjour Graine de star ! Choisis un thème dans la montagne du bon car
 v1gl41sg1w	Bonjour Graine de star ! Choisis un thème dans le village des cœurs.
 v10v97co1x	Bonjour Graine de star ! Choisis un thème dans une journée lumineuse.
 v1h1v5z61z	Bonjour Graine de star ! Choisis un thème dans sur les pas du prophète.
+vvxumei1v	Bonjour Graine de star ! Choisis un thème dans la prière pas à pas.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
 v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
 v1qpwmlw1r	Bonjour L'Artiste ! Choisis un thème dans le village des cœurs.
 v19p8acc1s	Bonjour L'Artiste ! Choisis un thème dans une journée lumineuse.
 v1ld6axy1u	Bonjour L'Artiste ! Choisis un thème dans sur les pas du prophète.
+v182bnta1q	Bonjour L'Artiste ! Choisis un thème dans la prière pas à pas.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
 v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
 v3etudy1v	Bonjour Le Tempétueux ! Choisis un thème dans le village des cœurs.
 v1pcfhz21w	Bonjour Le Tempétueux ! Choisis un thème dans une journée lumineuse.
 vm2bcuc1y	Bonjour Le Tempétueux ! Choisis un thème dans sur les pas du prophète.
+v13wyuuk1u	Bonjour Le Tempétueux ! Choisis un thème dans la prière pas à pas.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -860,6 +863,148 @@ v16c6a8e1b	Presque ! C'est Zayd ibn Thabit. Essaie encore.
 v1mvo2g01c	Oui ! Regarde bien de qui tu prends ta religion.
 vdcyf1s1v	Presque ! Regarde bien de qui tu prends ta religion. Essaie encore.
 v1lqzwld22	Bravo ! La lumière est arrivée jusqu'à toi. À ton tour de la transmettre !
+v1nh4b2f4q	Combien de rak'at ?. Chaque prière a un nombre de rak'at. Une rak'at, c'est : debout, s'incliner, puis deux prosternations. Apprenons combien on en fait à chaque prière !
+v1yzo2x2b	Allah dit : c'est Moi, Allah. Adore-Moi, et fais la prière pour te souvenir de Moi.
+v1lgytgc9g	Les cinq prières. Al-Fajr : deux rak'at de sunna, puis deux obligatoires. Az-Zuhr : quatre de sunna, quatre obligatoires, puis deux de sunna. Al-Asr : quatre de sunna, puis quatre obligatoires. Al-Maghrib : trois obligatoires, puis deux de sunna. Al-Isha : quatre de sunna, quatre obligatoires, deux de sunna, puis les trois rak'at du witr.
+vy9nn2g8x	Cinq bains par jour. Le Prophète, paix et bénédiction sur lui, a demandé : « Si une rivière passait devant votre porte, et que vous vous y laviez cinq fois par jour, resterait-il de la saleté sur vous ? » Ils ont dit : « Non, plus rien. » Il a dit : « C'est comme les cinq prières : avec elles, Allah efface les fautes. »
+vjs1fpu5f	Priez comme vous m'avez vu prier. Le Prophète a dit : « Priez comme vous m'avez vu prier. » C'est pour ça que les compagnons regardaient bien comment il priait, et qu'ils l'ont appris aux autres.
+v1pxm1fu8m	Vingt jours pour apprendre. Malik ibn al-Huwayrith et ses amis étaient des jeunes. Ils sont restés vingt jours chez le Prophète pour apprendre. Il était très doux avec eux. Quand il a vu que leur famille leur manquait, il leur a dit : « Rentrez chez vous, et enseignez-leur. Priez comme vous m'avez vu prier. »
+v16ok05e5b	Petit portrait : Malik ibn al-Huwayrith. Malik ibn al-Huwayrith était un jeune compagnon. Il a appris la prière auprès du Prophète en vingt jours, puis il est rentré l'enseigner à sa famille.
+ve4rewr1k	Relie chaque prière à son nombre de rak'at obligatoires.
+v1yfiti51i	Combien de rak'at obligatoires à Al-Fajr ? 2 ? 4 ? 3 ?
+vf2ycd41l	Combien de rak'at obligatoires à Al-Maghrib ? 3 ? 2 ? 4 ?
+v12dce7r1k	Après Al-Isha, on prie aussi… le witr ? Al-Fajr ? rien ?
+vec1kfs25	À moi de jouer ! Avant chaque prière, je dis combien de rak'at je vais faire.
+vmoikp04g	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Aujourd'hui, à chaque prière, dis à tes parents combien de rak'at obligatoires on fait.
+v14cuxx515	Oui ! Al-Fajr a deux rak'at obligatoires.
+vqwf45l1o	Presque ! Al-Fajr a deux rak'at obligatoires. Essaie encore.
+vawqub19	Oui ! Al-Maghrib a trois rak'at obligatoires.
+v9u9c5v1s	Presque ! Al-Maghrib a trois rak'at obligatoires. Essaie encore.
+vdrbfs31g	Oui ! Après Al-Isha, on prie le witr : trois rak'at.
+vimfcgj1z	Presque ! Après Al-Isha, on prie le witr : trois rak'at. Essaie encore.
+vdht9j017	Bravo ! Tu connais les rak'at obligatoires.
+v1yt3kev44	Debout : commencer la prière. La prière commence debout, tourné vers la Kaaba. On dit Allahu akbar, puis on récite. Voyons quoi, et dans quel ordre.
+v63cjkf2m	Avant de lire le Coran, on demande à Allah de nous protéger du Diable : c'est A'oudhou billah.
+vrxm2x437	Après Al-Fatiha, on récite une petite sourate. Par exemple Al-Kawthar : Allah a donné au Prophète beaucoup de bien…
+v1iceser1g	…alors prie pour ton Seigneur, et fais le sacrifice.
+v10rolts1s	Celui qui déteste le Prophète, c'est lui qui n'aura rien de bon.
+v19jktgz44	L'intention. Debout, tourné vers la Kaaba, on décide dans son cœur quelle prière on fait, pour Allah. Par exemple : la prière obligatoire d'Al-Fajr.
+v1abchxy44	Allahu akbar. On dit : Allâhou akbar. Cela veut dire : Allah est le plus grand. En le disant, on lève les mains, puis on les pose l'une sur l'autre.
+v17bd08976	Subhanaka. On dit : Soubhânaka llâhoumma wa bihamdika, wa tabâraka smouka, wa ta'âlâ jaddouka, wa lâ ilâha ghayrouk. Cela veut dire : Gloire à Toi, ô Allah, et louange à Toi. Ton nom est béni, Ta grandeur est très haute, et il n'y a pas d'autre dieu que Toi.
+v5a2ajf6j	A'oudhou… Bismillah. On dit : A'oudhou billâhi mina ch-chaytâni r-rajîm. Bismillâhi r-rahmâni r-rahîm. Cela veut dire : Je demande à Allah de me protéger du Diable maudit. Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux.
+vwm6oy247	Al-Fatiha, puis une sourate. On récite Al-Fatiha, puis une autre sourate, comme Al-Kawthar ou Al-Ikhlas. Tu as appris Al-Fatiha dans le premier monde !
+vm6rhyi5m	Sans Al-Fatiha, pas de prière. Le Prophète, paix et bénédiction sur lui, a dit : celui qui ne récite pas Al-Fatiha dans sa prière, sa prière ne compte pas. C'est pour ça qu'on la récite à chaque rak'at.
+v2x8igw5h	Il commençait par Subhanaka. Aïcha raconte que lorsque le Prophète commençait sa prière, il disait : « Subhanaka Allahumma wa bihamdika, wa tabaraka smuka, wa ta'ala jadduka, wa la ilaha ghayruk. »
+v1ynqajr4a	Umar le disait à voix haute. Umar ibn al-Khattab disait parfois Subhanaka à voix haute au début de la prière, pour que les gens derrière lui l'apprennent.
+v19xq33g5a	Petit portrait : Umar ibn al-Khattab. Umar était un grand compagnon du Prophète, et le deuxième calife après Abu Bakr. Il guidait souvent la prière, et il aidait les gens à bien l'apprendre.
+v1hpodip16	Remets le début de la prière dans l'ordre.
+v1hmxicv1x	Que dit-on pour commencer la prière ? Allahu akbar ? Bonjour ? Amin ?
+v1r7i9vo2e	Qu'est-ce qu'on récite juste après Allahu akbar ? Subhanaka ? At-Tahiyyat ? Le salam ?
+vvkov5025	Quelle sourate récite-t-on à chaque rak'at ? Al-Fatiha ? Al-Baqara ? Aucune ?
+vwmu5e426	À moi de jouer ! Je récite Subhanaka avec mes parents, doucement, mot par mot.
+vvg00ok3o	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Apprends Subhanaka par cœur avec tes parents cette semaine.
+v106prbf17	Oui ! On commence en disant : Allahu akbar.
+v14e3fqz1q	Presque ! On commence en disant : Allahu akbar. Essaie encore.
+vd48pye10	Oui ! Au début, on récite Subhanaka.
+v1qgl6wm1j	Presque ! Au début, on récite Subhanaka. Essaie encore.
+vuijb1m16	Oui ! On récite Al-Fatiha à chaque rak'at.
+v1lyoh161p	Presque ! On récite Al-Fatiha à chaque rak'at. Essaie encore.
+vwsk2gr2c	Bravo ! Allahu akbar, Subhanaka, A'oudhou et Bismillah, Al-Fatiha, puis une sourate.
+v1h3p5qb4b	S'incliner et se prosterner. Dans chaque rak'at, on s'incline une fois et on se prosterne deux fois. À chaque position, on dit une belle parole pour Allah.
+vsc319x2v	Glorifie le nom de ton Seigneur, l'Immense. En s'inclinant, on dit justement : Subhana rabbiya l-'azim.
+vzn0yh2q	Glorifie le nom de ton Seigneur, le Très-Haut. En se prosternant, on dit : Subhana rabbiya l-a'la.
+vudshgw4o	En s'inclinant. On dit : Soubhâna rabbiya l-'azîm. Cela veut dire : Gloire à mon Seigneur, l'Immense. On le dit trois fois, le dos bien droit, les mains sur les genoux.
+v1052p0q4s	En se relevant. On dit : Sami'a llâhou liman hamidah… Rabbanâ laka l-hamd. Cela veut dire : Allah entend celui qui Le loue. Puis, debout : notre Seigneur, à Toi la louange.
+vs8mpvw4k	En se prosternant. On dit : Soubhâna rabbiya l-a'lâ. Cela veut dire : Gloire à mon Seigneur, le Très-Haut. On le dit trois fois, le front et le nez posés par terre.
+vvvhhlp5y	Entre les deux prosternations. On dit : Allâhou akbar. Cela veut dire : On dit Allahu akbar en se relevant, on reste assis le temps de dire « Subhan Allah », puis Allahu akbar, et on se prosterne une deuxième fois.
+v1amk5bp76	La prière de la nuit. Hudhayfa a prié la nuit avec le Prophète, paix et bénédiction sur lui. En s'inclinant, le Prophète disait : « Subhana rabbiya l-'azim ». En se relevant : « Sami'a llahu liman hamidah ». Et en se prosternant : « Subhana rabbiya l-a'la ».
+vbo287q3k	Derrière l'imam. Le Prophète a dit : quand l'imam dit « Sami'a llahu liman hamidah », dites : « Allahumma rabbana laka l-hamd ».
+vnaf2585j	Hudhayfa a bien regardé. Hudhayfa ibn al-Yaman a prié une longue nuit derrière le Prophète. Il a bien écouté ce qu'il disait à chaque position, et il l'a raconté pour que nous puissions faire pareil.
+vzai8315m	Petit portrait : Hudhayfa ibn al-Yaman. Hudhayfa était un compagnon du Prophète. Il aimait prier la nuit avec lui. Grâce à lui, nous savons ce que le Prophète disait en s'inclinant et en se prosternant.
+v1ffng61y	Relie chaque position à sa parole.
+vxvaoaq2d	Que dit-on en s'inclinant ? Subhana rabbiya l-'azim ? Subhana rabbiya l-a'la ? Amin ?
+v7eu2gq1j	Combien de fois le dit-on ? 3 fois ? 1 fois ? 10 fois ?
+vue74bn1j	Combien de prosternations dans une rak'at ? 2 ? 1 ? 4 ?
+vgpfe0n26	À moi de jouer ! Quand je prie, je dis les paroles calmement, sans me presser.
+v1l2wj8b3i	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Montre à tes parents les paroles du ruku et du sujud.
+viosmvl1b	Oui ! En s'inclinant : Subhana rabbiya l-'azim.
+vvwa5d1u	Presque ! En s'inclinant : Subhana rabbiya l-'azim. Essaie encore.
+v60it48r	Oui ! On le dit trois fois.
+vf3tzqw1a	Presque ! On le dit trois fois. Essaie encore.
+v6bvxea1g	Oui ! Dans chaque rak'at, on se prosterne deux fois.
+v12f23pe1z	Presque ! Dans chaque rak'at, on se prosterne deux fois. Essaie encore.
+vr730hw1b	Bravo ! Tu sais ce qu'on dit à chaque position.
+vk6pytm45	Assis : At-Tahiyyat. À la fin de la prière, on s'assoit et on récite At-Tahiyyat, puis Salli, Barik et les invocations Rabbana. Puis on dit le salam.
+v1u888ob3v	Rabbana atina : Seigneur, donne-nous du bien dans ce monde et dans l'autre, et protège-nous du feu. On le dit assis, à la fin de la prière.
+v1hfsht431	Rabbana ighfir li : Seigneur, pardonne-moi, pardonne à mes parents et aux croyants. On le dit aussi à la fin.
+v1nt07sbhd	At-Tahiyyat. On dit : At-tahiyyâtou lillâhi wa s-salawâtou wa t-tayyibât. As-salâmou 'alayka ayyouha n-nabiyyou wa rahmatou llâhi wa barakâtouh. As-salâmou 'alaynâ wa 'alâ 'ibâdi llâhi s-sâlihîn. Ach-hadou an lâ ilâha illa llâh, wa ach-hadou anna Mouhammadan 'abdouhou wa rasoulouh. Cela veut dire : Les salutations, les prières et les bonnes choses sont pour Allah. Que la paix soit sur toi, ô Prophète, avec la miséricorde d'Allah et Ses bénédictions. Que la paix soit sur nous et sur les bons serviteurs d'Allah. J'atteste qu'il n'y a pas d'autre dieu qu'Allah, et j'atteste que Muhammad est Son serviteur et Son messager.
+vonh14m8k	Salli. On dit : Allâhoumma salli 'alâ Mouhammadin wa 'alâ âli Mouhammad, kamâ sallayta 'alâ Ibrâhîma wa 'alâ âli Ibrâhîm, innaka hamîdoun majîd. Cela veut dire : Ô Allah, honore Muhammad et la famille de Muhammad, comme Tu as honoré Ibrahim et la famille d'Ibrahim. Tu es digne de louange et plein de gloire.
+v14txsoo8g	Barik. On dit : Allâhoumma bârik 'alâ Mouhammadin wa 'alâ âli Mouhammad, kamâ bârakta 'alâ Ibrâhîma wa 'alâ âli Ibrâhîm, innaka hamîdoun majîd. Cela veut dire : Ô Allah, bénis Muhammad et la famille de Muhammad, comme Tu as béni Ibrahim et la famille d'Ibrahim. Tu es digne de louange et plein de gloire.
+v4574ix6r	Le salam. On dit : As-salâmou 'alaykoum wa rahmatou llâh. Cela veut dire : Que la paix soit sur vous, avec la miséricorde d'Allah. On le dit en tournant la tête à droite, puis encore une fois en tournant la tête à gauche. La prière est finie !
+v1y8x5j37p	Comment prier sur le Prophète ?. Les compagnons ont demandé au Prophète, paix et bénédiction sur lui : « Comment devons-nous prier sur toi ? » Il leur a appris : « Dites : Allahumma salli 'ala Muhammad… » et « Allahumma barik 'ala Muhammad… », jusqu'à « innaka hamidun majid ».
+vxv4xwh5c	Son invocation préférée. Anas raconte que l'invocation que le Prophète disait le plus souvent était : « Rabbana atina fi d-dunya hasanatan, wa fi l-akhirati hasanatan, wa qina 'adhaba n-nar ».
+vd5jwp166	Ma main dans ses mains. Abdullah ibn Mas'ud raconte : le Prophète m'a appris At-Tahiyyat comme il m'apprenait une sourate du Coran, ma main entre ses deux mains. C'est cette version d'Ibn Mas'ud que récitent les hanafites.
+vswcjb642	Un beau cadeau. Ka'b ibn Ujra a dit à un ami : « Veux-tu que je te fasse un cadeau ? » Et le cadeau, c'était… Salli et Barik, appris du Prophète !
+v8545qr54	Petit portrait : Ka'b ibn Ujra. Ka'b ibn Ujra était un compagnon du Prophète. Pour lui, une parole apprise du Prophète était le plus beau des cadeaux, et il aimait l'offrir aux autres.
+v4dyp8a14	Remets la fin de la prière dans l'ordre.
+v1okyf502k	Qui a appris At-Tahiyyat, sa main dans celles du Prophète ? Ibn Mas'ud ? Personne ? Un roi ?
+v7gwpn628	Après At-Tahiyyat, à la fin, on récite… Salli et Barik ? Subhanaka ? Al-Fatiha ?
+v1d4n7yi2i	Pour finir, on dit le salam… à droite puis à gauche ? seulement en haut ? on ne dit rien ?
+vqv6e4a1s	À moi de jouer ! J'apprends At-Tahiyyat, une phrase chaque jour.
+vtavfyc3c	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Récite Salli et Barik avec tes parents ce soir.
+v130ve08w	Oui ! C'est Abdullah ibn Mas'ud.
+vtq0yd41f	Presque ! C'est Abdullah ibn Mas'ud. Essaie encore.
+vdfwldb19	Oui ! On récite Salli et Barik, puis Rabbana.
+v1k0dc4f1s	Presque ! On récite Salli et Barik, puis Rabbana. Essaie encore.
+vc6crn91a	Oui ! On dit le salam à droite, puis à gauche.
+v18w2bid1t	Presque ! On dit le salam à droite, puis à gauche. Essaie encore.
+v187vao727	Bravo ! At-Tahiyyat, Salli, Barik, Rabbana, puis le salam à droite et à gauche.
+vmy20nk4d	Une prière de 4 rak'at. Az-Zuhr, Al-Asr et Al-Isha ont 4 rak'at obligatoires. On s'assoit deux fois : après la 2e rak'at, et à la fin. Suivons-la pas à pas !
+vvyw4rf2t	Allah nous demande de bien garder nos prières, et de nous tenir debout devant Lui, calmes et humbles.
+v1s64oky8p	Les 4 rak'at obligatoires d'Az-Zuhr. Première rak'at : Subhanaka, A'oudhou, Bismillah, Al-Fatiha et une sourate. Deuxième rak'at : Al-Fatiha et une sourate, puis on s'assoit pour At-Tahiyyat. Troisième et quatrième rak'at : Al-Fatiha seulement. À la fin, assis : At-Tahiyyat, Salli, Barik, Rabbana, puis le salam.
+vcpph4xcf	Retourne prier. Un homme a prié très vite, puis il est venu saluer le Prophète, paix et bénédiction sur lui. Le Prophète lui a dit : « Retourne prier, car tu n'as pas prié. » C'est arrivé trois fois. L'homme a dit : « Apprends-moi ! » Le Prophète lui a dit : « Dis Allahu akbar, récite, puis incline-toi jusqu'à être calme. Relève-toi bien droit. Prosterne-toi jusqu'à être calme, puis assieds-toi calmement. Et fais pareil dans toute ta prière. »
+vzw8yw04n	Abu Hurayra a raconté. C'est Abu Hurayra qui a raconté l'histoire de l'homme qui priait trop vite. Grâce à lui, nous savons qu'il faut être calme dans chaque position.
+v1uqj6w35b	Petit portrait : Abu Hurayra. Abu Hurayra était un compagnon qui restait très souvent près du Prophète pour apprendre. Il a raconté beaucoup de choses sur la prière et sur la vie du Prophète.
+v2bgtg220	Tu pries Az-Zuhr, 4 rak'at. Allume les lampes : choisis ce qu'on récite.
+vgjhuc42c	Combien de fois s'assoit-on dans une prière de 4 rak'at ? 2 fois ? 1 fois ? 4 fois ?
+vj8k2v82o	Dans la 3e rak'at obligatoire, on récite… Al-Fatiha seulement ? Subhanaka ? At-Tahiyyat debout ?
+v4omhgm2b	Le Prophète a dit à l'homme pressé… Retourne prier ? C'est parfait ? Va plus vite ?
+vejeh031w	À moi de jouer ! Quand je prie, je reste calme dans chaque position.
+vqau5mv3v	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Prie Az-Zuhr avec un parent, et compte les rak'at avec tes doigts.
+v6ns8hy1e	Oui ! On s'assoit après la 2e rak'at, et à la fin.
+vpxr3ti1x	Presque ! On s'assoit après la 2e rak'at, et à la fin. Essaie encore.
+v1mdsvse1s	Oui ! Dans les rak'at 3 et 4 obligatoires : Al-Fatiha seulement.
+vp9mwou2b	Presque ! Dans les rak'at 3 et 4 obligatoires : Al-Fatiha seulement. Essaie encore.
+v2f8prj1f	Oui ! Il lui a dit : Retourne prier, et sois calme.
+vbfoxcv1y	Presque ! Il lui a dit : Retourne prier, et sois calme. Essaie encore.
+vlqpuv19	Bravo ! Tu sais faire une prière de 4 rak'at.
+v49mnu71m	Pas tout à fait. Regarde bien le tableau et essaie encore.
+v1e34so2i	Oui ! C'est juste.
+v9wojuq3l	1re rak'at, debout, après Allahu akbar : Subhanaka, A'oudhou, Bismillah, Al-Fatiha, une sourate Ou bien : At-Tahiyyat et le salam
+v1b5diiv3a	Après la 2e rak'at, tu t'assois : Tu dis le salam tout de suite. Ou bien : Tu récites At-Tahiyyat, puis tu te relèves.
+v1qivno2a	3e et 4e rak'at, debout : Al-Fatiha seulement Ou bien : Subhanaka et deux sourates
+v13qculr2k	À la fin, assis : At-Tahiyyat, Salli, Barik, Rabbana, puis le salam Ou bien : Rien, tu pars.
+vpuzxvl4r	Al-Isha et le witr. Le soir, on prie Al-Isha, puis le witr : 3 rak'at, avec une invocation spéciale, le qunut. Chez les hanafites, le witr est wajib : on ne l'oublie pas !
+vke82nv32	Allah parle de la prière de la nuit : prier la nuit est une très belle chose en plus des prières obligatoires.
+vteqpzu88	La prière de la nuit, dans l'ordre. D'abord quatre rak'at de sunna, puis les quatre rak'at obligatoires d'Al-Isha, puis deux rak'at de sunna, et enfin les trois rak'at du witr. Dans la troisième rak'at du witr, après Al-Fatiha et une sourate, avant de s'incliner, on récite le qunut à voix basse.
+v4xnwa3f5	Le qunut (1). On dit : Allâhoumma innâ nasta'înouka wa nastaghfirouka wa nastahdîk, wa nou'minou bika wa natoûbou ilayk, wa natawakkalou 'alayk, wa nouthnî 'alayka l-khayra koullah, nachkourouka wa lâ nakfourouk, wa nakhla'ou wa natrouko man yafjourouk. Cela veut dire : Ô Allah, nous Te demandons de l'aide, Ton pardon et Ta guidance. Nous croyons en Toi et nous revenons vers Toi. Nous avons confiance en Toi, et nous Te louons pour tout le bien. Nous Te remercions, nous ne sommes pas ingrats, et nous nous éloignons de celui qui Te désobéit.
+v4gd6csc5	Le qunut (2). On dit : Allâhoumma iyyâka na'boud, wa laka nousallî wa nasjoud, wa ilayka nas'â wa nahfid, narjoû rahmataka wa nakhchâ 'adhâbak, inna 'adhâbaka bil-kouffâri moulhiq. Cela veut dire : Ô Allah, c'est Toi que nous adorons. C'est pour Toi que nous prions et devant Toi que nous nous prosternons. Vers Toi nous nous dépêchons. Nous espérons Ta miséricorde et nous craignons Ta punition, qui atteint ceux qui refusent de croire.
+v1r6emsq3e	Le witr en dernier. Le Prophète, paix et bénédiction sur lui, a dit : « Faites du witr votre dernière prière de la nuit. »
+vcxkmey84	Quatre, quatre, puis trois. On a demandé à Aïcha comment le Prophète priait la nuit. Elle a dit : il priait quatre rak'at, très belles et très longues, puis encore quatre, puis trois. Elle lui a demandé : « Tu dors avant le witr ? » Il a dit : « Mes yeux dorment, mais mon cœur ne dort pas. »
+v1farqme4k	Petit portrait : Aïcha. Aïcha était l'épouse du Prophète. Elle connaissait très bien sa prière de la nuit, et elle l'a racontée pour que nous puissions l'apprendre.
+vo9kdgh12	Remets la prière du soir dans l'ordre.
+v1wt2a5v1r	Combien de rak'at pour le witr chez les hanafites ? 3 ? 1 ? 2 ?
+vxg9ljq2t	Quand récite-t-on le qunut ? Dans la 3e rak'at du witr, avant le ruku ? Au début d'Al-Fajr ? Jamais ?
+v5d1s922u	Le witr se prie… après Al-Isha, en dernier ? avant Al-Fajr obligatoire, au réveil seulement ? à midi ?
+vsnmq8c1s	À moi de jouer ! Ce soir, je n'oublie pas le witr après Al-Isha.
+v19zpwu54a	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Prie Al-Isha et le witr avec tes parents, et apprenez ensemble le début du qunut.
+vxbhnaj1d	Oui ! Le witr a trois rak'at, avec un seul salam.
+v1m3q1231w	Presque ! Le witr a trois rak'at, avec un seul salam. Essaie encore.
+v54dywk1h	Oui ! Dans la 3e rak'at du witr, avant de s'incliner.
+vx1t19g20	Presque ! Dans la 3e rak'at du witr, avant de s'incliner. Essaie encore.
+v13i83oo22	Oui ! On prie le witr après Al-Isha : c'est la dernière prière de la nuit.
+v1to806w2l	Presque ! On prie le witr après Al-Isha : c'est la dernière prière de la nuit. Essaie encore.
+v1jxut7f1j	Bravo ! Sunna, Al-Isha, sunna, puis le witr en dernier.
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !
