@@ -9,6 +9,7 @@ vvxumei1v	Bonjour Graine de star ! Choisis un thème dans la prière pas à pas.
 v175j7l31k	Bonjour Graine de star ! Choisis un thème dans par cœur.
 v1ffqwea1u	Bonjour Graine de star ! Choisis un thème dans les lettres arabes.
 v1hphiov21	Bonjour Graine de star ! Choisis un thème dans les six piliers de la foi.
+v13rjh4023	Bonjour Graine de star ! Choisis un thème dans les histoires des prophètes.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
 v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
@@ -19,6 +20,7 @@ v182bnta1q	Bonjour L'Artiste ! Choisis un thème dans la prière pas à pas.
 v10lspab1f	Bonjour L'Artiste ! Choisis un thème dans par cœur.
 v19qdgo61p	Bonjour L'Artiste ! Choisis un thème dans les lettres arabes.
 v8g9mm31w	Bonjour L'Artiste ! Choisis un thème dans les six piliers de la foi.
+v1n3v4qs1y	Bonjour L'Artiste ! Choisis un thème dans les histoires des prophètes.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
 v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
@@ -29,6 +31,7 @@ v13wyuuk1u	Bonjour Le Tempétueux ! Choisis un thème dans la prière pas à pas
 v18bpd411j	Bonjour Le Tempétueux ! Choisis un thème dans par cœur.
 vyqqw3o1t	Bonjour Le Tempétueux ! Choisis un thème dans les lettres arabes.
 v1vzm8wp20	Bonjour Le Tempétueux ! Choisis un thème dans les six piliers de la foi.
+v8215t222	Bonjour Le Tempétueux ! Choisis un thème dans les histoires des prophètes.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -1552,6 +1555,190 @@ vqh7a4s17	Croire au destin, c'est ne plus rien faire.
 v1pnadrh1e	Je fais des efforts, et je demande l'aide d'Allah.
 v1rnuqspz	Umar a fait attention à la maladie.
 vaqidrg1h	Quand ça ne va pas, je dis toujours « si seulement ».
+v1aw052f4x	Adam, le premier homme. Adam, que la paix soit sur lui, est le premier homme et le premier prophète. Allah lui a appris beaucoup de choses, et la belle salutation des musulmans.
+v1rztpcr3j	Allah a appris à Adam le nom de toutes les choses. Puis Il a demandé aux anges de dire ces noms : eux ne les connaissaient pas.
+v1g37ytm66	Adam et sa femme ont fait une erreur. Ils ont demandé pardon : « Notre Seigneur, nous nous sommes fait du tort. Si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons perdants. » Et Allah leur a pardonné.
+vmi0zawap	La première salutation. Le Prophète, paix et bénédiction sur lui, a raconté : quand Allah a créé Adam, Il lui a dit d'aller saluer un groupe d'anges, et d'écouter leur réponse, car ce serait sa salutation et celle de ses enfants. Adam a dit : « As-salamu alaykum. » Les anges ont répondu : « As-salamu alayka wa rahmatullah. » Ils ont ajouté « wa rahmatullah », la miséricorde d'Allah.
+v5ns2fk5l	Saluer tout le monde. Un homme a demandé au Prophète : « Quelles sont les meilleures choses en islam ? » Il a répondu : « Donner à manger, et saluer ceux que tu connais et ceux que tu ne connais pas. »
+vxhd7h612	Que dis-tu ? Choisis la bonne réponse.
+v1dg8but1a	Qui est le premier homme ? Nuh ? Adam ? Musa ?
+v1ewbnux2d	Qu'ont ajouté les anges à la salutation d'Adam ? Bonne nuit ? Wa rahmatullah ? Rien ?
+vvmso492d	Qu'a fait Adam après son erreur ? Il a demandé pardon ? Il s'est caché ? Il a menti ?
+vk6voc32i	À moi de jouer ! Je dis « As-salamu alaykum » en entrant, et je réponds toujours au salam.
+vz35u7i3s	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Aujourd'hui, salue avec le salam chaque personne de ta famille.
+v2hq2v51k	Oui ! Adam est le premier homme, et le premier prophète.
+v2yigh23	Presque ! Adam est le premier homme, et le premier prophète. Essaie encore.
+v1fchftk1w	Oui ! Ils ont ajouté « wa rahmatullah » : et la miséricorde d'Allah.
+vn8p5u02f	Presque ! Ils ont ajouté « wa rahmatullah » : et la miséricorde d'Allah. Essaie encore.
+v1kci0lw1p	Oui ! Adam a demandé pardon à Allah, et Allah lui a pardonné.
+v1ybz1l028	Presque ! Adam a demandé pardon à Allah, et Allah lui a pardonné. Essaie encore.
+v4jbxek1l	Bravo ! Tu salues comme Adam, et tu sais demander pardon.
+vb8smcy2r	Tu entres dans la maison, ta famille est là. Je dis : As-salamu alaykum ! Ou bien : Je ne dis rien.
+vzko1pt2l	Ton ami te dit : As-salamu alaykum. Je l'ignore. Ou bien : Je réponds : Wa alaykum as-salam !
+v1e37ais3a	Tu as fait une bêtise, comme Adam a fait une erreur. Je cache tout. Ou bien : Je demande pardon à Allah, et je répare.
+v1t2xtk04m	Nuh et l'arche. Nuh, que la paix soit sur lui, a appelé son peuple à adorer Allah pendant très longtemps. Allah lui a demandé de construire un grand bateau : l'arche.
+vwr8lml3x	Nuh a dit : « Montez dans l'arche. Qu'elle avance et qu'elle s'arrête au nom d'Allah. Mon Seigneur pardonne, et Il est très miséricordieux. »
+v13cn7rf3e	L'invocation de Nuh : « Seigneur, fais-moi descendre à un endroit béni. Tu es le meilleur pour faire arriver à bon port. »
+v1r1tw4210	Paix sur Nuh, dans le monde entier !
+v1y8terxa8	Nous serons témoins. Le Prophète, paix et bénédiction sur lui, a dit : au Jour dernier, Allah demandera à Nuh : « As-tu transmis Mon message ? » Il dira : « Oui, mon Seigneur. » Son peuple dira : « Personne n'est venu nous voir. » Alors Nuh dira que Muhammad et sa communauté sont ses témoins. Et nous, les musulmans, nous dirons : oui, Nuh a bien transmis le message.
+v1xnh41s12	Remets l'histoire de Nuh dans l'ordre.
+vumbqa820	Qu'a construit Nuh ? Une maison ? Une arche, un grand bateau ? Un pont ?
+v3hpoti24	Que dit Nuh en montant dans l'arche ? Au nom d'Allah ? Vite, vite ! ? Rien ?
+v1hgredb1v	Qui sera témoin pour Nuh ? Personne ? Les musulmans ? Les oiseaux ?
+v1o6770k2j	À moi de jouer ! Quand je monte en voiture ou dans un bus, je dis « Bismillah », comme Nuh.
+v1rw2i4h4o	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, fabrique un petit bateau en papier et dis « Bismillah » en le posant sur l'eau.
+v1iby1l91b	Oui ! Nuh a construit l'arche, un grand bateau.
+v1agywvx1u	Presque ! Nuh a construit l'arche, un grand bateau. Essaie encore.
+vqke26n1n	Oui ! Il a dit : qu'elle avance et s'arrête au nom d'Allah.
+v1w4sn326	Presque ! Il a dit : qu'elle avance et s'arrête au nom d'Allah. Essaie encore.
+v1bbhmie25	Oui ! Muhammad et sa communauté seront témoins que Nuh a transmis le message.
+v7bhhie2o	Presque ! Muhammad et sa communauté seront témoins que Nuh a transmis le message. Essaie encore.
+v1eno3sg1a	Bravo ! Nuh a été patient, et Allah l'a sauvé.
+v1cemo193x	Ibrahim, l'ami d'Allah. Ibrahim, que la paix soit sur lui, faisait toujours confiance à Allah. Avec son fils Ismaïl, il a construit la Kaaba.
+v8hu4q135	Allah a dit à Ibrahim : « Soumets-toi. » Il a répondu tout de suite : « Je me soumets au Seigneur de l'univers. »
+v1csn8fp41	Ibrahim et Ismaïl élevaient les murs de la Kaaba. Ils disaient : « Notre Seigneur, accepte ceci de notre part. Tu entends tout et Tu sais tout. »
+v20ukxlcy	Allah ne nous abandonnera pas. Le Prophète, paix et bénédiction sur lui, a raconté : Ibrahim a laissé sa femme Hajar et son bébé Ismaïl près de la Kaaba, dans une vallée sans personne, sur l'ordre d'Allah. Hajar a demandé : « Est-ce Allah qui te l'a ordonné ? » Il a dit : « Oui. » Elle a dit : « Alors Il ne nous abandonnera pas. » Plus tard, quand l'eau a manqué, elle a couru sept fois entre les collines de Safa et Marwa. Et Allah a fait jaillir l'eau de Zamzam.
+vu50q0g25	Qui a construit la Kaaba avec Ibrahim ? Son fils Ismaïl ? Personne ? Un roi ?
+vjqtpg224	Qu'a dit Hajar ? J'ai peur ? Alors Allah ne nous abandonnera pas ? Je pars ?
+v10wj46d2m	Combien de fois Hajar a-t-elle couru entre Safa et Marwa ? Trois fois ? Sept fois ? Une fois ?
+v1o3fq492i	À moi de jouer ! Quand c'est difficile, je fais de mon mieux et je fais confiance à Allah.
+vclp6hg4i	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, bois un verre d'eau en disant « Bismillah », et parle de l'eau de Zamzam.
+v1ru506e1s	Oui ! Ibrahim et son fils Ismaïl ont élevé les murs de la Kaaba.
+v61w2ly2b	Presque ! Ibrahim et son fils Ismaïl ont élevé les murs de la Kaaba. Essaie encore.
+vphsstb1k	Oui ! Hajar a dit : alors Allah ne nous abandonnera pas.
+v19z6qpb23	Presque ! Hajar a dit : alors Allah ne nous abandonnera pas. Essaie encore.
+vi1fgkw1l	Oui ! Sept fois. Les pèlerins le font encore aujourd'hui.
+vzcovts24	Presque ! Sept fois. Les pèlerins le font encore aujourd'hui. Essaie encore.
+v12w89511m	Bravo ! Comme Ibrahim et Hajar, on fait confiance à Allah.
+v1gxngs415	Ibrahim et Ismaïl ont construit la Kaaba.
+vqdnqy4v	Hajar a fait confiance à Allah.
+vkbi07ox	Ibrahim a refusé d'obéir à Allah.
+vccrere11	Allah a fait jaillir l'eau de Zamzam.
+vvxefuu1j	On fait confiance à Allah seulement quand tout va bien.
+v147e4o74t	Yusuf, le patient. Yusuf, que la paix soit sur lui, a vécu beaucoup d'épreuves. Il est resté patient et honnête, et Allah l'a élevé. Il gardait les réserves de tout un pays.
+v14q8t8e35	Yusuf a dit à son père : « J'ai vu en rêve onze étoiles, le soleil et la lune, qui se prosternaient devant moi. »
+vmotila4n	Yusuf a dit au roi : « Confie-moi les réserves du pays. Je sais bien les garder, et je m'y connais. » C'était son travail : bien garder la nourriture de tout le monde.
+v1et1xb95z	L'invocation de Yusuf : « Seigneur, Tu m'as donné beaucoup, et Tu m'as appris à comprendre les rêves. Tu es mon protecteur, dans cette vie et dans l'autre. Fais-moi mourir musulman, et mets-moi avec les gens bons. »
+vq3axj76x	La moitié de la beauté. Le Prophète, paix et bénédiction sur lui, a raconté son voyage de la nuit dans les cieux. Il a dit qu'il a vu Yusuf, à qui on avait donné la moitié de la beauté. Yusuf l'a bien accueilli, et il a fait une invocation pour lui.
+vya1c481b	Allume une étoile pour chaque qualité de Yusuf.
+vribuzo27	Qu'a vu Yusuf en rêve ? Onze étoiles, le soleil et la lune ? Un lion ? La mer ?
+v3vbqnv2p	Quel travail a demandé Yusuf ? Garder les réserves du pays ? Être berger ? Construire un bateau ?
+vpeqvlb2e	Qu'a fait Yusuf avec ses frères ? Il s'est vengé ? Il leur a pardonné ? Il est parti ?
+v16ckwpi2i	À moi de jouer ! Je fais bien mon travail, même quand personne ne me regarde, comme Yusuf.
+v13s9umu44	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Ce soir, avec un parent, regarde le ciel et compte les étoiles que tu vois.
+v18nxuii1d	Oui ! Il a vu onze étoiles, le soleil et la lune.
+v702fmy1w	Presque ! Il a vu onze étoiles, le soleil et la lune. Essaie encore.
+v1pqwknv1d	Oui ! Il a demandé à garder les réserves du pays.
+vach0kr1w	Presque ! Il a demandé à garder les réserves du pays. Essaie encore.
+v1wxps2w10	Oui ! Yusuf a pardonné à ses frères.
+v1lukapk1j	Presque ! Yusuf a pardonné à ses frères. Essaie encore.
+v1uqya201g	Bravo ! Le ciel brille, comme les qualités de Yusuf.
+v1mmatq7f	Il est patient.
+v18wkgxvh	Il dit la vérité.
+v23onwzp	Il fait bien son travail.
+vngfi3ip	Il pardonne à ses frères.
+vmfn8cki	Il remercie Allah.
+v10fc1an4t	Musa, le berger. Musa, que la paix soit sur lui, a été berger : il gardait des moutons. Allah lui a parlé, et l'a envoyé auprès de Pharaon. Musa a demandé de l'aide à Allah.
+v178acol2u	Musa a dit : « C'est mon bâton. Je m'appuie dessus, et je fais tomber les feuilles pour mes moutons. »
+v1k3rakm3a	L'invocation de Musa : « Seigneur, ouvre-moi la poitrine », c'est-à-dire : donne-moi du courage et le cœur tranquille…
+v4ukqcqt	« …facilite-moi ma mission… »
+vc76dklx	« …dénoue le nœud de ma langue… »
+vec8lb17	« …pour qu'ils comprennent ce que je dis. »
+v15edpaz9s	Le jour d'Achoura. Quand le Prophète, paix et bénédiction sur lui, est arrivé à Médine, il a vu des gens jeûner le jour d'Achoura. Ils ont dit : « C'est le jour où Allah a sauvé Musa et son peuple, alors Musa a jeûné ce jour-là. » Le Prophète a dit : « Nous sommes plus proches de Musa. » Il a jeûné ce jour, et il a demandé aux musulmans de le jeûner.
+v1r9rkn11t	Remets l'invocation de Musa dans l'ordre. Le récitant te la lira.
+vkgualq34	Que faisait Musa avec son bâton ? Il faisait tomber les feuilles pour ses moutons ? Il jouait au ballon ? Rien ?
+vfmbceo2o	Que demande Musa dans son invocation ? Des bonbons ? Du courage et des mots clairs ? De dormir ?
+v3knxcx2d	Quel jour Allah a-t-Il sauvé Musa ? Le jour d'Achoura ? Le jour de l'Aïd ? Un lundi ?
+v1sbgyu32q	À moi de jouer ! Avant une chose difficile, je dis l'invocation de Musa, apprise avec le récitant.
+v1esad3y4n	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avant d'aller à l'école ou de parler devant les autres, demande l'aide d'Allah avec un parent.
+v1ussbz224	Oui ! Il s'appuyait dessus, et faisait tomber les feuilles pour ses moutons.
+vahx2by2n	Presque ! Il s'appuyait dessus, et faisait tomber les feuilles pour ses moutons. Essaie encore.
+v106y9dt2h	Oui ! Il demande qu'Allah lui ouvre la poitrine, facilite sa mission et dénoue sa langue.
+vswff3l30	Presque ! Il demande qu'Allah lui ouvre la poitrine, facilite sa mission et dénoue sa langue. Essaie encore.
+v4j38b8u	Oui ! C'est le jour d'Achoura.
+v1pmjxok1d	Presque ! C'est le jour d'Achoura. Essaie encore.
+vu3h4ic14	Bravo ! Tu connais l'invocation de Musa.
+v1rmzwxg1s	Pas encore ce verset. Écoute bien, et cherche le verset suivant.
+vulrghl4v	Sulayman et la fourmi. Sulayman, que la paix soit sur lui, était un prophète et un roi. Allah lui avait appris le langage des oiseaux. Un jour, il a entendu une petite fourmi…
+v1vh672b4f	Sulayman était le fils de Dawud. Il a dit : « On nous a appris le langage des oiseaux, et on nous a donné beaucoup de choses. C'est une grande grâce d'Allah. »
+v1yjiqb14o	Ils sont arrivés à la vallée des fourmis. Une fourmi a dit : « Fourmis, rentrez dans vos maisons ! Sulayman et son armée pourraient vous écraser sans le faire exprès. »
+vn5xnaw5z	Sulayman a souri. Il a dit : « Seigneur, aide-moi à Te remercier pour Tes bienfaits, sur moi et sur mes parents, et à faire le bien que Tu aimes. Fais-moi entrer, par Ta miséricorde, parmi Tes serviteurs vertueux. »
+vc1990a6h	Le travail de Dawud. Le Prophète, paix et bénédiction sur lui, a dit que le meilleur repas, c'est celui qu'on gagne avec le travail de ses mains. Et le prophète Dawud, le père de Sulayman, mangeait de ce qu'il gagnait avec ses mains.
+v1nmrmz71n	Comme Sulayman, dis merci à Allah : touche chaque bienfait.
+vea4prr2t	Quel langage Sulayman comprenait-il ? Le langage des oiseaux ? Aucun ? Celui des poissons seulement ?
+veb72as2w	Qu'a fait Sulayman en entendant la fourmi ? Il s'est fâché ? Il a souri et remercié Allah ? Il a couru ?
+vvxmqm13d	Comment Dawud gagnait-il sa nourriture ? Avec le travail de ses mains ? Il ne travaillait pas ? Il demandait aux autres ?
+v1gk31tn2k	À moi de jouer ! Je fais attention aux petites bêtes, et je remercie Allah pour mes parents.
+vu72l1q4h	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, observe des fourmis dehors sans les écraser, et dis « Al-hamdu lillah ».
+v1k1gsn71g	Oui ! Allah lui avait appris le langage des oiseaux.
+v1ed3tmb1z	Presque ! Allah lui avait appris le langage des oiseaux. Essaie encore.
+voc695c15	Oui ! Il a souri, et il a remercié Allah.
+v1gi4jsw1o	Presque ! Il a souri, et il a remercié Allah. Essaie encore.
+vpohym01k	Oui ! Dawud mangeait de ce qu'il gagnait avec ses mains.
+v125eht423	Presque ! Dawud mangeait de ce qu'il gagnait avec ses mains. Essaie encore.
+v1ifasq20	Al-hamdu lillah ! Comme Sulayman, tu remercies Allah pour Ses bienfaits.
+v83e20gu	Merci Allah pour mes parents !
+vz2ak02w	Merci Allah pour la nourriture !
+vsi9a3js	Merci Allah pour ma maison !
+v1e31njtu	Merci Allah pour les animaux !
+vgo3r3xs	Merci Allah pour le savoir !
+v1jdnf8o4q	Ayyub, le très patient. Ayyub, que la paix soit sur lui, a été très malade pendant longtemps. Il ne s'est jamais fâché contre Allah. Il a été patient, et Allah l'a guéri.
+vt5bdbu2q	Ayyub a appelé son Seigneur : « Le mal m'a touché, et Toi, Tu es le plus miséricordieux de tous. »
+v1wx9a6p2u	Allah lui a dit : « Frappe le sol avec ton pied : voici une eau fraîche pour te laver et pour boire. »
+v1924bl03j	Allah l'a exaucé : Il a enlevé son mal, et lui a rendu sa famille, et encore plus. C'est un rappel pour ceux qui adorent Allah.
+v1agvhjb8o	Les sauterelles d'or. Le Prophète, paix et bénédiction sur lui, a raconté : un jour, des sauterelles en or sont tombées près d'Ayyub. Il s'est mis à les ramasser. Allah lui a dit : « Ayyub, ne t'ai-Je pas assez donné ? » Ayyub a répondu : « Si, mon Seigneur ! Mais je ne peux jamais me passer de Tes bienfaits. »
+v7npxdd1g	Patient comme Ayyub : attends que le fruit soit mûr.
+v1afa05j24	Quelle est la grande qualité d'Ayyub ? La patience ? La vitesse ? La force ?
+v9mtur72x	Qu'a dit Ayyub à Allah quand il était malade ? Ce n'est pas juste ? Tu es le plus miséricordieux ? Rien ?
+v121j9dv2k	Qu'a fait Allah pour Ayyub ? Il l'a guéri et lui a rendu sa famille ? Rien ? Il l'a oublié ?
+v1gm13mc2f	À moi de jouer ! Quand je suis malade ou triste, je suis patient et je demande à Allah.
+v1lmmv4s59	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : La prochaine fois que tu attends (le repas, ton tour), attends calmement et dis « Ya Allah, donne-moi la patience ».
+vy5mae713	Oui ! Ayyub est connu pour sa patience.
+vc26wfj1m	Presque ! Ayyub est connu pour sa patience. Essaie encore.
+vdm30a324	Oui ! Il a dit : le mal m'a touché, et Tu es le plus miséricordieux de tous.
+v17t1q572n	Presque ! Il a dit : le mal m'a touché, et Tu es le plus miséricordieux de tous. Essaie encore.
+v1icnhh81t	Oui ! Allah l'a guéri, et lui a rendu sa famille, et encore plus.
+vu3fqi42c	Presque ! Allah l'a guéri, et lui a rendu sa famille, et encore plus. Essaie encore.
+v1yegeou2a	Bravo ! Tu as attendu le bon moment. Ayyub était patient, et Allah l'a récompensé.
+v1ma72hu5n	Yunus et la baleine. Yunus, que la paix soit sur lui, est parti fâché, sans attendre l'ordre d'Allah. Il s'est retrouvé dans le ventre d'une baleine, dans le noir. Et il a fait une très belle invocation.
+v1bje0193t	Yunus est parti fâché. Puis, dans le noir, il a appelé : « Il n'y a pas de dieu à part Toi. Gloire à Toi ! J'ai été parmi les injustes. »
+v4u0ujk2g	Allah l'a exaucé, et l'a sauvé de sa tristesse. C'est ainsi qu'Allah sauve les croyants.
+v1xrwltt29	Sur la plage, Allah a fait pousser une plante au-dessus de lui, pour le protéger.
+v1sdynrg8l	L'invocation qui est exaucée. Le Prophète, paix et bénédiction sur lui, a dit : l'invocation de Yunus dans le ventre de la baleine était : « Il n'y a pas de dieu à part Toi. Gloire à Toi ! J'ai été parmi les injustes. » Aucun musulman ne demande quelque chose avec cette invocation, sans qu'Allah lui réponde.
+v4todmf14	Remets l'histoire de Yunus dans l'ordre.
+voi7fo231	Où était Yunus quand il a invoqué Allah ? Dans le ventre d'une baleine ? Sur une montagne ? Dans une maison ?
+v1c7alui1k	Allah a-t-Il répondu à Yunus ? Oui, Il l'a sauvé ? Non ?
+vic75752w	Que dit l'invocation de Yunus ? Il n'y a pas de dieu à part Toi, gloire à Toi ? Je veux rentrer ? Rien ?
+v1fvgsa12o	À moi de jouer ! Quand j'ai un souci, je dis l'invocation de Yunus et je fais confiance à Allah.
+v1afl5464p	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Avec un parent, écoute plusieurs fois le verset 21:87 récité, et apprends l'invocation de Yunus.
+vouzsvl1m	Oui ! Il était dans le ventre de la baleine, dans le noir.
+v1r5xi9t25	Presque ! Il était dans le ventre de la baleine, dans le noir. Essaie encore.
+vfx415516	Oui ! Oui ! Allah l'a exaucé et l'a sauvé.
+vy7yfll1p	Presque ! Oui ! Allah l'a exaucé et l'a sauvé. Essaie encore.
+vf4mo9w2e	Oui ! « Il n'y a pas de dieu à part Toi. Gloire à Toi ! J'ai été parmi les injustes. »
+v1hb9dmc2x	Presque ! « Il n'y a pas de dieu à part Toi. Gloire à Toi ! J'ai été parmi les injustes. » Essaie encore.
+vuhggra1n	Bravo ! Yunus a fait confiance à Allah, et Allah l'a sauvé.
+v1l29iz85c	Isa, fils de Maryam. Isa, que la paix soit sur lui, est né sans père, par la volonté d'Allah. Bébé, il a parlé pour dire qu'il est le serviteur d'Allah. Il était très bon avec sa mère, Maryam.
+v11ajs9l33	Le bébé Isa a parlé : « Je suis le serviteur d'Allah. Il m'a donné le Livre, et Il a fait de moi un prophète. »
+v1tl4yvu24	« …et Il m'a rendu bon avec ma mère. Il ne m'a fait ni dur, ni malheureux. »
+v50p3sy76	Les prophètes sont des frères. Le Prophète, paix et bénédiction sur lui, a dit : « Je suis le plus proche d'Isa, fils de Maryam, dans cette vie et dans l'autre. Les prophètes sont des frères : leurs mères sont différentes, mais leur religion est une seule. »
+v9nl4wr1m	Comment s'appelle la mère d'Isa ? Maryam ? Hajar ? Aïcha ?
+v4p0pvz1x	Qu'a dit Isa bébé ? Je suis le serviteur d'Allah ? J'ai faim ? Rien ?
+v13ximgx2c	Pour le Prophète, les prophètes sont comme… Des frères ? Des inconnus ? Des rivaux ?
+vdf7o6p1p	À moi de jouer ! Comme Isa, je suis doux et bon avec ma mère.
+vdl89hi4j	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Aujourd'hui, fais une surprise gentille à ta maman : un dessin, un câlin, un coup de main.
+v119ocao11	Oui ! La mère d'Isa s'appelle Maryam.
+v188uc9c1k	Presque ! La mère d'Isa s'appelle Maryam. Essaie encore.
+v179oxql24	Oui ! Il a dit : je suis le serviteur d'Allah, Il a fait de moi un prophète.
+v1vut8l92n	Presque ! Il a dit : je suis le serviteur d'Allah, Il a fait de moi un prophète. Essaie encore.
+v19x5iu11t	Oui ! Les prophètes sont des frères, leur religion est une seule.
+vw11ujt2c	Presque ! Les prophètes sont des frères, leur religion est une seule. Essaie encore.
+vfn3t4l1z	Bravo ! Les musulmans aiment tous les prophètes, et Isa en fait partie.
+v1fxg8zf18	Isa est un prophète et le serviteur d'Allah.
+v13tx29ow	Isa a parlé quand il était bébé.
+vj4fxibr	Isa était bon avec sa mère.
+vgk6hv71h	Les prophètes avaient chacun une religion différente.
+vufoefnp	Les musulmans aiment Isa.
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !

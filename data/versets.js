@@ -834,5 +834,179 @@ var CORAN={
 "ar": "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ",
 "fr": "Dis : \"Rien ne nous atteindra, en dehors de ce qu’Allah a prescrit pour nous. Il est notre Maître. Et c’est en Allah que les croyants doivent mettre leur confiance.\"",
 "notes": ""
+},
+"2:31": {
+"n": 38,
+"ar": "وَعَلَّمَ ءَادَمَ ٱلۡأَسۡمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمۡ عَلَى ٱلۡمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِي بِأَسۡمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمۡ صَٰدِقِينَ",
+"fr": "Et Il apprit à Adam tous les noms (de toutes choses), puis Il les présenta aux Anges et dit: \"Informez-Moi des noms de ceux-là, si vous êtes véridiques!\" (dans votre prétention que vous êtes plus méritants qu’Adam).[1]",
+"notes": "[1] Il les présenta aux Anges: les êtres dont Allah avait appris les noms à l’homme. Allah démontre ainsi aux Anges qu’il n’y a de science que de Lui."
+},
+"7:23": {
+"n": 977,
+"ar": "قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ",
+"fr": "Tous deux dirent : \"Ô notre Seigneur ! Nous avons fait du tort à nous-mêmes. Et si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons très certainement du nombre des perdants.\"",
+"notes": ""
+},
+"11:41": {
+"n": 1514,
+"ar": "۞ وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ",
+"fr": "Et il dit : \"Montez dedans. Que sa course et son mouillage soient au nom d’Allah. Certes mon Seigneur est Pardonneur et Miséricordieux.\"",
+"notes": ""
+},
+"11:44": {
+"n": 1517,
+"ar": "وَقِيلَ يَٰٓأَرۡضُ ٱبۡلَعِي مَآءَكِ وَيَٰسَمَآءُ أَقۡلِعِي وَغِيضَ ٱلۡمَآءُ وَقُضِيَ ٱلۡأَمۡرُ وَٱسۡتَوَتۡ عَلَى ٱلۡجُودِيِّۖ وَقِيلَ بُعۡدٗا لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+"fr": "Et il fut dit : \"Ô terre ! Absorbe ton eau ! Et toi, ciel, cesse [de pleuvoir] ! \" L’eau baissa, l’ordre fut exécuté, et l’arche s’installa sur le [Mont] Jûdi[1], et il fut dit: \"Que disparaissent les gens pervers !\"",
+"notes": "[1] Le Jūdi: nom d’une montagne."
+},
+"23:29": {
+"n": 2702,
+"ar": "وَقُل رَّبِّ أَنزِلۡنِي مُنزَلٗا مُّبَارَكٗا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ",
+"fr": "Et dis: \"Seigneur, fais-moi débarquer d’un débarquement béni. Tu es Celui qui procure le meilleur débarquement.\"",
+"notes": ""
+},
+"37:79": {
+"n": 3867,
+"ar": "سَلَٰمٌ عَلَىٰ نُوحٖ فِي ٱلۡعَٰلَمِينَ",
+"fr": "Paix sur Noé dans tout l’Univers !",
+"notes": ""
+},
+"2:127": {
+"n": 134,
+"ar": "وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+"fr": "Et quand Abraham et Ismaël élevaient les assises de la Maison: \"Ô notre Seigneur! Accepte ceci de notre part! Car c’est Toi l’Audient, l’Omniscient.",
+"notes": ""
+},
+"2:131": {
+"n": 138,
+"ar": "إِذۡ قَالَ لَهُۥ رَبُّهُۥٓ أَسۡلِمۡۖ قَالَ أَسۡلَمۡتُ لِرَبِّ ٱلۡعَٰلَمِينَ",
+"fr": "Quand son Seigneur lui a dit: “Soumets-toi!” Il dit: “Je me soumets au Seigneur de l’Univers.”",
+"notes": ""
+},
+"12:4": {
+"n": 1600,
+"ar": "إِذۡ قَالَ يُوسُفُ لِأَبِيهِ يَٰٓأَبَتِ إِنِّي رَأَيۡتُ أَحَدَ عَشَرَ كَوۡكَبٗا وَٱلشَّمۡسَ وَٱلۡقَمَرَ رَأَيۡتُهُمۡ لِي سَٰجِدِينَ",
+"fr": "Quand Joseph dit à son père : \"Ô mon père ! J’ai vu [en songe], onze étoiles, et aussi le soleil et la lune ; je les ai vus prosternés devant moi.\"",
+"notes": ""
+},
+"12:55": {
+"n": 1651,
+"ar": "قَالَ ٱجۡعَلۡنِي عَلَىٰ خَزَآئِنِ ٱلۡأَرۡضِۖ إِنِّي حَفِيظٌ عَلِيمٞ",
+"fr": "Et [Joseph] dit : “Assigne-moi les dépôts du territoire! Je suis bon gardien et connaisseur.”",
+"notes": ""
+},
+"12:101": {
+"n": 1697,
+"ar": "۞ رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ",
+"fr": "Ô Mon Seigneur ! Tu m’as donné du pouvoir et m’as enseigné l’interprétation des rêves. [C’est Toi Le] Créateur des cieux et de la Terre, Tu es mon allié, ici-bas et dans l’au-delà. Fais-moi mourir en parfaite soumission et fait moi rejoindre les vertueux.\"",
+"notes": ""
+},
+"20:18": {
+"n": 2366,
+"ar": "قَالَ هِيَ عَصَايَ أَتَوَكَّؤُاْ عَلَيۡهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِي وَلِيَ فِيهَا مَـَٔارِبُ أُخۡرَىٰ",
+"fr": "Il dit : \"C’est mon bâton sur lequel je m’appuie, qui me sert à effeuiller (les arbres) pour mes moutons et j’en fais d’autres usages.\"",
+"notes": ""
+},
+"20:25": {
+"n": 2373,
+"ar": "قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي",
+"fr": "[Moïse] dit : \"Seigneur ! Ouvre-moi ma poitrine[1],",
+"notes": "[1] Ma poitrine: rends mon cœur apte à recevoir Ta révélation."
+},
+"20:26": {
+"n": 2374,
+"ar": "وَيَسِّرۡ لِيٓ أَمۡرِي",
+"fr": "et facilite ma mission !",
+"notes": ""
+},
+"20:27": {
+"n": 2375,
+"ar": "وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي",
+"fr": "Et dénoue un nœud en ma langue,",
+"notes": ""
+},
+"20:28": {
+"n": 2376,
+"ar": "يَفۡقَهُواْ قَوۡلِي",
+"fr": "afin qu’ils comprennent mes paroles.",
+"notes": ""
+},
+"27:16": {
+"n": 3175,
+"ar": "وَوَرِثَ سُلَيۡمَٰنُ دَاوُۥدَۖ وَقَالَ يَٰٓأَيُّهَا ٱلنَّاسُ عُلِّمۡنَا مَنطِقَ ٱلطَّيۡرِ وَأُوتِينَا مِن كُلِّ شَيۡءٍۖ إِنَّ هَٰذَا لَهُوَ ٱلۡفَضۡلُ ٱلۡمُبِينُ",
+"fr": "Et Salomon hérita de David et dit : \"Ô hommes ! On nous a appris le langage des oiseaux ; et on nous a donné part de toutes choses. C’est là vraiment la grâce évidente.",
+"notes": ""
+},
+"27:18": {
+"n": 3177,
+"ar": "حَتَّىٰٓ إِذَآ أَتَوۡاْ عَلَىٰ وَادِ ٱلنَّمۡلِ قَالَتۡ نَمۡلَةٞ يَٰٓأَيُّهَا ٱلنَّمۡلُ ٱدۡخُلُواْ مَسَٰكِنَكُمۡ لَا يَحۡطِمَنَّكُمۡ سُلَيۡمَٰنُ وَجُنُودُهُۥ وَهُمۡ لَا يَشۡعُرُونَ",
+"fr": "Quand ils arrivèrent à la Vallée des Fourmis, une fourmi dit : \"Ô fourmis ! Entrez dans vos demeures, [de peur] que Salomon et ses armées ne vous écrasent [sous leurs pieds] sans s’en rendre compte !\"",
+"notes": ""
+},
+"27:19": {
+"n": 3178,
+"ar": "فَتَبَسَّمَ ضَاحِكٗا مِّن قَوۡلِهَا وَقَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ",
+"fr": "Il sourit, amusé, par ses propos et dit : \"Permets-moi Seigneur, de rendre grâce pour le bienfait dont Tu m’as comblé ainsi que mes père et mère, et que je fasse une bonne œuvre que Tu agrées et fais-moi entrer, par Ta miséricorde, parmi Tes serviteurs vertueux.\"",
+"notes": ""
+},
+"21:83": {
+"n": 2566,
+"ar": "۞ وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ",
+"fr": "Et Job, quand il implora son Seigneur : \"Le mal m’a touché. Mais Toi, tu es le plus miséricordieux des miséricordieux[1] !\"",
+"notes": "[1] Job fut éprouvé par Allah par les maladies les plus pénibles. Il perdit ses biens et ses enfants, et cependant il ne se plaignît qu’à Allah."
+},
+"21:84": {
+"n": 2567,
+"ar": "فَٱسۡتَجَبۡنَا لَهُۥ فَكَشَفۡنَا مَا بِهِۦ مِن ضُرّٖۖ وَءَاتَيۡنَٰهُ أَهۡلَهُۥ وَمِثۡلَهُم مَّعَهُمۡ رَحۡمَةٗ مِّنۡ عِندِنَا وَذِكۡرَىٰ لِلۡعَٰبِدِينَ",
+"fr": "Nous l’exauçâmes, enlevâmes le mal qu’il avait, lui rendîmes les siens et autant qu’eux avec eux, par miséricorde de Notre part et en tant que rappel aux adorateurs.",
+"notes": ""
+},
+"38:42": {
+"n": 4012,
+"ar": "ٱرۡكُضۡ بِرِجۡلِكَۖ هَٰذَا مُغۡتَسَلُۢ بَارِدٞ وَشَرَابٞ",
+"fr": "Frappe [la terre] de ton pied: voici une eau fraîche pour te laver et voici de quoi boire.",
+"notes": ""
+},
+"38:44": {
+"n": 4014,
+"ar": "وَخُذۡ بِيَدِكَ ضِغۡثٗا فَٱضۡرِب بِّهِۦ وَلَا تَحۡنَثۡۗ إِنَّا وَجَدۡنَٰهُ صَابِرٗاۚ نِّعۡمَ ٱلۡعَبۡدُ إِنَّهُۥٓ أَوَّابٞ",
+"fr": "\"Et prends dans ta main un faisceau de brindilles, puis frappe avec cela[1]. Et ne viole pas ton serment\". Oui, Nous l’avons trouvé vraiment endurant. Quel bon serviteur ! Sans cesse il se repentait.",
+"notes": "[1] Puis frappe (ta femme): il avait juré de battre sa femme, après sa guérison, parce que celle-ci l’a, un jour, importuné."
+},
+"21:87": {
+"n": 2570,
+"ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبٗا فَظَنَّ أَن لَّن نَّقۡدِرَ عَلَيۡهِ فَنَادَىٰ فِي ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+"fr": "Et Jonas (Dhû-Nûn)[1] quand il partit, irrité. Il pensa que Nous n’allions pas l’éprouver. Puis il fit, dans les ténèbres, l’appel que voici : \"Pas de [véritable] divinité à part Toi ! Gloire à Toi ! J’ai été vraiment du nombre des injustes !\"",
+"notes": "[1] Ḏū’n-Nūn: l’homme au poisson, «Jonas». Jonas quitta son peuple en colère, parce que ceux-ci ne croyaient pas en Allah. Il prit le bateau, mais le bateau s’arrêta; et d’après la coutume des marins, ils tirèrent au sort pour connaître le responsable. Le sort tomba sur Jonas, et les marins le jetèrent à l’eau où une baleine le recueillit pour le vomir plus tard sur le rivage. De là, Jonas alla accomplir sa mission à Ninive. La ville se convertit avant que ne vînt un cataclysme annoncé. Elle fut alors épargnée."
+},
+"21:88": {
+"n": 2571,
+"ar": "فَٱسۡتَجَبۡنَا لَهُۥ وَنَجَّيۡنَٰهُ مِنَ ٱلۡغَمِّۚ وَكَذَٰلِكَ نُـۨجِي ٱلۡمُؤۡمِنِينَ",
+"fr": "Nous l’exauçâmes et le sauvâmes de son angoisse. Et c’est ainsi que Nous sauvons les croyants.",
+"notes": ""
+},
+"37:145": {
+"n": 3933,
+"ar": "۞ فَنَبَذۡنَٰهُ بِٱلۡعَرَآءِ وَهُوَ سَقِيمٞ",
+"fr": "Nous le jetâmes sur la terre nue, le corps épuisé.",
+"notes": ""
+},
+"37:146": {
+"n": 3934,
+"ar": "وَأَنۢبَتۡنَا عَلَيۡهِ شَجَرَةٗ مِّن يَقۡطِينٖ",
+"fr": "Et Nous fîmes pousser au-dessus de lui un plant de courge,",
+"notes": ""
+},
+"19:30": {
+"n": 2280,
+"ar": "قَالَ إِنِّي عَبۡدُ ٱللَّهِ ءَاتَىٰنِيَ ٱلۡكِتَٰبَ وَجَعَلَنِي نَبِيّٗا",
+"fr": "Mais [le bébé] dit : \"Je suis vraiment le serviteur d’Allah. Il m’a donné le Livre et m’a désigné Prophète.",
+"notes": ""
+},
+"19:32": {
+"n": 2282,
+"ar": "وَبَرَّۢا بِوَٰلِدَتِي وَلَمۡ يَجۡعَلۡنِي جَبَّارٗا شَقِيّٗا",
+"fr": "et la bonté envers ma mère. Il ne m’a fait ni violent ni malheureux.",
+"notes": ""
 }
 };

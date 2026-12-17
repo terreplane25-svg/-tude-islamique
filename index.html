@@ -82,6 +82,7 @@ p{font-size:42px;line-height:1.35}
 .vue.lettre .ar{font-size:340px;line-height:1.3;color:#1d6b45}
 .lson{font-size:40px;margin-top:14px}
 .arin{font-family:AmiriQuran,"Amiri Quran",serif;font-size:1.3em;unicode-bidi:isolate;display:inline-block}
+.arin.bloc{display:block;text-align:center;margin:8px 0;line-height:1.7}
 .syll{direction:rtl;display:flex;justify-content:center;margin-top:18px}
 .syll span{display:flex;flex-direction:column;align-items:center;margin:0 22px;background:#fff3cf;border-radius:24px;padding:0 22px 10px}
 .syll .ar{font-size:90px;line-height:1.5;font-weight:400}
@@ -212,18 +213,19 @@ p{font-size:42px;line-height:1.35}
 <div id="fete"></div><div id="ecran"></div>
 </div>
 <script>var MONDES=[];</script>
-<script src="data/versets.js?v=10"></script>
-<script src="data/monde1.js?v=10"></script>
-<script src="data/monde2.js?v=10"></script>
-<script src="data/monde3.js?v=10"></script>
-<script src="data/monde4.js?v=10"></script>
-<script src="data/monde5.js?v=10"></script>
-<script src="data/monde6.js?v=10"></script>
-<script src="data/monde7.js?v=10"></script>
-<script src="data/monde8.js?v=10"></script>
-<script src="data/monde9.js?v=10"></script>
-<script src="data/monde10.js?v=10"></script>
-<script src="data/voix.js?v=10"></script>
+<script src="data/versets.js?v=11"></script>
+<script src="data/monde1.js?v=11"></script>
+<script src="data/monde2.js?v=11"></script>
+<script src="data/monde3.js?v=11"></script>
+<script src="data/monde4.js?v=11"></script>
+<script src="data/monde5.js?v=11"></script>
+<script src="data/monde6.js?v=11"></script>
+<script src="data/monde7.js?v=11"></script>
+<script src="data/monde8.js?v=11"></script>
+<script src="data/monde9.js?v=11"></script>
+<script src="data/monde10.js?v=11"></script>
+<script src="data/monde11.js?v=11"></script>
+<script src="data/voix.js?v=11"></script>
 <script>
 /* Le jardin de la foi : programme d'enseignement islamique pour la TV. Code simple (ES5) pour le navigateur de la TV.
    Construit à partir de la leçon pilote v2. Contenu dans data/ : ne pas écrire de verset ou de hadith ici.
@@ -256,6 +258,10 @@ function chameau(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ')
 function kaaba(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-110 0V-190h220V0z" fill="#1a1a22"/><path d="M-110-150h220v26h-220z" fill="#d4a62a"/><path d="M40 0v-80h40V0z" fill="#d4a62a"/></g>'; }
 function pontSvg(n, tot) { var s = '<path d="M0 150V60h150v90zM1050 150V60h150v90z" fill="#8fd694"/><path d="M150 140q450-70 900 0" fill="none" stroke="#3a8fd0" stroke-width="20" opacity=".5"/>', w = 900 / tot; for (var k = 0; k < tot; k++) s += k < n ? '<g class="pousse" style="transform-origin:' + (150 + k * w + w / 2) + 'px 70px"><path d="M' + (154 + k * w) + ' 56h' + (w - 8) + 'v30h-' + (w - 8) + 'z" fill="#a8683a"/><path d="M' + (154 + k * w) + ' 56h' + (w - 8) + '" stroke="#c98a2c" stroke-width="6"/></g>' : '<path d="M' + (154 + k * w) + ' 56h' + (w - 8) + 'v30h-' + (w - 8) + 'z" fill="none" stroke="#a8683a" stroke-width="4" stroke-dasharray="12 10"/>'; return s + '<path d="M150 50V20M1050 50V20" stroke="#8a4b2a" stroke-width="10"/>'; }
 function buisson(c) { return '<circle cx="-70" cy="-50" r="70" fill="' + c + '"/><circle cx="60" cy="-55" r="75" fill="' + c + '"/><circle cx="0" cy="-110" r="80" fill="' + c + '"/><circle cx="-30" cy="-90" r="10" fill="#ff6f9f"/><circle cx="50" cy="-120" r="10" fill="#ff6f9f"/>'; }
+function vagues(y, c) { var d = "M0 " + y; for (var k = 0; k < 8; k++) d += "q40-30 80 0"; return '<path d="' + d + 'V732H0z" fill="' + c + '"/>'; }
+function arche(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-170 0h340l-50 90h-240z" fill="#a8683a"/><path d="M-170 0h340l-8 16h-324z" fill="#8a4b2a"/><path d="M-100-80h200v80h-200z" fill="#d99a4a"/><path d="M-120-80h240l-20-40h-200z" fill="#8a4b2a"/><circle cx="-50" cy="-40" r="14" fill="#fff3b8"/><circle cx="0" cy="-40" r="14" fill="#fff3b8"/><circle cx="50" cy="-40" r="14" fill="#fff3b8"/></g>'; }
+function baleine(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><path d="M-180 20q20-120 200-120t170 110q-10 60-170 70-150 6-200-60z" fill="#4a6fa5"/><path d="M170-10l70-50-10 60 20 50-80-30z" fill="#4a6fa5"/><path d="M-170 40q160 40 330 0q-40 40-170 40t-160-40z" fill="#9fc6ee"/><circle cx="-110" cy="-10" r="11" fill="#fffaf0"/><circle cx="-108" cy="-8" r="5" fill="#173042"/><path d="M-40-100q-10-50 10-70M-30-100q20-40 50-50" stroke="#9fd8ff" stroke-width="9" fill="none" stroke-linecap="round"/></g>'; }
+function fourmi(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><g stroke="#3b2a20" stroke-width="3" fill="none"><path d="M-6 0l-10 14M0 0v16M6 0l10 14M-6 0l-10-12M6 0l10-12M-20-10l-8-14M-16-12l0-16"/></g><circle cx="-20" cy="-6" r="8" fill="#3b2a20"/><circle cx="0" cy="0" r="7" fill="#3b2a20"/><ellipse cx="18" cy="2" rx="12" ry="9" fill="#3b2a20"/></g>'; }
 function oiseau(x, y, t) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + t + ')"><g class="flotte"><ellipse rx="40" ry="30" fill="#ff7a59"/><circle cx="34" cy="-20" r="22" fill="#ff7a59"/><circle cx="40" cy="-24" r="5" fill="#173042"/><path d="M54-18l18 6-18 6z" fill="#ffc52e"/><path d="M-10-6q-20-40-50-20 20 30 50 20z" fill="#ffb04a"/><path d="M-36 10l-28 10 10-22z" fill="#ff7a59"/></g></g>'; }
 function volcanSvg(r, n) {
   var f = r / n, s = '<path d="M40 650L250 300h140l210 350z" fill="' + (r ? "#8a5a3a" : "#6f8a4a") + '"/><path d="M250 300h140l-20 30H270z" fill="' + (r ? "#ff5a2a" : "#57b86b") + '"/>', k;
@@ -274,6 +280,9 @@ function dessin(n) {
   else if (n === "jardin") s += F("#c9f1ef") + '<path d="M0 420Q320 300 640 420V732H0z" fill="#8fd694"/>' + palmier(130, 530, 1.1) + palmier(520, 540, 1.2) + '<path d="M270 400q50-60 100 0c20 90 10 180 80 332H190c70-152 60-242 80-332z" fill="#49b6dc"/><g class="flotte" fill="none" stroke="#dff7ff" stroke-width="9" stroke-linecap="round"><path d="M290 450q15-12 30 0t30 0M270 530q20-14 40 0t40 0 M300 610q20-14 40 0t40 0M240 680q20-14 40 0t40 0"/></g>' + fleur(60, 700, "#ff7a59", .2, 1.3) + fleur(160, 715, "#ff6f9f", .5, 1.1) + fleur(500, 710, "#a37bea", .8, 1.3) + fleur(590, 690, "#ff7a59", 1.1, 1.1);
   else if (n === "desert") s += F("#2f3f86") + etoiles(34) + '<path d="M480 90a56 56 0 1 0 50 82A46 46 0 1 1 480 90z" fill="#fff3b8"/><path d="M0 470Q200 360 400 460T640 420V732H0z" fill="#e0a35c"/><path d="M0 590Q300 490 640 600V732H0z" fill="#f0bd78"/><path d="M110 590L270 380l170 210z" fill="#c9413b"/><path d="M270 380l36 210h-72z" fill="#fff3b8"/><path d="M190 486l-26 104M350 478l40 112" stroke="#ffc52e" stroke-width="10"/>' + palmier(540, 600, 1) + '<g transform="translate(500 660)"><g class="brille"><path d="M0 0q-34-40 0-92 34 52 0 92z" fill="#ff7a59"/><path d="M0 0q-16-20 0-48 16 28 0 48z" fill="#ffd23f"/></g><path d="M-46 4L46 22M46 4L-46 22" stroke="#8a4b2a" stroke-width="14"/></g>';
   else if (/^nuit\d$/.test(n)) { var nb = +n.charAt(4); s += F("#22306b") + etoiles(30) + '<path d="M520 80a60 60 0 1 0 54 88A50 50 0 1 1 520 80z" fill="#fff3b8"/>'; var P = [[150, 200], [330, 140], [250, 330], [450, 290]]; for (k = 0; k < 4; k++) s += k < nb ? '<g class="pousse" style="transform-origin:' + P[k][0] + 'px ' + P[k][1] + 'px;animation-delay:' + (k === nb - 1 ? .3 : 0) + 's">' + etoile(P[k][0], P[k][1], 60, "#ffd23f", "brille") + '</g>' : etoile(P[k][0], P[k][1], 40, "#3d4a8a"); s += '<path d="M0 560Q200 470 400 540T640 520V732H0z" fill="#1d6b45"/><path d="M0 640Q300 580 640 650V732H0z" fill="#16543a"/>'; }
+  else if (n === "arche") s += F("#bfe6f5") + '<g fill="none" stroke-width="22" opacity=".8"><path d="M60 420a260 260 0 0 1 520 0" stroke="#ff7a59"/><path d="M82 420a238 238 0 0 1 476 0" stroke="#ffd23f"/><path d="M104 420a216 216 0 0 1 432 0" stroke="#57b86b"/><path d="M126 420a194 194 0 0 1 388 0" stroke="#49b6dc"/></g><g class="flotte">' + arche(320, 470, 1) + '</g>' + vagues(540, "#3a8fd0") + vagues(600, "#2f78b8");
+  else if (n === "mer") s += F("#22306b") + etoiles(26) + '<path d="M520 80a60 60 0 1 0 54 88A50 50 0 1 1 520 80z" fill="#fff3b8"/>' + vagues(330, "#2f78b8") + '<g class="flotte">' + baleine(320, 470, 1.1) + '</g>' + vagues(560, "#1d4f8a");
+  else if (n === "fourmis") { s += F("#c9f1ef") + '<g class="flotte"><circle cx="510" cy="130" r="64" fill="#ffd23f"/></g><path d="M0 420Q320 330 640 420V732H0z" fill="#8fd694"/><path d="M380 560q80-110 160 0z" fill="#c98a4a"/><ellipse cx="460" cy="552" rx="18" ry="12" fill="#5a3a22"/>'; for (k = 0; k < 5; k++) s += fourmi(70 + k * 66, 606 - k * 8, 1.8); s += '<path d="M0 660Q320 620 640 660V732H0z" fill="#57b86b"/>'; }
   else if (n === "etoile1") s += F("#22306b") + etoiles(20) + etoile(320, 330, 170, "#ffd23f", "brille");
   else if (n === "rocher") s += F("#bfe6f5") + '<g class="flotte"><circle cx="520" cy="120" r="60" fill="#ffd23f"/></g><path d="M0 520Q320 440 640 520V732H0z" fill="#8fd694"/>' + roche(320, 600, 1.5) + '<path d="M300 420q20-30 40 0t0 50-40 0z" fill="#5f5c6c"/>' + graine(320, 446, .8) + fleur(70, 700, "#ff7a59", .3, 1) + fleur(580, 700, "#a37bea", .6, 1);
   else if (n === "arcenciel") { s += F("#bfe6f5"); var C = ["#ff6f6f", "#ffb04a", "#ffe066", "#7cd67c", "#5fb4f0", "#a37bea"]; s += '<g class="pousse" style="transform-origin:320px 560px">'; for (k = 0; k < 6; k++) s += '<path d="M' + (40 + k * 24) + ' 560A' + (280 - k * 24) + ' ' + (280 - k * 24) + ' 0 0 1 ' + (600 - k * 24) + ' 560" fill="none" stroke="' + C[k] + '" stroke-width="26"/>'; s += '</g><g class="flotte" fill="#fffaf0"><path d="M60 300a50 50 0 0 1 70-46 70 70 0 0 1 130-6 54 54 0 0 1 70 52z"/><path d="M360 200a40 40 0 0 1 56-36 56 56 0 0 1 104-4 42 42 0 0 1 56 40z"/></g><path d="M0 560Q320 500 640 560V732H0z" fill="#57b86b"/>' + fleur(120, 690, "#ff7a59", .3, 1.2) + fleur(320, 700, "#ff6f9f", .6, 1.2) + fleur(520, 690, "#a37bea", .9, 1.2); }
@@ -334,6 +343,9 @@ function icone(n) {
   else if (n === "i-kaaba") s += '<circle cx="100" cy="100" r="92" fill="#ffe0a0"/>' + kaaba(100, 160, .52);
   else if (n === "i-oasis") s += '<circle cx="100" cy="100" r="92" fill="#ffe0a0"/><ellipse cx="100" cy="150" rx="60" ry="18" fill="#49b6dc"/>' + palmier(100, 160, .42);
   else if (n === "i-pont") s += '<circle cx="100" cy="100" r="92" fill="#bfe6f5"/><path d="M8 130h184v62H8z" fill="#3a8fd0"/><path d="M30 120h140v16H30z" fill="#a8683a"/><path d="M30 120q70-60 140 0" fill="none" stroke="#8a4b2a" stroke-width="7"/>';
+  else if (n === "i-bateau") s += '<circle cx="100" cy="100" r="92" fill="#bfe6f5"/>' + arche(100, 120, .42) + '<path d="M18 140q20-14 41 0t41 0 41 0 41 0A92 92 0 0 1 18 140z" fill="#3a8fd0"/>';
+  else if (n === "i-baleine") s += '<circle cx="100" cy="100" r="92" fill="#22306b"/>' + baleine(96, 118, .38);
+  else if (n === "i-fourmi") s += '<circle cx="100" cy="100" r="92" fill="#e2f6e2"/>' + fourmi(98, 108, 2.4);
   else if (n === "i-oiseau") s += '<circle cx="100" cy="100" r="92" fill="#c9f1ef"/>' + oiseau(96, 110, 1.3);
   else if (n === "i-salam") s += '<circle cx="100" cy="100" r="92" fill="#e2f6e2"/><path d="M40 50h120q14 0 14 14v56q0 14-14 14H90l-30 26v-26H40q-14 0-14-14V64q0-14 14-14z" fill="#fffaf0" stroke="#1d8a86" stroke-width="7"/><text x="100" y="104" text-anchor="middle" font-family="AmiriQuran,serif" font-size="36" fill="#1d8a86">السلام</text>';
   else if (n === "i-lanterne") s += '<circle cx="100" cy="100" r="92" fill="#2f3f86"/>' + lanterne(100, 0, -10).replace('translate(100 -10)', 'translate(100 -2) scale(.85)');
@@ -420,7 +432,8 @@ function etapes(t) {
   if (t.lettres && t.lettres.length) l.push({ k: "lettres", n: t.lettres.length });
   if (t.tableau && t.tableau.length) l.push({ k: "tableau", n: t.tableau.length });
   if (t.paroles && t.paroles.length) l.push({ k: "paroles", n: t.paroles.length });
-  l.push({ k: "prophete", n: t.prophete.length }, { k: "compagnons", n: t.compagnons.length });
+  if (t.prophete.length) l.push({ k: "prophete", n: t.prophete.length });
+  if (t.compagnons.length) l.push({ k: "compagnons", n: t.compagnons.length });
   if (t.generations && t.generations.length) l.push({ k: "generations", n: t.generations.length });
   if (t.portrait) l.push({ k: "portrait", n: 1 });
   l.push({ k: "jeu", n: 1 }, { k: "quiz", n: t.quiz.length }, { k: "applique", n: 1 }, { k: "fin", n: 1 });
@@ -455,7 +468,7 @@ function texte() {
   if (e.k === "lettres") { var le = t.lettres[etat.i]; return le.nom + ". " + le.son + (le.forme ? " " + le.forme.replace(AR_PAR, "") : "") + (le.hl ? " On lit : " + le.hl.join(", ") + "." : ""); }
   if (e.k === "tableau") return t.tableau[etat.i].titre + ". " + t.tableau[etat.i].lire;
   if (e.k === "paroles") { var pa = t.paroles[etat.i]; return pa.titre + ". " + (pa.tr ? "On dit : " + pa.tr + ". Cela veut dire : " : "") + pa.fr; }
-  if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations") { d = t[e.k][etat.i]; return d.titre + ". " + d.texte; }
+  if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations") { d = t[e.k][etat.i]; return d.titre + ". " + d.texte.replace(AR_PAR, ""); }
   if (e.k === "portrait") return "Petit portrait : " + t.portrait.nom + ". " + t.portrait.texte;
   if (e.k === "jeu") return t.jeu.q;
   if (e.k === "quiz") return phraseQuiz(t.quiz[etat.i]);
@@ -559,7 +572,7 @@ function dessiner(garde) {
     } else if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations" || e.k === "portrait") {
       d = e.k === "portrait" ? { titre: t.portrait.nom, texte: t.portrait.texte, ref: t.portrait.ref, d: t.portrait.d } : t[e.k][etat.i];
       var qui = { prophete: "Ce qu'a enseigné le Prophète", compagnons: "Ce qu'ont fait les compagnons", generations: "Ceux qui ont suivi les compagnons", portrait: "Petit portrait" }[e.k];
-      h = route() + '<div class="page entre"><div class="vue">' + dessin(d.d) + '</div><div class="txt"><div class="qui">' + qui + '</div><h2>' + d.titre + '</h2><p style="margin-top:20px">' + d.texte + '</p><div class="src">Source : ' + d.ref + '</div></div></div>' + bas([btn("prec", "Précédent"), bLire(), btn("suite", "Suivant")]);
+      h = route() + '<div class="page entre"><div class="vue">' + dessin(d.d) + '</div><div class="txt"><div class="qui">' + qui + '</div><h2>' + d.titre + '</h2><p style="margin-top:20px">' + arIn(d.texte) + '</p><div class="src">Source : ' + d.ref + '</div></div></div>' + bas([btn("prec", "Précédent"), bLire(), btn("suite", "Suivant")]);
     } else if (e.k === "jeu") {
       h = route() + '<div class="page plein entre" id="jeu"></div>' + bas([btn("prec", "Précédent"), bLire("Écouter la consigne")]);
     } else if (e.k === "quiz") {
@@ -632,7 +645,7 @@ function repondre(k) { var q = T().quiz[etat.i]; if (k === q.r) verdict(1, "Oui 
 var MELANGE = [2, 0, 3, 1, 5, 4];
 function pilTot(j) { var n = 0; for (var k = 0; k < j.items.length; k++) if (j.items[k].v) n++; return n; }
 var AR_PAR = /\s*\(([\u0600-\u06FF\s]+)\)/g;
-function arIn(t) { return t.replace(AR_PAR, ' <span class="arin" lang="ar" dir="rtl">$1</span>'); }
+function arIn(t) { return t.replace(AR_PAR, function (m, a) { return a.length > 24 ? '<span class="arin bloc" lang="ar" dir="rtl">' + a + '</span>' : ' <span class="arin" lang="ar" dir="rtl">' + a + '</span>'; }); }
 function melange9(n) { var m = [3, 0, 7, 5, 1, 8, 2, 6, 4], l = []; for (var k = 0; k < m.length; k++) if (m[k] < n) l.push(m[k]); for (k = 9; k < n; k++) l.push(k); return l; }
 function trMontre() { document.getElementById("phrase").textContent = T().jeu.items[G.ordre[G.i]].p; }
 function ordreMelange(n) { var m = n > 7 ? [2, 0, 5, 7, 3, 6, 1, 4] : n > 6 ? [2, 0, 5, 3, 6, 1, 4] : MELANGE, l = []; for (var k = 0; k < m.length; k++) if (m[k] < n) l.push(m[k]); return l; }
