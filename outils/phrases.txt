@@ -1,10 +1,13 @@
 v1txi3ogz	Qui part à l'aventure aujourd'hui ?
 v1ydis8n1w	Bonjour Graine de star ! Choisis un thème dans le jardin des signes.
 v18q5e7c22	Bonjour Graine de star ! Choisis un thème dans la maison aux cinq piliers.
+vqaxof424	Bonjour Graine de star ! Choisis un thème dans la montagne du bon caractère.
 v1wh6f831r	Bonjour L'Artiste ! Choisis un thème dans le jardin des signes.
 v1hofefg1x	Bonjour L'Artiste ! Choisis un thème dans la maison aux cinq piliers.
+v1d3eyro1z	Bonjour L'Artiste ! Choisis un thème dans la montagne du bon caractère.
 vp6fxbl1v	Bonjour Le Tempétueux ! Choisis un thème dans le jardin des signes.
 vcz85ke21	Bonjour Le Tempétueux ! Choisis un thème dans la maison aux cinq piliers.
+v50j08623	Bonjour Le Tempétueux ! Choisis un thème dans la montagne du bon caractère.
 vy9830o57	Al-Fatiha, l'ouverture. Le Coran est le livre d'Allah. Il est fait de chapitres, qu'on appelle des sourates. La première sourate s'appelle Al-Fatiha : l'ouverture. Viens ouvrir la porte !
 vj6efqc1o	On commence avec le nom d'Allah. Sa miséricorde est immense.
 v1v1ya52a	On remercie et on loue Allah. C'est Lui qui a tout créé et qui prend soin de tout.
@@ -208,6 +211,25 @@ vyvksyx1s	Presque ! Au coucher du soleil, c'est Al-Maghrib. Essaie encore.
 v1t0h4zu19	Oui ! Allah aime la prière faite à son heure.
 v169roka1s	Presque ! Allah aime la prière faite à son heure. Essaie encore.
 v10u1gib1h	Bravo ! Tu connais les cinq prières et leurs moments.
+v14hr3qr3o	Comment on prie. Le Prophète a appris aux gens comment prier. Aujourd'hui, on apprend les gestes de la prière, pas à pas, calmement.
+v1vvp1nu2i	Allah nous dit : inclinez-vous, prosternez-vous, adorez votre Seigneur, et faites le bien.
+vs4sxdf15	Les croyants sont heureux et réussissent.
+v1wbqr2a28	Ce sont ceux qui prient avec humilité : ils sont calmes, et ils pensent à Allah.
+v1qll8i29g	Comment priait le Prophète. Aïcha a raconté que le Prophète, paix et bénédiction sur lui, commençait la prière en disant « Allahu akbar », puis il récitait Al-Fatiha. Il s'inclinait, la tête au niveau du dos. Il se relevait bien droit avant de se prosterner. Entre deux prosternations, il s'asseyait. Et il finissait la prière par le salam.
+v190j8htac	Retourne prier !. Un homme a prié très vite. Le Prophète lui a dit : « Retourne prier, car tu n'as pas prié. » C'est arrivé trois fois. Alors l'homme a dit : « Apprends-moi. » Le Prophète lui a appris : dire « Allahu akbar », réciter du Coran, s'incliner calmement, se relever bien droit, se prosterner calmement, s'asseoir calmement. Et faire pareil dans toute la prière.
+vuddh2p17	Remets les gestes de la prière dans l'ordre
+v11knfc2h	Comment commence-t-on la prière ? En disant « Allahu akbar » ? En chantant ? En courant ?
+v1pquzxe2s	Comment faut-il prier ? Calmement, sans se presser ? Le plus vite possible ? En parlant aux autres ?
+v1etqxwy1o	Combien d'unités a la prière du Fajr ? Deux ? Quatre ? Dix ?
+v1wy9bvo1l	À moi de jouer ! Je prie calmement : je ne me presse pas.
+vwtdeg948	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Priez ensemble deux unités, lentement. Un parent dit chaque geste à voix haute.
+vfbcrnc1j	Oui ! On commence la prière en disant « Allahu akbar ».
+v746z5422	Presque ! On commence la prière en disant « Allahu akbar ». Essaie encore.
+v1p8dk2h1q	Oui ! Le Prophète a appris à prier calmement, sans se presser.
+vpwwhrd29	Presque ! Le Prophète a appris à prier calmement, sans se presser. Essaie encore.
+vkbtou22o	Oui ! La prière du Fajr a deux unités. Al-Maghrib en a trois, et les trois autres en ont quatre.
+voazr8q37	Presque ! La prière du Fajr a deux unités. Al-Maghrib en a trois, et les trois autres en ont quatre. Essaie encore.
+v8kzf8v2k	Bravo ! Tu connais les gestes d'une unité de prière. À la fin de la prière, on dit le salam.
 v1qjt7l84s	Le Ramadan. Ramadan est un mois spécial. Les grands jeûnent : ils ne mangent pas et ne boivent pas, de l'aube au coucher du soleil. Les petits enfants n'y sont pas obligés.
 vobm61q3e	Allah a demandé aux croyants de jeûner, comme aux croyants d'avant. Le jeûne aide à faire attention et à bien se conduire.
 vmqxrsl40	Le Coran est descendu pendant le mois de Ramadan. Celui qui est malade ou en voyage peut jeûner plus tard. Allah veut nous rendre la vie facile.
@@ -270,6 +292,138 @@ vp2nyv81d	Oui ! On revient pur, comme le jour où on est né.
 v13w9m6s1w	Presque ! On revient pur, comme le jour où on est né. Essaie encore.
 v1ob98ol18	Bravo ! La caravane est arrivée à La Mecque.
 vk3felm1c	Ce n'est pas sur le chemin. Suis les pointillés.
+v8fnew33b	Dire la vérité. Dire la vérité, c'est comme allumer une lumière sur son chemin. Viens éclairer le chemin de la vérité !
+v1xq01ca1t	Allah demande aux croyants d'être avec ceux qui disent la vérité.
+vu6wgkl63	La vérité mène au bien. Le Prophète, paix et bénédiction sur lui, a dit que la vérité mène au bien, et que le bien mène au Paradis. Celui qui dit toujours la vérité devient quelqu'un de vrai. Et le mensonge mène au mal.
+v1wgtjyc8f	Ka'b dit la vérité. Un jour, Ka'b n'est pas parti avec le Prophète, alors qu'il aurait pu. Au retour, beaucoup de gens ont inventé des excuses. Ka'b, lui, a dit la vérité : « Je n'avais aucune excuse. » C'était difficile. Mais Allah lui a pardonné, et Ka'b a dit : « Allah m'a sauvé grâce à la vérité. »
+v1tjbfzb6r	Petit portrait : Ka'b ibn Malik. Ka'b ibn Malik était un compagnon du Prophète. Il parlait très bien, et il aurait pu inventer une belle excuse. Mais il a choisi de dire la vérité. Ensuite, il a décidé de toujours dire la vérité, toute sa vie.
+v1em0uqh13	Que fais-tu ? Choisis la bonne réponse.
+v14yh281f	Où mène la vérité ? Au bien ? Au mal ? Nulle part ?
+v13yssw828	Qu'a fait Ka'b ? Il a dit la vérité ? Il a inventé une excuse ? Il s'est caché ?
+v1gz5j1j28	Si je fais une bêtise, je… dis la vérité ? accuse quelqu'un d'autre ? me cache ?
+v5us8hq23	À moi de jouer ! Si je fais une bêtise, je le dis, même si c'est difficile.
+v1se22055a	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Toute la journée, dis la vérité, même pour les petites choses. Le soir, racontez-vous un moment où c'était difficile.
+v5coqd3t	Oui ! La vérité mène au bien.
+v1xgenif1c	Presque ! La vérité mène au bien. Essaie encore.
+vi9f39d1i	Oui ! Ka'b a dit la vérité, même si c'était difficile.
+viw938x21	Presque ! Ka'b a dit la vérité, même si c'était difficile. Essaie encore.
+vjri2901c	Oui ! Je dis la vérité, même si c'est difficile.
+vfb7ayc1v	Presque ! Je dis la vérité, même si c'est difficile. Essaie encore.
+viu2umv1c	Bravo ! Le chemin de la vérité est tout éclairé.
+v1whiam01c	Hmm… est-ce que c'est la vérité ? Essaie encore.
+v181x6jx37	Tu as cassé un verre. Maman demande : qui l'a cassé ? Je dis : c'est moi, pardon. Ou bien : Je dis : c'est le chat.
+vxyduzd3n	Tu n'as pas encore rangé ta chambre. Papa demande si c'est fait. Je dis : oui, c'est fait. Ou bien : Je dis : pas encore, j'y vais.
+vy8fm0p30	Tu trouves une pièce par terre, à l'école. Je la donne à la maîtresse. Ou bien : Je dis que c'est la mienne.
+vy174844b	L'intention, puis l'action. Avant de faire une action, on a une idée dans le cœur : c'est l'intention. Une bonne intention allume une lumière dans le cœur.
+vl77d442a	Allah nous demande de L'adorer avec un cœur sincère : on fait les choses pour Lui.
+v100kcrt50	Tout dépend de l'intention. Le Prophète, paix et bénédiction sur lui, a dit que la récompense des actions dépend de l'intention. Chacun reçoit selon ce qu'il voulait dans son cœur.
+v1xgsmnr54	Umar transmet le hadith. Ce hadith, c'est Umar ibn al-Khattab qui l'a entendu du Prophète, et qui l'a transmis. L'imam al-Bukhari l'a placé tout au début de son grand livre de hadiths.
+vxkh9jz1i	Pour Allah, ou pour frimer ? Allume la bonne lanterne.
+v6n9n812f	De quoi dépend la récompense d'une action ? De l'intention ? De la couleur ? Du bruit ?
+v1mme5fk1h	Qui a transmis ce hadith ? Umar ? Un roi ? Personne ?
+v1g0x6yd2d	Une bonne action faite en secret… compte pour Allah ? ne compte pas ? est interdite ?
+vhga64z2g	À moi de jouer ! Avant de faire quelque chose de bien, je pense : je le fais pour Allah.
+v3he0gr3u	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Fais une bonne action en secret, sans la raconter. Allah la voit.
+v1v6t3cv16	Oui ! La récompense dépend de l'intention.
+vm6paof1p	Presque ! La récompense dépend de l'intention. Essaie encore.
+v1qr9xwa1d	Oui ! C'est Umar ibn al-Khattab qui l'a transmis.
+v1ewfway1w	Presque ! C'est Umar ibn al-Khattab qui l'a transmis. Essaie encore.
+v1o712s721	Oui ! Allah voit tout : une bonne action faite en secret compte pour Lui.
+vli66932k	Presque ! Allah voit tout : une bonne action faite en secret compte pour Lui. Essaie encore.
+v1cr61da1c	Bravo ! Tu sais reconnaître une bonne intention.
+vct1n9o12	J'aide Mamie, sans le dire à personne.
+vjvutau12	Je prie seulement quand on me regarde.
+vntvdid19	Je donne un jouet pour faire plaisir à Allah.
+v79lzpb1k	Je partage seulement pour qu'on dise que je suis génial.
+v1ryyaz91s	Je range ma chambre pour faire plaisir à mes parents et à Allah.
+v9zcqwdn	Oui, c'est pour Allah !
+v1nueya5n	Oui, c'est pour frimer.
+v1u5cccp3e	Maîtriser sa colère. La colère, c'est comme un volcan qui veut exploser. Mais on peut le calmer ! Viens apprendre comment.
+vu20xqf20	Allah aime ceux qui retiennent leur colère et qui pardonnent aux autres.
+vtza1gc6i	Ne te mets pas en colère. Un homme a demandé un conseil au Prophète, paix et bénédiction sur lui. Il a répondu : « Ne te mets pas en colère. » L'homme a redemandé plusieurs fois, et le Prophète a répété : « Ne te mets pas en colère. »
+vuisdn94b	Le vrai fort. Le Prophète a dit : le fort, ce n'est pas celui qui fait tomber les autres. Le vrai fort, c'est celui qui se maîtrise quand il est en colère.
+vlgh9cj8g	Abu Bakr et Umar font la paix. Un jour, Abu Bakr et Umar se sont disputés. Abu Bakr a parlé durement. Puis il l'a regretté, et il a demandé pardon. Umar a d'abord refusé. Puis lui aussi l'a regretté, et il est parti chercher Abu Bakr. Et Abu Bakr a dit au Prophète : « C'est moi qui avais le plus tort. »
+v106wcda5k	Petit portrait : Abu Bakr et Umar. Abu Bakr et Umar étaient deux grands amis du Prophète. Même les meilleurs amis peuvent se disputer. Mais eux, ils ont vite regretté, et chacun a voulu faire la paix.
+vbzp2cz1o	Le volcan est en colère ! Touche « Respire » pour le calmer.
+vmumkzn2h	Qui est vraiment fort ? Celui qui se maîtrise ? Celui qui crie le plus ? Celui qui tape ?
+v1puqwue2l	Quel conseil le Prophète a-t-il répété ? Ne te mets pas en colère ? Cours vite ? Mange bien ?
+v1ab0fyg2o	Après la dispute, Abu Bakr et Umar… ont fait la paix ? ne se sont plus parlé ? ont crié encore ?
+v1hm9s6q2g	À moi de jouer ! Quand je suis en colère, je respire doucement, et je me tais un moment.
+v1rno9mg3k	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Une journée entière sans crier, pour toute la famille !
+v10e5igy1i	Oui ! Le vrai fort se maîtrise quand il est en colère.
+v1mp2oi21	Presque ! Le vrai fort se maîtrise quand il est en colère. Essaie encore.
+v6c6u171d	Oui ! Il a répété : « Ne te mets pas en colère. »
+vq9lr0b1w	Presque ! Il a répété : « Ne te mets pas en colère. » Essaie encore.
+vyr71vh1c	Oui ! Ils ont regretté, et ils ont fait la paix.
+vtm82od1v	Presque ! Ils ont regretté, et ils ont fait la paix. Essaie encore.
+vitb5431y	Bravo ! Le volcan est tout calme. Quand je suis en colère, je respire.
+vjqyckb39	La patience. Une plante ne pousse pas en un jour. Il faut attendre, et prendre soin d'elle. Ça s'appelle la patience.
+v1a0krfz3b	Quand c'est difficile, on demande l'aide d'Allah, avec la patience et la prière. Allah est avec ceux qui sont patients.
+vbp7a516q	Tout est un bien. Le Prophète, paix et bénédiction sur lui, a dit que tout est un bien pour le croyant. Quand il est content, il remercie Allah : c'est un bien pour lui. Quand il a un souci et qu'il est patient : c'est aussi un bien pour lui.
+v1tw2gbo4p	Même une petite épine. Le Prophète a dit que quand un musulman est fatigué, malade ou triste, même pour une petite épine qui le pique, Allah efface un peu de ses fautes.
+v1wpxqxl6k	Les pas de Bilal. Un matin, le Prophète a dit à Bilal : « J'ai entendu tes pas devant moi au Paradis. Quelle bonne action fais-tu ? » Bilal a répondu : « Chaque fois que je fais mes ablutions, le jour ou la nuit, je prie un peu après. »
+viz5myb5c	Petit portrait : Bilal. Bilal était un compagnon du Prophète. Il faisait une petite bonne action, encore et encore, sans jamais s'arrêter. Petit à petit, une petite action devient très grande.
+v1ebho3z1g	Attends que le fruit soit bien mûr, puis cueille-le.
+v10w9x9w2d	Avec qui est Allah ? Avec les patients ? Avec ceux qui se plaignent ? Avec personne ?
+v1k7ik3u2b	Que faisait Bilal après ses ablutions ? Il priait un peu ? Il dormait ? Il jouait ?
+v1gsqz9620	Quand j'attends mon tour, je… reste patient ? pousse les autres ? crie ?
+v193gwag2t	À moi de jouer ! Quand je dois attendre, je reste calme, et je dis : « Allah est avec les patients. »
+v1b4d7tu41	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Attends ton tour sans te plaindre : à table, pour jouer, ou pour parler.
+vhi65vm18	Oui ! Allah est avec ceux qui sont patients.
+verefm1r	Presque ! Allah est avec ceux qui sont patients. Essaie encore.
+vrvm9621c	Oui ! Bilal priait un peu après chaque ablution.
+vpy6dx61v	Presque ! Bilal priait un peu après chaque ablution. Essaie encore.
+vdnpmbrw	Oui ! Je reste patient et calme.
+vk0156f1f	Presque ! Je reste patient et calme. Essaie encore.
+v1g728zi1n	Bravo ! Tu as attendu le bon moment. Ça, c'est la patience.
+v1qzfzoj15	Patience ! Le fruit n'est pas encore mûr.
+v10bd1va3o	Les belles paroles. Les mots peuvent être des fleurs, ou des épines. Une parole gentille fait du bien. Une parole méchante fait mal.
+v1gq589e37	On ne se moque pas des autres, et on ne donne pas de surnoms méchants. Peut-être que l'autre est meilleur que nous.
+v184903h1a	Allah demande de dire les plus belles paroles.
+v1qe1rfe4g	Dire du bien, ou se taire. Le Prophète, paix et bénédiction sur lui, a dit : celui qui croit en Allah et au Jour dernier, qu'il dise du bien, ou qu'il se taise.
+vtbvv5g5b	Dix ans sans un mot dur. Anas a servi le Prophète pendant dix ans. Il a raconté que le Prophète ne lui a jamais dit « Ouf ! », et qu'il ne lui a jamais reproché : « Pourquoi as-tu fait ça ? »
+v1b4zzub4x	Petit portrait : Anas ibn Malik. Anas ibn Malik a aidé le Prophète pendant dix ans. Il a vu que le Prophète parlait toujours avec douceur, même quand quelque chose n'allait pas.
+v10atoyr1f	Mot fleur, ou mot épine ? Allume la bonne lanterne.
+v1ec36hp28	Que fait-on si on n'a rien de bien à dire ? On se tait ? On crie ? On se moque ?
+v1sbnf6h27	Combien de temps Anas a-t-il servi le Prophète ? Dix ans ? Un jour ? Cent ans ?
+v1p4r8o61i	Lequel est un mot fleur ? Merci ? T'es nul ? Va-t'en ?
+v6bzxtv23	À moi de jouer ! Avant de parler, je me demande : est-ce que c'est gentil ?
+v1r06zwe3s	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Fais un compliment à chaque personne de la famille aujourd'hui.
+v1fjfvx510	Oui ! On dit du bien, ou on se tait.
+v1yxl6ax1j	Presque ! On dit du bien, ou on se tait. Essaie encore.
+v5feel21b	Oui ! Anas a servi le Prophète pendant dix ans.
+v15a5pty1u	Presque ! Anas a servi le Prophète pendant dix ans. Essaie encore.
+vbo2zj2x	Oui ! « Merci » est un mot fleur.
+vgszs9a1g	Presque ! « Merci » est un mot fleur. Essaie encore.
+v4k4nkf1b	Bravo ! Ton jardin de mots est plein de fleurs.
+v18fv026g	Merci beaucoup !
+v170um9ia	T'es nul !
+vufqwk8o	Tu veux jouer avec moi ?
+v18tjwypw	Va-t'en, je ne veux pas de toi !
+vuwtdeuj	Bravo, c'est joli !
+vj6bf8az	Pardon, je ne l'ai pas fait exprès.
+vb5azawp	Oui, c'est un mot fleur !
+vo3tihwo	Oui, c'est un mot épine.
+vtzx0sd3p	Le sourire et le bon caractère. Un sourire, c'est comme un petit soleil. Il réchauffe le cœur des autres. Et c'est une bonne action !
+v1wrhe6d1i	Allah dit au Prophète qu'il a un caractère magnifique.
+v19156pv4r	Les meilleurs. Le Prophète, paix et bénédiction sur lui, ne disait jamais de gros mots. Il disait : « Les meilleurs d'entre vous sont ceux qui ont le meilleur caractère. »
+v10l7wi35k	Un sourire est une aumône. Le Prophète a dit que sourire à son frère est une aumône. Montrer le chemin à quelqu'un qui est perdu, enlever une pierre ou une épine du chemin : ce sont aussi des aumônes.
+vfa79i4r	Son caractère, c'était le Coran. Un homme a demandé à Aïcha comment était le caractère du Prophète. Elle a répondu : « Tu lis le Coran ? Son caractère, c'était le Coran. »
+v1nuzht74s	Ibn al-Mubarak explique. Abdullah ibn al-Mubarak a expliqué ce qu'est le bon caractère : un visage souriant, faire de son mieux pour le bien, et ne faire de mal à personne.
+v13m2bo06a	Petit portrait : Abdullah ibn al-Mubarak. Abdullah ibn al-Mubarak était un savant qui a vécu bien après les compagnons. Il a expliqué le bon caractère avec trois choses simples : sourire, faire le bien, et ne pas faire de mal.
+v5ahj5u12	Retrouve les paires de bonnes actions.
+vwjbqfm1s	Sourire à son frère, c'est… une aumône ? une bêtise ? interdit ?
+v1wrxwvj2p	Qui sont les meilleurs ? Ceux qui ont le meilleur caractère ? Les plus riches ? Les plus grands ?
+vh300kh2b	Selon Aïcha, le caractère du Prophète, c'était… le Coran ? la colère ? la fatigue ?
+vvblvj21j	À moi de jouer ! Je souris aux gens : c'est une aumône.
+v1qobw923r	Bravo ! Une nouvelle fleur pousse dans ton jardin. Ton défi en famille : Offre cinq sourires aujourd'hui, et compte-les avec un parent.
+v9ceqov15	Oui ! Sourire à son frère est une aumône.
+vpc4dyn1o	Presque ! Sourire à son frère est une aumône. Essaie encore.
+v5vg3o51a	Oui ! Les meilleurs ont le meilleur caractère.
+vjwkr1h1t	Presque ! Les meilleurs ont le meilleur caractère. Essaie encore.
+v139rmit1g	Oui ! Aïcha a dit : son caractère, c'était le Coran.
+vj6vs6t1z	Presque ! Aïcha a dit : son caractère, c'était le Coran. Essaie encore.
+v2yzyc21b	Bravo ! Tu as trouvé toutes les bonnes actions.
 vbr72wci	Oui ! Et ensuite ?
 v19w2tiu1w	Pas encore celle-ci. Regarde bien les images et cherche la suivante.
 vb9f9f5h	Oui, c'est vrai !
@@ -282,3 +436,8 @@ v1ftxjrx1b	Encore une fois : où est la graine maintenant ?
 v1jwupjb13	Non, ce n'est pas un pilier de l'islam.
 va7rg6dn	Une datte pour ce bol !
 v9z6hc7p	Oui ! La caravane avance.
+v1etmvkbm	Oui ! C'est la vérité.
+v3ue3e4u	Inspire… et souffle doucement.
+v4519a111	Bien ! Ces deux cartes vont ensemble.
+vv1hp5h19	Pas pareilles. Regarde bien et essaie encore.
+v12ke6bn1a	Encore un fruit ! Attends qu'il soit bien mûr.

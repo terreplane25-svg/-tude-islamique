@@ -98,6 +98,35 @@ MONDES.push({
       parent: ["Les moments sont simplifiés (« l'après-midi » pour Al-Asr) ; les heures exactes dépendent du lieu et de la saison.", "La parole d'Umar tirée du Muwatta (n° 6) prévue au dossier est jugée faible (mauquf da'if, Salim al-Hilali) : remplacée par al-Bukhari 527.", "al-Bukhari 521 parle de l'ange Gabriel qui enseigne les heures : la leçon ne le raconte pas.", "al-Bukhari 527 cite ensuite une troisième action ; la leçon s'arrête aux deux premières."]
     },
     {
+      id: "tp", titre: "Comment on prie", court: "Comment on prie", decor: "tapis", icone: "i-tapis",
+      but: "Le Prophète a appris aux gens comment prier. Aujourd'hui, on apprend les gestes de la prière, pas à pas, calmement.",
+      coran: [
+        { v: "22:77", d: "tapis", simple: "Allah nous dit : inclinez-vous, prosternez-vous, adorez votre Seigneur, et faites le bien." },
+        { v: "23:1", d: "jardin", simple: "Les croyants sont heureux et réussissent." },
+        { v: "23:2", d: "lanternes", simple: "Ce sont ceux qui prient avec humilité : ils sont calmes, et ils pensent à Allah." }
+      ],
+      prophete: [
+        { titre: "Comment priait le Prophète", d: "tapis", ref: "Muslim 498",
+          texte: "Aïcha a raconté que le Prophète, " + PSL + ", commençait la prière en disant « Allahu akbar », puis il récitait Al-Fatiha. Il s'inclinait, la tête au niveau du dos. Il se relevait bien droit avant de se prosterner. Entre deux prosternations, il s'asseyait. Et il finissait la prière par le salam." }
+      ],
+      compagnons: [
+        { titre: "Retourne prier !", d: "maison", ref: "al-Bukhari 757",
+          texte: "Un homme a prié très vite. Le Prophète lui a dit : « Retourne prier, car tu n'as pas prié. » C'est arrivé trois fois. Alors l'homme a dit : « Apprends-moi. » Le Prophète lui a appris : dire « Allahu akbar », réciter du Coran, s'incliner calmement, se relever bien droit, se prosterner calmement, s'asseoir calmement. Et faire pareil dans toute la prière." }
+      ],
+      generations: [],
+      jeu: { type: "ordre", q: "Remets les gestes de la prière dans l'ordre",
+        items: [{ i: "p-takbir", t: "Allahu akbar" }, { i: "livre", t: "Réciter Al-Fatiha" }, { i: "p-ruku", t: "S'incliner" }, { i: "p-debout", t: "Se relever" }, { i: "p-sujud", t: "Se prosterner" }, { i: "p-assis", t: "S'asseoir" }],
+        bravo: "Bravo ! Tu connais les gestes d'une unité de prière. À la fin de la prière, on dit le salam." },
+      quiz: [
+        { q: "Comment commence-t-on la prière ?", c: ["En disant « Allahu akbar »", "En chantant", "En courant"], r: 0, e: "On commence la prière en disant « Allahu akbar »." },
+        { q: "Comment faut-il prier ?", c: ["Calmement, sans se presser", "Le plus vite possible", "En parlant aux autres"], r: 0, e: "Le Prophète a appris à prier calmement, sans se presser." },
+        { q: "Combien d'unités a la prière du Fajr ?", c: ["Deux", "Quatre", "Dix"], r: 0, e: "La prière du Fajr a deux unités. Al-Maghrib en a trois, et les trois autres en ont quatre." }
+      ],
+      applique: "Je prie calmement : je ne me presse pas.",
+      defi: "Priez ensemble deux unités, lentement. Un parent dit chaque geste à voix haute.",
+      parent: ["Thème ajouté à la demande du parent. Il ne garde que ce qui est commun à toutes les écoles (Muslim 498, al-Bukhari 757).", "Pas abordés, car ils changent selon l'école : la position et le lever des mains, ce qu'on dit dans chaque position, la façon de s'asseoir, la récitation derrière l'imam.", "Nombre d'unités (Fajr 2, Zuhr 4, Asr 4, Maghrib 3, Isha 4) : accord de toutes les écoles.", "Les gestes sont montrés par des flèches sur un tapis, sans personne : c'est au parent de les montrer en vrai."]
+    },
+    {
       id: "t10", titre: "Le Ramadan", court: "Le Ramadan", decor: "ramadan", icone: "i-lune",
       but: "Ramadan est un mois spécial. Les grands jeûnent : ils ne mangent pas et ne boivent pas, de l'aube au coucher du soleil. Les petits enfants n'y sont pas obligés.",
       coran: [

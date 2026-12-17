@@ -228,5 +228,59 @@ var CORAN={
 "ar": "وَأَذِّن فِي ٱلنَّاسِ بِٱلۡحَجِّ يَأۡتُوكَ رِجَالٗا وَعَلَىٰ كُلِّ ضَامِرٖ يَأۡتِينَ مِن كُلِّ فَجٍّ عَمِيقٖ",
 "fr": "Et fais aux gens une annonce pour le pèlerinage (Al Hajj[1]). Ils viendront à toi, à pied, et aussi sur toute monture, venant de tout chemin éloigné,",
 "notes": "[1] Le Ḥajj: le pèlerinage à la Mecque."
+},
+"22:77": {
+"n": 2672,
+"ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱرۡكَعُواْ وَٱسۡجُدُواْۤ وَٱعۡبُدُواْ رَبَّكُمۡ وَٱفۡعَلُواْ ٱلۡخَيۡرَ لَعَلَّكُمۡ تُفۡلِحُونَ۩",
+"fr": "Ô vous qui croyez ! Inclinez-vous, prosternez-vous, adorez votre Seigneur, et faites le bien ! Peut-être réussirez-vous[1] !",
+"notes": "[1] A ce verset on se prosterne."
+},
+"23:1": {
+"n": 2674,
+"ar": "قَدۡ أَفۡلَحَ ٱلۡمُؤۡمِنُونَ",
+"fr": "Bienheureux sont certes les croyants[1],",
+"notes": "[1] Heureux: dans toutes les phases de la vie ici-bas et dans l’au-delà."
+},
+"23:2": {
+"n": 2675,
+"ar": "ٱلَّذِينَ هُمۡ فِي صَلَاتِهِمۡ خَٰشِعُونَ",
+"fr": "ceux qui sont humbles dans leur prière (As-Salât),",
+"notes": ""
+},
+"9:119": {
+"n": 1354,
+"ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّٰدِقِينَ",
+"fr": "Ô vous qui croyez ! Craignez Allah et soyez avec les véridiques !",
+"notes": ""
+},
+"3:134": {
+"n": 427,
+"ar": "ٱلَّذِينَ يُنفِقُونَ فِي ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِۗ وَٱللَّهُ يُحِبُّ ٱلۡمُحۡسِنِينَ",
+"fr": "qui dépensent dans l’aisance et dans l’adversité, qui dominent leur rage et pardonnent à autrui - car Allah aime les bienfaisants ;",
+"notes": ""
+},
+"2:153": {
+"n": 160,
+"ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ",
+"fr": "Ô les croyants! Cherchez assistance dans l’endurance et la prière (As-Salât). Car Allah est avec les endurants.",
+"notes": ""
+},
+"49:11": {
+"n": 4623,
+"ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا يَسۡخَرۡ قَوۡمٞ مِّن قَوۡمٍ عَسَىٰٓ أَن يَكُونُواْ خَيۡرٗا مِّنۡهُمۡ وَلَا نِسَآءٞ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيۡرٗا مِّنۡهُنَّۖ وَلَا تَلۡمِزُوٓاْ أَنفُسَكُمۡ وَلَا تَنَابَزُواْ بِٱلۡأَلۡقَٰبِۖ بِئۡسَ ٱلِٱسۡمُ ٱلۡفُسُوقُ بَعۡدَ ٱلۡإِيمَٰنِۚ وَمَن لَّمۡ يَتُبۡ فَأُوْلَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ",
+"fr": "Ô vous qui avez cru ! Qu’un groupe ne se raille pas d’un autre groupe : ceux-ci sont peut-être meilleurs qu’eux. Et que des femmes ne se raillent pas d’autres femmes: celles-ci sont peut-être meilleures qu’elles. Ne vous dénigrez pas et ne vous lancez pas mutuellement des sobriquets (injurieux). Quel vilain mot que \"perversion\" lorsqu’on a déjà la foi[1]. Et quiconque ne se repent pas... Ceux-là sont les injustes.",
+"notes": "[1] Il n’est pas permis d’être taxé de pervers quand on a la foi."
+},
+"17:53": {
+"n": 2082,
+"ar": "وَقُل لِّعِبَادِي يَقُولُواْ ٱلَّتِي هِيَ أَحۡسَنُۚ إِنَّ ٱلشَّيۡطَٰنَ يَنزَغُ بَيۡنَهُمۡۚ إِنَّ ٱلشَّيۡطَٰنَ كَانَ لِلۡإِنسَٰنِ عَدُوّٗا مُّبِينٗا",
+"fr": "Et dis à Mes serviteurs d’exprimer les meilleures paroles, car le Diable (Satan) sème la discorde parmi eux. Le Diable (Satan) est certes, pour l’homme, un ennemi déclaré.",
+"notes": ""
+},
+"68:4": {
+"n": 5275,
+"ar": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٖ",
+"fr": "Et tu es certes, d’une moralité éminente.",
+"notes": ""
 }
 };
