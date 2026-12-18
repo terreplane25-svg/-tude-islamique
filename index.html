@@ -25,7 +25,7 @@ h2{font-size:54px;line-height:1.12;font-weight:700}
 p{font-size:42px;line-height:1.35}
 .b{font-family:inherit;font-weight:700;font-size:38px;line-height:1.2;color:var(--encre);background:var(--creme);border:0;border-bottom:8px solid #e2cfa4;border-radius:30px;padding:18px 34px;min-height:92px;cursor:pointer;outline:0;text-align:center}
 .f{background:var(--safran)!important;border-color:#d99400!important;box-shadow:0 0 0 7px var(--creme),0 0 0 15px var(--encre);transform:scale(1.05)}
-.bas{position:absolute;left:0;right:0;bottom:8px;text-align:center}
+.bas{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;align-items:flex-end}
 .bas .b{margin:0 14px}
 .centre{text-align:center}
 .profils{display:flex;justify-content:center;margin-top:44px}
@@ -78,8 +78,12 @@ p{font-size:42px;line-height:1.35}
 .tabl td{padding:12px 26px;border-top:3px solid #e2cfa4;text-align:center}
 .tabl td:first-child{text-align:left;font-weight:700}
 .tnote{font-size:34px;margin-top:16px;color:#1d6b45}
-.vue.lettre{display:flex;align-items:center;justify-content:center;background:#fff1d6}
+.vue.lettre{display:flex;align-items:center;justify-content:center;background:#fff1d6;overflow:hidden}
 .vue.lettre .ar{font-size:340px;line-height:1.3;color:#1d6b45}
+.vue.lettre .ar.mot{font-size:180px}
+.syll.cachee i{visibility:hidden}
+.syll.formes .ar{font-size:160px;line-height:1.35}.syll.formes span{padding:0 30px 12px 50px;min-width:190px}.syll.formes i{position:relative;z-index:1}
+.phrase .arin{display:block;font-size:2.6em;line-height:1.35;margin:0 0 6px}.phrase .arin.bloc{font-size:2.2em;line-height:1.5;margin:0}
 .lson{font-size:40px;margin-top:14px}
 .arin{font-family:AmiriQuran,"Amiri Quran",serif;font-size:1.3em;unicode-bidi:isolate;display:inline-block}
 .arin.bloc{display:block;text-align:center;margin:8px 0;line-height:1.7}
@@ -121,9 +125,9 @@ p{font-size:42px;line-height:1.35}
 .tuile .tn{display:block;font-size:30px;color:#a8401f}
 .tuile .tt{display:block;font-size:40px;line-height:1.1}
 .tuile .tf{position:absolute;right:18px;bottom:16px;width:76px;height:96px}
-.jardin{display:flex;justify-content:center;align-items:flex-end;height:120px;margin-top:6px}
+.jardin{display:flex;justify-content:center;align-items:flex-end;height:100px;margin-top:4px}
 .jardin span{font-size:34px;font-weight:700;margin-right:20px;align-self:center}
-.jardin svg{width:80px;height:110px;margin:0 8px}
+.jardin svg{width:70px;height:96px;margin:0 8px}
 /* jeux */
 .ordre,.images{display:flex;flex-wrap:wrap;justify-content:center;margin-top:12px}
 .carteimg{width:330px;height:372px;margin:10px 16px;padding:12px;border-radius:36px;overflow:hidden;position:relative}
@@ -136,6 +140,7 @@ p{font-size:42px;line-height:1.35}
 .monde.sept .tuile svg{width:140px;height:140px;margin-right:12px}
 .monde.sept .tuile .tt{font-size:36px}
 .monde.neuf .tuile{width:540px;height:178px;margin:8px 14px}.monde.neuf .tuile svg{width:130px;height:130px}.monde.neuf .tuile .tf{width:60px;height:76px;bottom:10px}
+.tuile .tf svg{width:100%!important;height:100%!important;margin:0!important}
 .grand{font-size:52px;padding:30px 70px;margin-left:60px}
 .mem{display:flex;flex-wrap:wrap;width:1240px;margin:6px auto 0;justify-content:center}
 .carte8{width:270px;height:250px;margin:8px 14px;padding:8px;border-radius:32px;background:#7a5fd0!important;border-color:#5b4b9a!important;color:#fff}
@@ -213,19 +218,20 @@ p{font-size:42px;line-height:1.35}
 <div id="fete"></div><div id="ecran"></div>
 </div>
 <script>var MONDES=[];</script>
-<script src="data/versets.js?v=11"></script>
-<script src="data/monde1.js?v=11"></script>
-<script src="data/monde2.js?v=11"></script>
-<script src="data/monde3.js?v=11"></script>
-<script src="data/monde4.js?v=11"></script>
-<script src="data/monde5.js?v=11"></script>
-<script src="data/monde6.js?v=11"></script>
-<script src="data/monde7.js?v=11"></script>
-<script src="data/monde8.js?v=11"></script>
-<script src="data/monde9.js?v=11"></script>
-<script src="data/monde10.js?v=11"></script>
-<script src="data/monde11.js?v=11"></script>
-<script src="data/voix.js?v=11"></script>
+<script src="data/versets.js?v=12"></script>
+<script src="data/monde1.js?v=12"></script>
+<script src="data/monde2.js?v=12"></script>
+<script src="data/monde3.js?v=12"></script>
+<script src="data/monde4.js?v=12"></script>
+<script src="data/monde5.js?v=12"></script>
+<script src="data/monde6.js?v=12"></script>
+<script src="data/monde7.js?v=12"></script>
+<script src="data/monde8.js?v=12"></script>
+<script src="data/monde9.js?v=12"></script>
+<script src="data/monde10.js?v=12"></script>
+<script src="data/monde11.js?v=12"></script>
+<script src="data/monde12.js?v=12"></script>
+<script src="data/voix.js?v=12"></script>
 <script>
 /* Le jardin de la foi : programme d'enseignement islamique pour la TV. Code simple (ES5) pour le navigateur de la TV.
    Construit à partir de la leçon pilote v2. Contenu dans data/ : ne pas écrire de verset ou de hadith ici.
@@ -398,7 +404,7 @@ function memoAction(a) {
   else if (a === "mrepete") memoRepete(memoRef(x), 3, 1);
   else if (a === "mtout") memoSerie(mv, 0);
 }
-function stop() { if (MTIMER) { clearTimeout(MTIMER); MTIMER = 0; } if (son) { son.onended = son.onerror = null; try { son.pause(); } catch (e) {} son = null; } if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) {} }
+function stop() { if (MTIMER) { clearTimeout(MTIMER); MTIMER = 0; } if (PTIMER) { clearTimeout(PTIMER); PTIMER = 0; } if (son) { son.onended = son.onerror = null; try { son.pause(); } catch (e) {} son = null; } if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) {} }
 function jouer(url, fin, rate) {
   stop();
   var a = son = new Audio(url);
@@ -407,8 +413,11 @@ function jouer(url, fin, rate) {
   var p = a.play();
   if (p && p["catch"]) p["catch"](function (e) { if (a === son && e && e.name === "NotAllowedError") dire("Clique sur « Écouter » pour lancer le son."); });
 }
+var PTIMER = 0;
 function parler(t, fin) {
   if (!t) return;
+  if (!S.voix) { /* voix française coupée (choix des parents) : on laisse le temps de lire, puis on continue */
+    stop(); if (fin) PTIMER = setTimeout(function () { PTIMER = 0; fin(); }, Math.min(4000, Math.max(1500, t.length * 55))); return; }
   var k = cle(t);
   if (VOIX[k]) { jouer("voix/" + k + ".mp3", fin); return; }
   stop(); /* secours sur ordinateur : voix de synthèse (jamais pour le Coran) */
@@ -452,7 +461,7 @@ function route() {
 function fete() { if (!S.anim) return; var d = document.getElementById("fete"), s = "", c = ["#ffc52e", "#ff7a59", "#a37bea", "#3aa5c9", "#ff6f9f"]; for (var k = 0; k < 26; k++) s += '<i style="left:' + (k * 73 + 20) + 'px;background:' + c[k % 5] + ';animation-delay:' + (k * 7 % 10) / 12 + 's;border-radius:' + (k % 2 ? "50%" : "6px") + '"></i>'; d.innerHTML = s; setTimeout(function () { d.innerHTML = ""; }, 3600); }
 function propre(fr) { return String(fr).replace(/\[\d+\]/g, ""); }
 function bas(l) { return '<div class="bas" id="bas">' + l.join("") + '</div>'; }
-function bLire(t) { return btn("lire", t || "Écouter"); }
+function bLire(t) { return S.voix ? btn("lire", t || "Écouter") : ""; }
 
 /* ---- Textes lus à voix haute (les mêmes servent à fabriquer les fichiers son) ---- */
 function phraseQuiz(q) { return q.q + " " + q.c.join(" ? ") + " ?"; }
@@ -465,7 +474,7 @@ function texte() {
   if (e.k === "intro") return t.titre + ". " + t.but;
   if (e.k === "coran") return t.coran[etat.i].simple;
   if (e.k === "memo") return etat.i === 0 ? "Apprenons par cœur, un verset à la fois. Écoute bien le récitant, puis répète après lui." : etat.i < t.memo.length ? "Verset suivant. Écoute bien, puis répète." : "Maintenant, tout ensemble ! Écoute, puis récite avec le récitant.";
-  if (e.k === "lettres") { var le = t.lettres[etat.i]; return le.nom + ". " + le.son + (le.forme ? " " + le.forme.replace(AR_PAR, "") : "") + (le.hl ? " On lit : " + le.hl.join(", ") + "." : ""); }
+  if (e.k === "lettres") { var le = lettreEtape(t.lettres[etat.i]); return le.nom + ". " + le.son + (le.forme ? " " + le.forme.replace(AR_PAR, "") : "") + (le.hl ? " On lit : " + le.hl.join(", ") + "." : ""); }
   if (e.k === "tableau") return t.tableau[etat.i].titre + ". " + t.tableau[etat.i].lire;
   if (e.k === "paroles") { var pa = t.paroles[etat.i]; return pa.titre + ". " + (pa.tr ? "On dit : " + pa.tr + ". Cela veut dire : " : "") + pa.fr; }
   if (e.k === "prophete" || e.k === "compagnons" || e.k === "generations") { d = t[e.k][etat.i]; return d.titre + ". " + d.texte.replace(AR_PAR, ""); }
@@ -488,7 +497,7 @@ function toutesLesPhrases() {
     x = th.jeu; add(x.bravo); add(x.rate);
     if (x.type === "attrape") for (k = 0; k < x.items.length; k++) add((x.pre || "Merci Allah pour ") + x.items[k].t + " !");
     if (x.type === "vraifaux") for (k = 0; k < x.items.length; k++) add(x.items[k].t);
-    if (x.type === "trouve") for (k = 0; k < x.items.length; k++) { add(x.items[k].p); add("Oui ! " + x.items[k].p); }
+    if (x.type === "trouve") for (k = 0; k < x.items.length; k++) { add(x.items[k].p.replace(AR_PAR, "")); add("Oui ! " + x.items[k].p.replace(AR_PAR, "")); }
     if (x.type === "piliers") for (k = 0; k < x.items.length; k++) if (x.items[k].v) add("Oui ! " + x.items[k].t + " : " + (x.pil || "un pilier de l'islam") + ".");
     if (x.type === "piliers") add(x.non);
     add(x.trop); add(x.okv); add(x.okf); add(x.oui); add(x.encore);
@@ -500,9 +509,20 @@ function toutesLesPhrases() {
   return l.join("\n");
 }
 var FIXES = ["Oui ! Et ensuite ?", "Pas encore celle-ci. Regarde bien les images et cherche la suivante.", "Oui, c'est vrai !", "Oui, c'est faux !", "Non, réfléchis encore.", "Bien ! Ces deux-là vont ensemble.", "Pas ensemble. Essaie encore.", "Une tache de moins !", "Encore une fois : où est la graine maintenant ?", "Non, ce n'est pas un pilier de l'islam.", "Une datte pour ce bol !", "Oui ! La caravane avance.", "Oui ! C'est la vérité.", "Inspire… et souffle doucement.", "Bien ! Ces deux cartes vont ensemble.", "Pas pareilles. Regarde bien et essaie encore.", "Encore un fruit ! Attends qu'il soit bien mûr."];
-function phraseHist(it) { return it.s + " " + it.c.join(" Ou bien : "); }
+function phraseHist(it) { return it.s.replace(AR_PAR, "") + " " + it.c.join(" Ou bien : "); }
+/* lettre avec f:1 : ses formes au début, au milieu et à la fin d'un mot (les lettres qui ne s'attachent pas à la suivante gardent leur forme au début) */
+var NONLIEES = "اأإآدذرزوة";
+function formes(l) { return NONLIEES.indexOf(l) >= 0 ? [l, "ـ" + l, "ـ" + l] : [l + "ـ", "ـ" + l + "ـ", "ـ" + l]; }
+function lettreEtape(le) { if (!le.f) return le; var r = {}, k; for (k in le) r[k] = le[k]; r.h = formes(le.l); r.hl = ["au début", "au milieu", "à la fin"]; return r; }
 
 /* ---- Dessin des écrans ---- */
+/* Si le contenu dépasse son cadre (polices différentes sur la TV), on le réduit un peu, mesuré sur l'appareil lui-même. */
+function ajuste() {
+  var p = document.querySelector("#ecran .page"); if (!p) return;
+  var c = p.querySelector(".txt"), l = c ? [c] : [].slice.call((p.id === "jeu" ? p : p).children), z = 1, k;
+  for (k = 0; k < l.length; k++) l[k].style.zoom = "";
+  while (p.scrollHeight > p.clientHeight + 2 && z > .7) { z -= .04; for (k = 0; k < l.length; k++) l[k].style.zoom = z; }
+}
 function dessiner(garde) {
   document.getElementById("fete").innerHTML = "";
   var h = "", v = etat.vue, k, sc = document.getElementById("scene"), t, e, d;
@@ -512,7 +532,7 @@ function dessiner(garde) {
   if (v === "accueil") {
     h = '<div class="centre entre"><h1>Le jardin de la foi</h1><p>Qui part à l\'aventure aujourd\'hui ?</p></div><div class="profils">';
     for (k = 0; k < 3; k++) { var p = S.p[k], n = 0; for (var id in p.fait) n++; h += '<button class="carte k' + k + '" data-a="profil' + k + '">' + ICONES[k] + '<span class="nom">' + p.nom + '</span><span class="det">' + p.age + '</span><span class="det">' + (n ? n + (n > 1 ? " fleurs" : " fleur") + " au jardin" : "Nouveau départ") + '</span></button>'; }
-    h += '</div>' + bas([btn("parent", "Espace parent"), btn("anim", "Animations : " + (S.anim ? "oui" : "non"))]);
+    h += '</div>' + bas([btn("parent", "Espace parent"), btn("anim", "Animations : " + (S.anim ? "oui" : "non")), btn("voix", "Voix française : " + (S.voix ? "oui" : "non"))]);
   } else if (v === "carte") {
     var mo = M();
     h = '<div class="centre entre"><h2>Monde ' + (etat.m + 1) + ' · ' + mo.titre + '</h2><p style="font-size:36px">' + mo.sous + ' — bonjour ' + P().nom + ' !</p></div><div class="monde' + (mo.themes.length > 8 ? " sept neuf" : mo.themes.length > 6 ? " sept" : "") + '">';
@@ -529,7 +549,7 @@ function dessiner(garde) {
     h += '<li>Niveau unique « débutant » pour les trois enfants : tout est lu à voix haute, sans rien supposer de connu.</li>';
     h += '<li>Texte arabe et traduction : QuranEnc.com, Muhammad Hamidullah (version V1.0.2 du 02/07/2025). Récitation : Mahmoud Khalil Al-Husary (islamic.network), internet nécessaire.</li>';
     h += '<li>Les hadiths sont racontés avec des mots simples, pas cités mot à mot ; texte vérifié sur sunnah.com. Les explications ne sont pas un tafsir : à faire relire par une personne de savoir.</li>';
-    h += '<li>La voix française est préenregistrée (voix Windows « Hortense »). Elle ne lit jamais le texte arabe du Coran. Les mots arabes (Al-hamdu lillah, Astaghfirullah) gagnent à être redits par un parent.</li>';
+    h += '<li>La voix française est coupée par défaut : seules les récitations du Coran (Al-Husary) sont jouées. On peut la remettre sur l\'écran d\'accueil (« Voix française »). Elle ne lit jamais le texte arabe du Coran. Les mots arabes (Al-hamdu lillah, Astaghfirullah) gagnent à être redits par un parent.</li>';
     h += '<li>Illustrations : paysages et objets seulement, sans personnage. Aucune musique. Aucune donnée envoyée.</li></ul>';
     var mo2 = MONDES[etat.pm || 0];
     h += '<h3 style="color:#a8401f">Monde ' + ((etat.pm || 0) + 1) + ' · ' + mo2.titre + '</h3>';
@@ -556,9 +576,9 @@ function dessiner(garde) {
       }
       h += '<div class="src">Récitation : Mahmoud Khalil Al-Husary</div></div>' + bas(mi >= mn ? [btn("prec", "Précédent"), btn("mtout", "Tout écouter"), btn("mcache", MCACHE ? "Montrer le texte" : "Cacher le texte"), btn("suite", "Suivant")] : [btn("prec", "Précédent"), btn("mecoute", "Écouter"), btn("mrepete", "Répéter 3 fois"), btn("mcache", MCACHE ? "Montrer le texte" : "Cacher le texte"), btn("suite", "Suivant")]);
     } else if (e.k === "lettres") {
-      var le = t.lettres[etat.i], sy = "";
+      var le = lettreEtape(t.lettres[etat.i]), sy = "";
       if (le.h) for (k = 0; k < le.h.length; k++) sy += '<span><b class="ar" lang="ar">' + le.h[k] + '</b><i>' + le.hl[k] + '</i></span>';
-      h = route() + '<div class="page entre"><div class="vue lettre"><span class="ar" lang="ar">' + le.l + '</span></div><div class="txt"><div class="num">Les lettres · ' + (etat.i + 1) + ' sur ' + t.lettres.length + '</div><h2>' + le.nom + '</h2><p class="lson">' + le.son + '</p>' + (le.forme ? '<p class="simple">' + arIn(le.forme) + '</p>' : '') + (sy ? '<div class="syll">' + sy + '</div>' : '') + '</div></div>' + bas([btn("prec", "Précédent"), bLire(), btn("suite", "Suivant")]);
+      h = route() + '<div class="page entre"><div class="vue lettre"><span class="ar' + (le.l.replace(/[ً-ْٰۡ]/g, "").length > 2 ? " mot" : "") + '" lang="ar">' + le.l + '</span></div><div class="txt"><div class="num">Les lettres · ' + (etat.i + 1) + ' sur ' + t.lettres.length + '</div><h2>' + le.nom + '</h2><p class="lson">' + le.son + '</p>' + (le.forme ? '<p class="simple">' + arIn(le.forme) + '</p>' : '') + (sy ? '<div class="syll' + (le.cache ? " cachee" : "") + (le.f ? " formes" : "") + '" id="syll">' + sy + '</div>' : '') + '</div></div>' + bas([btn("prec", "Précédent"), bLire(), le.cache ? btn("smontre", "Montrer la lecture") : "", btn("suite", "Suivant")]);
     } else if (e.k === "tableau") {
       var tb = t.tableau[etat.i];
       h = route() + '<div class="page plein entre"><h2>' + tb.titre + '</h2><table class="tabl' + (tb.lignes.join(" ").length > 220 ? " petit" : "") + '"><tr>';
@@ -588,6 +608,7 @@ function dessiner(garde) {
   }
   document.getElementById("ecran").innerHTML = h + '<div class="msg" id="msg"></div>';
   if (v === "lecon" && E().k === "jeu") jeuDebut();
+  ajuste(); setTimeout(ajuste, 400);
   var l = bs(), a = garde || defaut();
   foc = 0; for (k = 0; k < l.length; k++) if (l[k].getAttribute("data-a") === a) foc = k; focaliser();
 }
@@ -647,7 +668,7 @@ function pilTot(j) { var n = 0; for (var k = 0; k < j.items.length; k++) if (j.i
 var AR_PAR = /\s*\(([\u0600-\u06FF\s]+)\)/g;
 function arIn(t) { return t.replace(AR_PAR, function (m, a) { return a.length > 24 ? '<span class="arin bloc" lang="ar" dir="rtl">' + a + '</span>' : ' <span class="arin" lang="ar" dir="rtl">' + a + '</span>'; }); }
 function melange9(n) { var m = [3, 0, 7, 5, 1, 8, 2, 6, 4], l = []; for (var k = 0; k < m.length; k++) if (m[k] < n) l.push(m[k]); for (k = 9; k < n; k++) l.push(k); return l; }
-function trMontre() { document.getElementById("phrase").textContent = T().jeu.items[G.ordre[G.i]].p; }
+function trMontre() { document.getElementById("phrase").innerHTML = arIn(T().jeu.items[G.ordre[G.i]].p); }
 function ordreMelange(n) { var m = n > 7 ? [2, 0, 5, 7, 3, 6, 1, 4] : n > 6 ? [2, 0, 5, 3, 6, 1, 4] : MELANGE, l = []; for (var k = 0; k < m.length; k++) if (m[k] < n) l.push(m[k]); return l; }
 function image(it) { return it.i ? icone(it.i) : dessin(it.d); }
 function bolSvg(n) { var s = '<svg viewBox="0 0 380 300"><path d="M30 150h320q-10 130-160 130T30 150z" fill="#1d8a86"/><path d="M20 140h340v22H20z" fill="#ffc52e"/>'; for (var k = 0; k < n; k++) s += '<g class="pousse" style="transform-origin:' + (150 + k * 80) + 'px 130px">' + datte(150 + k * 80, 130).replace(/rx="22" ry="13"/g, 'rx="40" ry="24"') + '</g>'; return s + '</svg>'; }
@@ -665,7 +686,7 @@ function jeuDebut() {
   } else if (j.type === "cache") {
     G.tour = 0; G.cache = 2; h += '<div class="rocs" id="rocs"></div>'; G.premier = "roc0";
   } else if (j.type === "attrape") {
-    h += '<div class="champ" id="champ">'; var pos = [[80, 40], [420, 150], [760, 20], [1100, 140], [250, 230], [930, 230]];
+    h += '<div class="champ" id="champ">'; var pos = [[70, 0], [460, 4], [850, 0], [1220, 4], [265, 220], [1035, 220]];
     for (k = 0; k < j.items.length; k++) h += '<button class="b" data-a="att' + k + '" style="left:' + pos[k][0] + 'px;top:' + pos[k][1] + 'px"><span class="flotte" style="display:block;animation-delay:-' + k * .6 + 's">' + icone(j.items[k].d) + '</span></button>';
     h += '</div><div class="panier" id="panier"></div>'; G.premier = "att0";
   } else if (j.type === "paires") {
@@ -756,7 +777,7 @@ function allumeSvg(v, n, tot) {
 }
 function alluMontre() { document.getElementById("phrase").textContent = T().jeu.items[G.i].t; }
 function lampes(n, tot) { var s = '<path d="M40 70H1160" stroke="#e2cfa4" stroke-width="10" stroke-dasharray="26 18"/>'; for (var k = 0; k < tot; k++) { var x = 200 + k * (800 / Math.max(1, tot - 1)); s += (k < n ? '<circle cx="' + x + '" cy="44" r="40" fill="#fff3b8"/><circle class="brille" cx="' + x + '" cy="44" r="20" fill="#ffd23f"/>' : '<circle cx="' + x + '" cy="44" r="20" fill="#c8c0b0"/>') + '<path d="M' + (x - 4) + ' 64h8v20h-8z" fill="#8a4b2a"/>'; } return s; }
-function histMontre() { var it = T().jeu.items[G.i], z = document.getElementById("hch"); document.getElementById("phrase").textContent = it.s; var h = ""; for (var k = 0; k < it.c.length; k++) h += btn("hc" + k, it.c[k]); z.innerHTML = h; focusSur("hc0"); }
+function histMontre() { var it = T().jeu.items[G.i], z = document.getElementById("hch"); document.getElementById("phrase").innerHTML = arIn(it.s); var h = ""; for (var k = 0; k < it.c.length; k++) h += btn("hc" + k, it.c[k]); z.innerHTML = h; focusSur("hc" + Math.floor(Math.random() * it.c.length)); }
 function arbreSvg(st) { var c = ["#fff3b8", "#9ccf5a", "#e5484d"][st], r = [14, 26, 40][st]; return '<path d="M180 420V250h40v170z" fill="#a8683a"/><circle cx="200" cy="170" r="130" fill="#2f9e62"/><circle cx="120" cy="210" r="70" fill="#3aa864"/><circle cx="280" cy="210" r="70" fill="#3aa864"/><circle class="pousse" cx="200" cy="230" r="' + r + '" fill="' + c + '"/>' + (st === 2 ? '<path d="M200 192q4-20 18-28" stroke="#8a4b2a" stroke-width="6" fill="none"/>' : ""); }
 function murir(g) { setTimeout(function () { var a = document.getElementById("arbre"); if (G !== g || !a || g.fini || g.st >= 2) return; g.st++; a.innerHTML = arbreSvg(g.st); murir(g); }, 2600); }
 var PORTES = ["#e5484d", "#3a8fd0", "#ffc52e", "#2f9e62"];
@@ -904,6 +925,7 @@ function agir(a) {
   else if (a === "carte") carte();
   else if (a === "parent") { stop(); etat.vue = "parent"; dessiner(); }
   else if (a === "anim") { S.anim = S.anim ? 0 : 1; garder(); dessiner("anim"); }
+  else if (a === "voix") { S.voix = S.voix ? 0 : 1; garder(); dessiner("voix"); }
   else if (a === "lire") { if (etat.vue === "lecon" && E().k === "jeu") lireJeu(); else parler(texte()); }
   else if (a === "ecoute") reciter(T().coran[etat.i].v);
   else if (a === "explique") parler(T().coran[etat.i].simple);
@@ -913,6 +935,7 @@ function agir(a) {
   else if (/^profil/.test(a)) { etat.p = +a.slice(6); etat.m = 0; while (etat.m < MONDES.length - 1 && faits() === M().themes.length) etat.m++; carte(); }
   else if (/^theme/.test(a)) { stop(); etat.vue = "lecon"; etat.t = +a.slice(5); var c = P().cours[T().id]; etat.e = c ? c.e : 0; etat.i = c ? c.i : 0; if (etat.e >= etapes(T()).length - 1) { etat.e = 0; etat.i = 0; } dessiner(); entrer(); }
   else if (/^rep/.test(a)) repondre(+a.slice(3));
+  else if (a === "smontre") { var sl = document.getElementById("syll"); if (sl) sl.className = sl.className.indexOf("cachee") >= 0 ? "syll" : "syll cachee"; var bm = bouton("smontre"); if (bm) bm.innerHTML = sl && sl.className === "syll" ? "Cacher la lecture" : "Montrer la lecture"; }
   else if (a === "mecoute" || a === "mrepete" || a === "mcache" || a === "mtout") memoAction(a);
   else jeuAction(a);
 }
